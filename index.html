@@ -96,7 +96,7 @@ details[open]{padding:12px 16px;border-left:3px solid #9cbdb3;background:#edf3f0
 .pane h3{font-size:17px;line-height:1.7}
 .pane .refs{margin:8px 0}
 .pane time{font-size:16px}
-.entry:target{background:#edf5ed}
+.entry:target,.entry.unfold{background:#edf5ed}
 .pane .cross{padding:0 0 28px;border:0}
 .cross h2{line-height:1.5;margin-top:12px}
 .cross p,.pane .reading p{color:var(--muted);font-size:15px}
@@ -186,7 +186,7 @@ aside{scrollbar-width:thin}
 .deflist{display:grid;grid-template-columns:66px 1fr;gap:10px 18px;font-size:15px;border-block:1px solid var(--light);padding:18px 0}
 .deflist dt{font-weight:700;color:var(--leaf)}
 .deflist dd{margin:0;color:var(--text)}
-.compact .entry:not(:target) .story>:is(p,details){display:none}
+.compact .entry:not(:target):not(.unfold) .story>:is(p,details){display:none}
 .compact .entry .story{padding-top:16px;padding-bottom:16px}
 .compact .entry .story h3{font-size:17px}
 .compact .entry .timebox{padding-top:16px}
@@ -229,7 +229,7 @@ aside{scrollbar-width:thin}
 @media print{
 .grouphead{position:static}
 #density,#clear,.key,.grouphead a{display:none!important}
-.compact .entry:not(:target) .story>:is(p,details){display:block}
+.compact .entry:not(:target):not(.unfold) .story>:is(p,details){display:block}
 }
 </style>
 </head>
@@ -314,6 +314,11 @@ function normalize(q){
  v=v.replace(/^(\d{4})年/,'$1-').replace(/^(\d{4}-)?(\d{1,2})[\/月.-](\d{1,2})日?(?=\s|$)/,(_,y,m,d)=>(y||'')+m.padStart(2,'0')+'-'+d.padStart(2,'0'));
  return v.replace(/(^|\s)(\d):(\d\d)/g,(_,space,h,m)=>space+'0'+h+':'+m).replace(/[\s,，]/g,'')
 }
+function syncTarget(){
+  for(const current of document.querySelectorAll('article.unfold'))current.classList.remove('unfold');
+  const id=location.hash.slice(1);
+  if(byId.has(id))el(id)?.classList.add('unfold');
+}
 function render(){
   const query=normalize(el('search').value.trim()),topic=el('filter').value,kind=el('kind').value,mark=el('clock').value;
   const isTime=/^(?:(?:\d{4}-)?\d\d-\d\d)?\d{2}:\d{2}$/.test(query),isDay=/^(?:\d{4}-)?\d\d-\d\d$/.test(query);
@@ -334,6 +339,7 @@ function render(){
   el('count').textContent=matches.length+' 条记录　·　'+new Set(matches.map(e=>e.at)).size+' 个时间点';
   el('dates').innerHTML=[...groups].map(([d,a],i)=>'<a class="'+(i===0?'current':'')+'" href="#d'+d+'">'+dateName(d,false)+'<span>'+a.length+'</span></a>').join('');
   el('entries').innerHTML=[...groups].map(([d,a])=>'<section class="group" id="d'+d+'"><div class="grouphead"><h2>'+dateName(d)+'</h2><span>'+a.length+' 条记录 <a href="#line">筛选 ↑</a></span></div>'+a.map(story).join('')+'</section>').join('');
+  syncTarget();
   if(observer)observer.disconnect();
   if(!matches.length){
     el('entries').innerHTML='<div class="blank"><p>没有符合当前条件的记录。</p><button id="reset">显示全部记录</button></div>';
@@ -373,6 +379,7 @@ for(const button of document.querySelectorAll('[data-tab]'))button.onclick=()=>{
   else if(location.hash)location.hash='line';
 };
 function navigate(){
+  syncTarget();
   const id=location.hash.slice(1);
   if(!id){showView('line');return;}
   if(['line','history','sources','compare'].includes(id)){
@@ -388,6 +395,10 @@ function navigate(){
   }
 }
 window.addEventListener('hashchange',navigate);
+el('entries').addEventListener('click',event=>{
+  const target=event.target.closest('a[href^="#"]');
+  if(target&&target.hash===location.hash)syncTarget();
+});
 el('foot').textContent=data.foot+'　·　北京时间';
 el('log').innerHTML=data.checks.map(c=>'<section><time>'+esc(c.time)+'</time><p>'+esc(c.description)+'</p></section>').join('');
 el('print').onclick=()=>window.print();
