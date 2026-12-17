@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>交嵘 · 事件时间线</title>
+<style>
+:root{--ink:#182f3a;--text:#243b44;--muted:#526872;--light:#d7dfde;--leaf:#00685d;--paper:#fafaf6;--mint:#e3f1eb;--white:#fff;--solid:#163944;--gold:#91511e;--mono:ui-monospace,"Cascadia Mono",Consolas,monospace;--serif:"Source Han Serif SC","Noto Serif CJK SC","Songti SC","STSong","SimSun",serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.76 "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",system-ui,sans-serif;overflow-wrap:anywhere;-webkit-font-smoothing:auto}
+button,input,select{font:inherit;line-height:1.45;color:inherit}button,a,summary,select{cursor:pointer}
+button{padding:0;border:0;background:none}
+a{color:var(--leaf);text-decoration:underline;text-underline-offset:4px;text-decoration-color:#aac6bc}
+button:hover,a:hover{color:var(--leaf)}
+a:hover{text-decoration-color:currentColor}
+:focus-visible{outline:3px solid #d28c3b;outline-offset:4px}
+[hidden]{display:none!important}h1,h2,h3,p{margin:0}
+.wrap{width:min(1100px,90%);margin:auto}
+.top{border-bottom:1px solid #bacac7;background:var(--white)}
+.top .wrap,.row,.actions,.brand,.topnav,.query,.controls,.grouphead,.meta,.refs,.tabs{display:flex;align-items:center}
+.top .wrap,.row,.grouphead{justify-content:space-between}
+.top .wrap{height:63px}
+.brand{font-weight:700;font-size:16px;gap:11px;letter-spacing:.05em}
+.brand svg{color:var(--leaf);width:28px}
+.topnav{gap:22px;font-size:14px}
+.topnav span{font-size:13px;color:var(--muted)}
+.topnav button{display:flex;align-items:center;gap:7px;font-weight:600}
+svg{display:inline-block;vertical-align:middle;flex:none}
+header{padding:42px 0 33px}
+.eyebrow{font-size:13px;letter-spacing:.13em;font-weight:700;display:flex;gap:10px;align-items:center;color:var(--leaf)}
+.eyebrow:before{content:"";width:23px;height:3px;background:currentColor}
+h1{font-size:clamp(36px,5.05vw,61px);font-weight:800;line-height:1.3;letter-spacing:.025em;margin:10px 0 0;font-family:var(--serif)}
+.dateblock{font-size:14px;text-align:right;color:var(--muted)}
+.stamp{font:600 16px/1.65 var(--mono);color:var(--ink);display:block}
+.status{font-size:14px;color:var(--leaf);font-weight:700;margin:0 0 5px;display:flex;gap:9px;align-items:center;justify-content:flex-end}
+.status:before{width:8px;height:8px;background:var(--leaf);box-shadow:0 0 0 4px var(--mint);border-radius:50%;content:""}
+.lead{background:var(--solid);padding:26px 32px;color:white;display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:32px;border-radius:5px}
+.lead h2{color:#a9e5d4;font-weight:700;font-size:14px;letter-spacing:.09em;margin-bottom:8px}
+.lead p{font-size:17px;font-weight:500;line-height:1.82;letter-spacing:.018em}
+.lead section+section{border-left:1px solid #4f6d72;padding-left:30px}
+.lead section+section h2{color:#ffdaae}
+.lead section+section p{color:#e4edeb;font-size:15px}
+.tabs{margin-top:23px;gap:30px;border-bottom:1px solid #bacac7}
+.tabs button{font-size:16px;color:var(--muted);font-weight:600;position:relative;padding:12px 1px 14px}
+.tabs button[aria-pressed=true]{color:var(--leaf);font-weight:700}
+.tabs button[aria-pressed=true]:after{content:"";height:3px;position:absolute;left:0;right:0;bottom:-1px;background:var(--leaf)}
+.tabs small{font:600 13px var(--mono);margin-left:7px}
+.controls{flex-wrap:wrap;gap:10px;margin:23px 0}
+.query,select,#order{background:white;border:1px solid #b9cbc6;height:41px;border-radius:5px;font-size:14px;padding:0 13px;min-width:0}
+#order{display:flex;align-items:center;gap:7px;font-weight:600}
+.query{gap:9px;max-width:370px;flex:1;color:var(--muted)}
+.query input{width:100%;border:0;background:none;min-width:0;color:var(--ink);outline:none}
+.query:focus-within{outline:2px solid var(--leaf)}
+#count{font-size:14px;color:var(--muted);margin-left:auto}
+.layout{display:grid;grid-template-columns:172px minmax(0,1fr);gap:46px;padding:8px 0 30px}
+aside{align-self:start;position:sticky;top:20px;color:var(--muted);max-height:90vh;overflow:auto}
+aside h2{font-size:14px;margin:1px 0 11px;letter-spacing:.08em}
+#dates{display:flex;flex-direction:column;gap:3px}
+#dates a{display:flex;text-decoration:none;justify-content:space-between;color:var(--text);align-items:center;font-size:15px;padding:6px 13px;border-left:3px solid transparent;white-space:nowrap;font-variant-numeric:tabular-nums}
+#dates a span{font:14px var(--mono);color:var(--muted)}
+#dates a.current,#dates a:hover{color:var(--leaf);border-color:var(--leaf);background:var(--mint);font-weight:700}
+aside p{border-top:1px solid var(--light);margin-top:20px;padding-top:14px;font-size:13px;line-height:1.8}
+.group{scroll-margin:18px;margin-bottom:32px}
+.grouphead{background:#e9eeea;border-radius:4px;padding:9px 16px;border-bottom:1px solid #d8e0dc}
+.grouphead h2{font-size:18px;font-weight:700;letter-spacing:.02em}
+.grouphead span{color:var(--muted);font-size:13px}
+.entry{display:grid;grid-template-columns:94px minmax(0,1fr);gap:28px;position:relative;break-inside:avoid;scroll-margin:16px}
+.entry:before{position:absolute;content:"";top:0;bottom:0;left:94px;width:1px;background:#bdcfc8}
+.entry:after{content:"";position:absolute;top:29px;left:89px;width:9px;height:9px;background:var(--paper);border:1px solid var(--leaf);border-radius:100%}
+.entry:first-of-type:after{background:var(--leaf);box-shadow:0 0 0 4px #dcece6}
+.timebox{padding:25px 0 0 5px;line-height:1.3}
+time{font:600 18px/1.15 var(--mono)}
+.timebox span{font-size:13px;margin-top:6px;display:block;color:var(--muted)}
+.story{padding:23px 5px 24px 0;border-bottom:1px solid var(--light)}
+.meta{gap:12px;font-size:13px;color:var(--muted);margin-bottom:9px}
+.badge{padding:2px 8px;border-radius:3px;background:#e6efeb;color:#12594f;font-weight:600;display:inline-block;font-size:13px;line-height:1.65}
+.badge[data-kind="平台页面"]{background:#f5ecdf;color:#804716}
+.badge[data-kind="文字记录"]{background:#e2edf5;color:#2a5574}
+.badge[data-kind="公开转载"]{background:#eee9f3;color:#604579}
+.story h3{font-size:20px;line-height:1.5;letter-spacing:.01em;font-weight:700}
+.story p{margin-top:7px;color:var(--text);font-size:16px;line-height:1.9}
+.refs{flex-wrap:wrap;gap:5px 15px;font-size:14px;margin-top:12px}
+.refs a{font-weight:600;display:inline-flex;align-items:center;gap:3px}
+.refs svg{width:13px;height:13px}
+.refs:empty{display:none}
+.picture{font-weight:600;color:var(--leaf);display:inline-flex;align-items:center;gap:7px;font-size:inherit;text-align:left}
+.picture:before{content:"";display:inline-block;border:1.7px solid;border-radius:2px;width:15px;height:12px;background:linear-gradient(135deg,transparent 49%,currentColor 50% 58%,transparent 59%)}
+dialog{width:min(94vw,780px);max-height:93dvh;padding:0;overflow:auto;background:var(--paper);color:var(--ink);border:none;border-radius:8px}
+dialog::backdrop{background:#06171cce}
+dialog .row{background:var(--paper);position:sticky;top:0;padding:10px 15px;border-bottom:1px solid var(--light);gap:16px;justify-content:space-between;font-size:15px}
+dialog button{font-size:15px;white-space:nowrap;color:var(--leaf);font-weight:bold;padding:6px}
+dialog img{display:block;max-width:100%;height:auto;margin:0 auto}
+dialog p{padding:14px 16px;font-size:14px;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:14px;margin-bottom:30px}
+.gallery button{overflow:hidden;border:1px solid var(--light);background:white;border-radius:5px;text-align:left}
+.gallery img{width:100%;height:155px;object-fit:contain;display:block;background:#e7ece9}
+.gallery span{display:block;padding:10px;font-size:14px;font-weight:600}
+.gallery button:hover{border-color:var(--leaf)}
+details{margin-top:14px;color:var(--muted);font-size:14px}
+summary{width:fit-content;color:var(--muted);font-weight:600}
+details[open]{padding:12px 16px;border-left:3px solid #9cbdb3;background:#edf3f0}
+.story details p,details p{font-size:15px;line-height:1.8;margin-top:6px;color:#344f55}
+.blank{padding:45px 0 80px;text-align:center}
+.blank button{padding:8px 14px;background:var(--leaf);color:white;border-radius:4px;margin-top:12px}
+.pane{max-width:880px;margin:30px auto 58px}
+.pane h2{font-size:23px;margin:25px 0 9px}
+.pane p{margin:8px 0 14px}
+.pane li{margin-bottom:10px}
+.pane section{padding:15px 0;border-bottom:1px solid var(--light)}
+.pane h3{font-size:17px;line-height:1.7}
+.pane .refs{margin:8px 0}
+.pane time{font-size:16px}
+.entry:target{background:#edf5ed}
+.pane .cross{padding:0 0 28px;border:0}
+.cross h2{line-height:1.5;margin-top:12px}
+.cross p,.pane .reading p{color:var(--muted);font-size:15px}
+.cross ul{list-style:none;padding:0;margin:16px 0 0;border-top:2px solid #769c96}
+.cross li{display:grid;grid-template-columns:125px 172px 1fr;gap:14px;align-items:baseline;padding:14px 10px;margin:0;border-bottom:1px solid var(--light);line-height:1.65}
+.cross li:nth-child(odd){background:#eff3ef}
+.cross li span{font-size:15px}
+.cross li b{font-size:16px;font-variant-numeric:tabular-nums}
+.jump{font:600 14px/1.6 var(--mono);white-space:nowrap}
+.pane .reading{padding:12px 0 9px}
+.reading h3{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.reading p{margin:6px 0}
+.story .extract{padding:9px 13px 11px;border-left:3px solid #b6d2c8;background:#f1f5f2;color:#405a60;font-size:14px;line-height:1.8}
+.story .extract b{color:var(--leaf);margin-right:10px}
+#gallery:has(button:only-child){grid-template-columns:minmax(190px,320px)}
+#gallery button:only-child img{height:225px}
+@media(max-width:720px){
+.cross li{grid-template-columns:108px 1fr;gap:4px 9px;padding:10px}
+.cross li span{grid-column:1/-1}.cross h2{font-size:20px}
+.reading h3{gap:4px 12px}.jump{font-size:13px}
+}
+footer{border-top:1px solid var(--light);padding:22px 0 42px;font-size:13px;color:var(--muted)}
+@media(max-width:910px){
+.layout{grid-template-columns:1fr;gap:18px;padding-top:0}aside{position:static;max-height:none}
+#dates{flex-direction:row;overflow:auto;padding-bottom:5px}
+#dates a{font-size:14px;padding:5px 12px;border:1px solid var(--light);border-radius:4px;gap:8px}
+#dates a span,aside h2,aside p{display:none}
+.lead{gap:23px;padding:24px;grid-template-columns:1.5fr 1fr}.lead section+section{padding-left:22px}
+.controls{margin-bottom:15px}#count{display:none}
+}
+@media(max-width:700px){
+.wrap{width:92%}.top .wrap{height:53px}.brand{font-size:14px}.topnav span{display:none}
+header{padding:24px 0 21px}.eyebrow{font-size:12px}header .row{display:block}h1{font-size:39px}
+.dateblock{margin:14px 0 0 4px;display:flex;justify-content:flex-start;align-items:center;gap:10px;flex-wrap:wrap;font-size:12px}
+.stamp{font-size:14px;display:inline}.status{font-size:13px;margin:0}
+.lead{display:block;padding:18px 19px}.lead p{font-size:16px}.lead section+section{margin-top:14px;padding:12px 0 0;border-left:none;border-top:1px solid #4f6d72}
+.lead h2{margin:0 0 6px}.lead section+section p{font-size:14px}
+.tabs{gap:23px;margin-top:13px}.tabs button{font-size:15px}.tabs small{margin-left:4px}
+.controls{margin:17px 0 11px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.query{grid-column:1/-1;max-width:none}select,#order{padding:0 9px}#order{grid-column:1;grid-row:3;justify-content:center}
+#count{display:block;text-align:right;font-size:13px}
+.grouphead{padding:8px 12px}.grouphead h2{font-size:17px}
+.entry{display:block;padding:18px 2px 0 22px}.entry:before{left:5px}.entry:after{left:0;top:24px;width:9px;height:9px}
+.timebox{padding:0;display:flex;gap:8px;align-items:center}.timebox time{font-size:16px}.timebox span{margin:0;font-size:12px}
+.story{padding:10px 0 18px}.meta{position:absolute;top:17px;right:3px;gap:7px;font-size:12px}.badge{font-size:12px}
+.story h3{font-size:18px}.story p{font-size:15.5px}.refs{font-size:13px;gap:6px 11px}
+footer .row{gap:15px;align-items:flex-start}footer a{white-space:nowrap}
+}
+@media(max-width:490px){.tabs{justify-content:space-between;gap:6px}.tabs button{font-size:14px;white-space:nowrap}.tabs small{font-size:12px}.story .meta{gap:5px}}
+@media(max-width:365px){.meta{position:static}.tabs{flex-wrap:wrap}.tabs button{font-size:13px}.stamp{font-size:13px}}
+@media print{
+@page{margin:15mm}
+body{background:#fff;color:#111}.wrap{width:100%}aside,.topnav,.tabs,.controls,footer a,.blank{display:none}
+.layout{display:block}header{padding:12px 0}h1{font-size:32px}.top .wrap{height:40px}
+.lead{display:block;border:1px solid #77928a;padding:12px 16px;background:white}
+.lead h2,.lead p,.lead section+section p,.lead section+section h2{color:#111;font-size:14px}
+.lead section+section{margin-top:8px;padding:0;border:none}
+.grouphead{break-after:avoid}.story{padding:14px 0}.story h3{font-size:17px}
+.story p,.story details p,.refs{font-size:13px}.meta{margin-bottom:5px}.group{margin:10px 0}
+details summary{display:none}details{margin-top:6px}
+}
+.topnav a{color:var(--leaf);font-size:14px;font-weight:600}.story .extract b{margin-right:10px}.entry time{font-size:16px}.cross .jump{font-size:13px}</style>
+</head>
+<body id="top">
+<div class="top"><div class="wrap"><div class="brand"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4v20M12 5h14M12 14h9M12 23h14"/><path stroke-width="5" d="M5 3v4M5 12v4M5 21v4"/></svg>事件时间线</div>
+<div class="topnav"><a href="chronicle/">读章回本 ↗</a><button id="print"><svg width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.9"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6z"/></svg>打印</button></div></div></div>
+<main class="wrap">
+<header><div class="row"><div><div class="eyebrow">产品计划与公开动态</div><h1 id="title"></h1></div><div class="dateblock"><div id="phase" class="status"></div>最近核查 <time id="checked" class="stamp"></time></div></div></header>
+<div class="lead"><section><h2>近期进展</h2><p id="summary"></p></section><section><h2>仍待核实</h2><p id="limits"></p></section></div>
+<nav class="tabs" aria-label="阅读视图"><button data-tab="line" aria-pressed="true">时间线<small id="total"></small></button><button data-tab="compare" id="compareButton" aria-pressed="false" hidden>要点对照</button><button data-tab="sources" aria-pressed="false">材料与出处</button><button data-tab="history" aria-pressed="false">核查记录</button></nav>
+<section id="line">
+<div class="controls">
+<label class="query"><svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><input type="search" id="search" aria-label="搜索事件" placeholder="搜索日期、内容或出处"></label>
+<select id="filter" aria-label="筛选主题"><option value="">全部主题</option></select>
+<select id="kind" aria-label="筛选材料类型"><option value="">全部材料</option></select>
+<button id="order"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 21V4m-4 4 4-5 4 5m8-5v17m-4-4 4 5 4-5"/></svg><span>最新在前</span></button>
+<div id="count" aria-live="polite"></div>
+</div>
+<div class="layout"><aside><h2>按日期查看</h2><nav id="dates" aria-label="日期索引"></nav><p>均按北京时间排列。<br>“见于”取材料的观察日期。<br>展开核查说明可看资料出处。</p></aside><div id="entries"></div></div>
+</section>
+<section class="pane" id="compare" hidden></section>
+<section class="pane" id="sources" hidden>
+<h2>如何阅读这些材料</h2>
+<p>材料出现的日期与事情发生的日期可能不同。同日缺少确切时刻的条目按主题编排。时间均为北京时间。点击日期返回相应条目。</p>
+<ul><li><b>项目说明</b> 说明项目方当时提出的方向和目标。不同版本分别记录。</li><li><b>文件与报道</b> 正文、配套说明和报道摘要分列，材料的转发次数不影响证据分量。</li><li><b>平台页面</b> 只记录当时可见的公开业务信息。页面变化不能说明背后的原因。</li></ul>
+<div id="readings"></div></section>
+<section class="pane" id="history" hidden><h2>核查记录</h2><p>以下为各次核对的范围。无新增资料时不改变核查记录。</p><div id="log"></div></section>
+<noscript>请启用浏览器中的 JavaScript 以读取时间线。</noscript></main>
+<footer><div class="wrap row"><span id="foot"></span><a href="#top">返回顶部 ↑</a></div></footer>
+<script type="application/json" id="data">{"title":"交嵘创业时间线","phase":"连载中","checked":"2026-12-17 18:30","summary":"最早的招聘材料希望把模型接口卖给机器人厂商。12 月的产品方案把家庭用户、整机定价和上市目标写到了一起。12 月 17 日，微博上仍以“机器人大脑”介绍创业方向。","limits":"融资计划有多种表述，目前没有可核对的交割凭证。家庭机器人的年销量出自方案测算，仍待查看产品演示、订单和交付记录。","checks":[{"time":"2026-12-17 18:30","description":"重核招聘材料、产品方案、报道摘要和平台动态。材料日期只精确到天时按日编排。同一份材料涉及不同议题时分项列出，多次转载不重复计数。"}],"foot":"交嵘创业时间线　·　独立整理","events":[{"id":"recruit","at":"2026-11-17","kind":"招聘材料","topic":"商业计划","title":"首轮拟融 30 亿，估值目标 300 亿","text":"招聘材料在融资一项中同时写下这两个数字，并提及后续将分批融资。","note":"未标明币种。估值是对企业价值的设想，融资额才是希望筹集的资金。","loc":"招聘说明 · 融资计划","clock":"见于","refs":[]},{"id":"interface","at":"2026-11-17","kind":"招聘材料","topic":"产品与研发","title":"先向机器人厂商提供模型接口","text":"最早的产品构想是开发通用物理基础模型。机器人厂商可通过接口调用模型，硬件由厂商提供。","note":"没有随附客户名单、服务报价或接口测试结果。","loc":"招聘说明 · 定位与商业模式","clock":"见于","refs":[]},{"id":"roles","at":"2026-11-17","kind":"招聘材料","topic":"产品与研发","title":"招聘方向包括训练与数据处理","text":"材料列出基础模型研究、预训练和后训练等方向，还提到为多模态模型和机器人搭建数据处理流程。","note":"招聘要求反映团队希望具备的能力，无法据此确定在岗人数。","loc":"招聘说明 · 团队需求","clock":"见于","refs":[]},{"id":"hardware","at":"2026-11-17","kind":"招聘材料","topic":"产品与研发","title":"长期路线延伸到本体、芯片和存储","text":"材料将机器人本体与芯片自研列入后续设想，另提到存储等配套环节。","note":"材料没有列出各项研发的启动时间、资金投入或样机进度。","loc":"招聘说明 · 研发路线","clock":"见于","refs":[]},{"id":"api","at":"2026-11-18","kind":"项目说明","topic":"商业计划","title":"天使轮计划列出 4 亿美元与 40 亿美元","text":"一版项目介绍将融资规模列为 4 亿美元，目标估值为 40 亿美元。","note":"这一版明确标注了美元。此前招聘材料未标币种，也未说明两者是否指同一轮。","loc":"项目介绍 · 第一版融资计划","clock":"见于","refs":[]},{"id":"cloud","at":"2026-11-18","kind":"项目说明","topic":"产品与研发","title":"从模型调用延伸到机器人云服务","text":"项目介绍把商业计划分为两个阶段。初期向企业提供模型接口，长期希望为机器人持续提供云端服务。","note":"由谁承担部署成本、按调用量还是按设备收费，介绍中没有说明。","loc":"项目介绍 · 服务模式","clock":"见于","refs":[]},{"id":"terms","at":"2026-11-19","kind":"项目说明","topic":"商业计划","title":"另一版介绍将金额写作 6 亿美元与 60 亿美元","text":"后一版天使轮计划的融资规模和目标估值分别为 6 亿美元和 60 亿美元。与前版相比，两项数值都提高了 50%。","note":"比较的是两版项目说明。不能据此认定额外收到 2 亿美元，或认为两笔融资已经分别完成。","loc":"项目介绍 · 第二版融资计划","clock":"见于","refs":[]},{"id":"partners","at":"2026-11-19","kind":"项目说明","topic":"产品与研发","title":"与机器人本体厂商共同开发应用","text":"这一版介绍把重点放在模型与实体机器的配合上。模型提供感知和规划能力，机器人厂商参与具体场景的应用开发。","note":"项目介绍说明了合作方向，未附已经签署的合作协议。","loc":"项目介绍 · 产品定位","clock":"见于","refs":[]},{"id":"strategy","at":"2026-12-15","kind":"项目说明","topic":"商业计划","title":"《交嵘战略 2.0》出现，配套说明提到 200 亿和 10%","text":"与文件一同出现的介绍并列写出 200 亿、10% 和 2,000 亿估值，另提及三年内上市的设想。","note":"数字没有注明币种。按比例可倒推出估值，但不能确定交易结构或据此推算到款。","loc":"《交嵘战略 2.0》配套说明 · 融资目标","clock":"见于","refs":[]},{"id":"venue","at":"2026-12-15","kind":"项目说明","topic":"商业计划","title":"配套说明将港股列为目标","text":"介绍中将三年内营收达到 50 亿、估值达到 1 万亿和港股上市并列为目标。","note":"次日收录的文件正文写了另一处上市地点。两份材料均未附正式申报文件。","loc":"《交嵘战略 2.0》配套说明 · 三年目标","clock":"见于","refs":[]},{"id":"model","at":"2026-12-16","kind":"战略文件","topic":"产品与研发","title":"家庭机器人方案提出由多模态模型调用控制接口","text":"方案描述了模型与机器人的分工。多模态模型理解指令、处理环境信息，再通过控制接口让机器人执行动作。","note":"从规划动作到实际执行仍需硬件适配。文件没有附可重复的实机测试。","loc":"《交嵘战略 2.0》 · 技术方案","clock":"见于","refs":[]},{"id":"launch","at":"2026-12-16","kind":"战略文件","topic":"产品与研发","title":"首款通用人形机器人的目标时间为次年 6 月底","text":"方案把家庭列为应用场景，提出在 2027 年 6 月底推出首款通用人形机器人。","note":"这一日期是文件设定的目标。产品公布、开放订购和开始交付可能分别发生。","loc":"《交嵘战略 2.0》 · 产品计划","clock":"见于","refs":[]},{"id":"plan","at":"2026-12-16","kind":"战略文件","topic":"商业计划","title":"按每台 50 万元、年销一万台，测算年销售额 50 亿元","text":"文件把家庭机器人的单价和年度销售数量相乘，得出年销售额目标。按这一假设，平均每月需售出约 833 台。","note":"未见对应订单。算式未扣除制造、销售及售后成本，不能从销售额得出利润。","loc":"《交嵘战略 2.0》 · 产品定价与销量","clock":"见于","refs":[]},{"id":"listing","at":"2026-12-16","kind":"战略文件","topic":"商业计划","title":"文件正文将三年上市目标写作 A 股","text":"同名文件正文提出三年内在 A 股上市，与此前介绍中的港股说法不同。","note":"现有材料不足以判断哪个版本先写成，也无法据此认定上市地点已经变更。","loc":"《交嵘战略 2.0》 · 上市目标","clock":"见于","refs":[]},{"id":"coverage","at":"2026-12-16 20:10","kind":"媒体摘要","topic":"公开动态","title":"创投报道提及千亿规模的资金设想","text":"一篇创投文章的公开摘要提及千亿资金诉求，并将通用人形机器人列为项目愿景。","note":"时间来自文章收录页。摘要可用于核对报道出现的时间，没有提供出资方确认。","loc":"Reportify · 12 月 16 日创投类文章摘要","clock":"刊发","refs":[]},{"id":"followers","at":"2026-12-17","kind":"平台页面","topic":"公开动态","title":"小红书主页的两次观察","text":"上午看到的页面显示 850 名粉丝，下午的页面显示 1,310 名粉丝。两次读数相差 460。","note":"主页展示的是两个时点的累计数。两次观察之间没有连续记录，也无法判断关注来源。","loc":"小红书 · 主页统计","clock":"见于","refs":[]},{"id":"channel","at":"2026-12-17","kind":"平台页面","topic":"公开动态","title":"出现公众号文章分享卡片","text":"分享卡片显示了文章题名和发布方信息，所见页面没有完整正文。","note":"卡片只能确认存在一条文章分享，无法推断公众号的注册时间和实际运营人员。","loc":"公众号 · 文章卡片","clock":"见于","refs":[]},{"id":"weibo","at":"2026-12-17 15:42","kind":"平台页面","topic":"公开动态","title":"微博主页当时列出两条内容","text":"当时可见的主页共有两条微博，其中一条邀请读者提问。","note":"时间取自查看页面时的设备时钟。主页数量只反映当时可见的内容。","loc":"微博 · 主页列表","clock":"观察","refs":[]},{"id":"brain","at":"2026-12-17","kind":"平台页面","topic":"产品与研发","title":"微博发言仍以“机器人大脑”描述创业方向","text":"一条转发文字在介绍项目时，仍然强调机器人的感知与决策。此前的产品计划同时涉及家庭机器人整机。","note":"这里仅记录项目的自我介绍。单条动态不能说明整机计划已取消或已有产品交付。","loc":"微博 · 转发文字","clock":"见于","refs":[]},{"id":"video","at":"2026-12-17","kind":"平台页面","topic":"公开动态","title":"视频号主页出现两张作品封面","text":"同日可见的视频号页面列出两张作品封面，其中一张带有近期发布的相对时间标记。","note":"主页截取范围有限，无法判断完整更新频率或作品总数。","loc":"视频号 · 作品列表","clock":"见于","refs":[]}],"comparisons":[{"title":"金额变动说的是哪一笔钱？","intro":"每行来自一份材料。不同版本不可累加，未注明币种的数字沿用原写法。","rows":[["recruit","30 亿 / 300 亿","招聘材料中的首轮目标和估值。"],["api","4 亿 / 40 亿美元","项目介绍中的天使轮目标与估值。"],["terms","6 亿 / 60 亿美元","另一版计划。两个数同比例变化。"],["strategy","200 亿 / 10%","配套说明并列给出 2,000 亿估值。"],["plan","50 亿元","按售价和销量相乘得到的年销售额预测。"],["coverage","千亿","报道转述的资金诉求，未见付款凭证。"]]},{"title":"谁使用模型，谁购买机器？","intro":"回到每份材料，分别看它提到的使用者和交付内容。","rows":[["interface","企业接口","初期客户设想为机器人制造商。"],["hardware","自研硬件","长期路线包括本体、芯片及存储。"],["cloud","云服务","模型服务可延伸至设备投入使用之后。"],["partners","应用开发","希望与机器人制造商一起开发场景。"],["model","控制接口","在产品方案中，模型通过接口控制机器。"],["launch","家庭用户","首款产品拟以整机形式进入家庭。"],["brain","机器人大脑","公开介绍仍强调模型方向。"]]},{"title":"三年的目标，为什么写了两个上市地点？","intro":"下列排序以观察日期为准。文件本身的撰写先后仍不确定。","rows":[["venue","港股","与文件一同出现的介绍。"],["listing","A 股","两页战略文件的正文。"]]},{"title":"12 月 17 日有哪些公开页面？","intro":"不同平台各自统计，关注人数、文章卡片和作品数量没有共同单位。","rows":[["followers","小红书","比较同一页面的两个时点。"],["channel","公众号","看到了分享卡片。"],["weibo","微博","主页列出两条内容。"],["video","视频号","页面并排显示两张封面。"]]}],"readings":[["recruit","招聘说明","产品定位、融资规模、团队需求和研发路线各占一项。这里的计划金额没有标明币种。"],["terms","两版项目介绍","对照 4 亿与 6 亿两版，分别记录计划中的融资金额与估值，不以版本数计算轮次。"],["strategy","战略文件配套说明","文件名相同，配套介绍和正文仍须分开核对。"],["plan","两页战略文件","产品时间、单价与销售数量来自计划内容。年销售额按给出的假设计算。"],["coverage","创投类报道","仅采用公开收录的摘要，不把多次转发当成独立证据。"],["weibo","公开平台","页面条数和关注量会改变，所见数字只对应观察时点。"]],"sources":{}}</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id),data=JSON.parse(el('data').textContent);
+const esc=x=>String(x).replace(/[&<>"']/g,s=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[s]));
+
+let direction=-1,observer;
+for(const k of ['title','summary','limits','phase','checked'])el(k).textContent=data[k];
+el('checked').dateTime=data.checked.replace(' ','T')+'+08:00';
+el('total').textContent=data.events.length;
+const dateName=(d,year=true)=>{let [y,m,q]=d.split('-');return (year?y+' 年 ':'')+Number(m)+' 月 '+Number(q)+' 日'};
+const byId=new Map(data.events.map(e=>[e.id,e]));
+const readings=data.readings||[],comparisons=data.comparisons||[];
+const extracts=id=>readings.filter(row=>row[0]===id);
+function jump(id){
+  const when=byId.get(id).at.slice(5).replace('-','/');
+  return '<a class="jump" href="#'+esc(id)+'" data-jump="'+esc(id)+'" title="'+esc(byId.get(id).title)+'">'+when+' ↗</a>';
+}
+el('compareButton').hidden=!comparisons.length;
+el('compare').innerHTML=comparisons.map(c=>'<section class="cross"><h2>'+esc(c.title)+'</h2><p>'+esc(c.intro)+'</p><ul>'+c.rows.map(([id,label,description])=>'<li>'+jump(id)+'<b>'+esc(label)+'</b><span>'+esc(description)+'</span></li>').join('')+'</ul></section>').join('');
+if(readings.length)el('readings').innerHTML='<h2>材料摘记</h2>'+readings.map(([id,label,description])=>'<section class="reading"><h3>'+jump(id)+esc(label)+'</h3><p>'+esc(description)+'</p></section>').join('');
+for(const [field,prop] of [['filter','topic'],['kind','kind']]){
+  for(const x of new Set(data.events.map(e=>e[prop])))el(field).add(new Option(x,x));
+  el(field).onchange=render;
+}
+function story(e){
+  const iso=e.at.length===10?e.at:e.at.replace(' ','T')+'+08:00';
+  return '<article id="'+esc(e.id)+'" class="entry"><div class="timebox"><time datetime="'+iso+'">'+(e.at.length===10?e.at.slice(5).replace('-','/'):e.at.slice(-5))+'</time><span>'+esc(e.clock)+'</span></div>'+
+    '<div class="story"><div class="meta"><span class="badge" data-kind="'+esc(e.kind)+'">'+esc(e.kind)+'</span>'+esc(e.topic)+'</div><h3>'+esc(e.title)+'</h3><p>'+esc(e.text)+'</p>'+
+    '<details><summary>'+(extracts(e.id).length?'核查说明与材料摘记':'核查说明')+'</summary><p>'+esc(e.note)+'</p>'+
+    (e.loc?'<p class="extract"><b>资料出处</b>'+esc(e.loc)+'</p>':'')+
+    extracts(e.id).map(([,label,description])=>'<p class="extract"><b>'+esc(label)+'</b>'+esc(description)+'</p>').join('')+'</details></div></article>';
+}
+function render(){
+  const query=el('search').value.trim().toLowerCase(),topic=el('filter').value,kind=el('kind').value;
+  const matches=data.events.filter(e=>(!topic||e.topic===topic)&&(!kind||e.kind===kind)&&[e.title,e.text,e.at,e.note,e.loc,e.topic,e.kind,...extracts(e.id).flatMap(r=>r.slice(1)),e.clock].join(' ').toLowerCase().replace(/[\s,，]/g,'').includes(query.replace(/[\s,，]/g,''))).sort((a,b)=>direction*a.at.slice(0,10).localeCompare(b.at.slice(0,10))||direction*(data.events.indexOf(a)-data.events.indexOf(b)));
+  const groups=new Map();
+  for(const e of matches){
+    const d=e.at.slice(0,10);
+    if(!groups.has(d))groups.set(d,[]);
+    groups.get(d).push(e);
+  }
+  el('count').textContent=matches.length+' 条记录';
+  el('dates').innerHTML=[...groups].map(([d,a],i)=>'<a class="'+(i===0?'current':'')+'" href="#d'+d+'">'+dateName(d,false)+'<span>'+a.length+'</span></a>').join('');
+  el('entries').innerHTML=[...groups].map(([d,a])=>'<section class="group" id="d'+d+'"><div class="grouphead"><h2>'+dateName(d)+'</h2><span>'+a.length+' 条记录</span></div>'+a.map(story).join('')+'</section>').join('');
+  if(observer)observer.disconnect();
+  if(!matches.length){
+    el('entries').innerHTML='<div class="blank"><p>没有符合当前条件的记录。</p><button id="reset">清除筛选</button></div>';
+    el('reset').onclick=()=>{el('filter').value=el('search').value=el('kind').value='';render()};
+    return;
+  }
+  const days=[...document.querySelectorAll('.group')],anchors=[...el('dates').children];
+  if('IntersectionObserver' in window){
+    observer=new IntersectionObserver(()=>{
+      let current=0;
+      days.forEach((d,i)=>{if(d.getBoundingClientRect().top<=window.innerHeight*.34)current=i});
+      anchors.forEach((a,i)=>a.classList.toggle('current',i===current));
+    },{rootMargin:'0px 0px -66% 0px'});
+    days.forEach(d=>observer.observe(d));
+  }
+}
+el('search').oninput=render;
+el('order').onclick=()=>{direction*=-1;el('order').querySelector('span').textContent=direction===-1?'最新在前':'最早在前';render()};
+function showView(key){
+  for(const b of document.querySelectorAll('[data-tab]')){
+    const active=b.dataset.tab===key;
+    el(b.dataset.tab).hidden=!active;
+    b.setAttribute('aria-pressed',String(active));
+  }
+}
+for(const button of document.querySelectorAll('[data-tab]'))button.onclick=()=>{
+  showView(button.dataset.tab);
+  if(button.dataset.tab!=='line')location.hash=button.dataset.tab;
+  else if(location.hash)location.hash='line';
+};
+function navigate(){
+  const id=location.hash.slice(1);
+  if(!id)return;
+  if(['line','history','sources','compare'].includes(id)){
+    if(id==='compare'&&!comparisons.length)return;
+    showView(id);
+    document.querySelector('.tabs').scrollIntoView();
+    return;
+  }
+  if(byId.has(id)||/^d\d{4}-\d\d-\d\d$/.test(id)){
+    showView('line');
+    if(!el(id)){el('filter').value=el('search').value=el('kind').value='';render()}
+    el(id)?.scrollIntoView({block:'start'});
+  }
+}
+window.addEventListener('hashchange',navigate);
+el('foot').textContent=data.foot+'　·　北京时间';
+el('log').innerHTML=data.checks.map(c=>'<section><time>'+esc(c.time)+'</time><p>'+esc(c.description)+'</p></section>').join('');
+el('print').onclick=()=>window.print();
+let saved;
+window.onbeforeprint=()=>{saved=[...document.querySelectorAll('details:not([open])')];saved.forEach(d=>d.open=true)};
+window.onafterprint=()=>saved?.forEach(d=>d.open=false);
+render();
+navigate();
+</script>
+</body>
+</html>
