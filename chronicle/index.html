@@ -1,185 +1,658 @@
 <!doctype html>
-<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer">
-<meta name="robots" content="noindex,nofollow,noarchive"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self'; form-action 'none'"><title>本质哥创业纪实 · 三卷修订本</title>
-<style>
-:root{--paper:#f9f6ed;--shade:#f1ecdf;--ink:#232d2a;--jade:#213e3a;--faded:#64695e;--line:#d6cdbb;--red:#9e3923;--gold:#806133;--size:19px;--song:"Songti SC",STSong,"Noto Serif CJK SC","Source Han Serif SC",SimSun,serif;--hei:"Microsoft YaHei UI","PingFang SC",sans-serif}
-*{box-sizing:border-box}html{scroll-padding-top:76px}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.8 var(--song)}a{color:var(--red);text-decoration:none}a:hover,button:hover{text-decoration:underline;text-underline-offset:4px}button,select,input{font:inherit;color:inherit}button,select,summary{cursor:pointer}button{border:none;background:none;padding:0}body:has(dialog[open]){overflow:hidden}h1,h2,h3,p{margin:0}button:disabled{cursor:default;opacity:.45}nav{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line);z-index:4;font:14px var(--hei)}nav>div{display:flex;align-items:center;justify-content:space-between;max-width:1150px;margin:auto;height:58px;padding:0 22px;gap:14px}
-nav a,nav button{white-space:nowrap;color:var(--ink)}nav .brand{font:700 19px var(--song);letter-spacing:.12em;margin-right:auto}nav b{color:var(--red);padding-right:8px}nav i{width:1px;height:15px;background:var(--line)}nav button{padding:6px 2px}
-#bar{padding:0;position:absolute;max-width:none;bottom:-1px;left:0;height:2px;background:var(--red);width:0}
-main{width:min(990px,91%);margin:30px auto 60px}
-.cover{position:relative;background-color:var(--jade);color:#fff8df;text-align:center;border:1px solid #203432;box-shadow:0 5px 15px #392e1617;padding:69px 26px 61px 48px;isolation:isolate;background-image:repeating-linear-gradient(94deg,#ffffff02 0 1px,transparent 2px 6px),repeating-linear-gradient(0deg,#ffffff02 0 1px,transparent 2px 5px)}
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self'; form-action 'none'">
+<title>另开一桌 · 交嵘创始人张林的一个月</title>
+<style>:root{--paper:#faf8f0;--shade:#f1ecdf;--ink:#242e2a;--jade:#193b37;--faded:#62695e;--line:#d6cdbb;--red:#943820;--gold:#7b5b33;--size:19px;--song:"Songti SC",STSong,"Noto Serif CJK SC","Source Han Serif SC",SimSun,serif;--hei:"Microsoft YaHei UI","PingFang SC",sans-serif}
+*{box-sizing:border-box}
+html{scroll-padding-top:76px}
+body{background:var(--paper);color:var(--ink);font:16px/1.8 var(--song);margin:0}
+a{color:var(--red);text-decoration:none}
+a:hover,button:hover{text-decoration:underline;text-underline-offset:4px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+.cover a:focus-visible{outline-color:#f4e3bb}
+h1,h2,h3,p{margin:0}
+button,input{font:inherit;color:inherit}
+button,summary{cursor:pointer}
+button{background:transparent;border:none;padding:8px 0}
+button[disabled]{opacity:.4}
+nav{position:sticky;top:0;z-index:3;background:var(--paper);border-bottom:1px solid var(--line);font:14px/1.65 var(--hei)}
+nav>div{padding:0 22px;height:56px;max-width:1140px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:24px}
+nav a,nav button{white-space:nowrap;color:var(--ink)}
+nav .brand{margin-right:auto;font:700 19px var(--song);letter-spacing:.15em}
+nav a:last-child{color:var(--red)}
+nav i{height:16px;border-left:1px solid var(--line)}
+#bar{position:absolute;bottom:-1px;left:0;height:2px;padding:0;max-width:none;background:var(--red);width:0%}
+main{width:min(960px,91%);margin:32px auto 60px}
+.cover{position:relative;isolation:isolate;background:var(--jade);color:#fff8df;text-align:center;border:1px solid #203432;box-shadow:0 5px 15px #392e1617;padding:50px 25px 46px 48px;background-image:repeating-linear-gradient(94deg,#ffffff02 0 1px,transparent 2px 6px),repeating-linear-gradient(0deg,#ffffff02 0 1px,transparent 2px 5px)}
 .cover:before{content:"";position:absolute;inset:12px 12px 12px 34px;border:3px double #bfac79a8;z-index:-1}
 .binding{position:absolute;left:15px;top:8%;bottom:8%;border-right:2px solid #dbceaa;display:flex;flex-direction:column;justify-content:space-between}
 .binding i{position:relative;display:block;width:5px;height:5px;border-radius:50%;background:#182220;box-shadow:0 0 0 2px #ad9b6c;left:3px}
 .binding i:after{content:"";position:absolute;right:2px;width:18px;top:2px;border-top:2px solid #dbceaa}
-.kicker{font:14px var(--hei);color:#dfcea4;letter-spacing:.48em}
-h1{font:700 clamp(30px,6.4vw,65px)/1.5 var(--song);letter-spacing:.11em;margin:24px auto 21px}
-.seal{color:#fbecd3;border:3px double #e9c09c;outline:2px solid #a23e2b;font:700 16px/1.1 var(--song);background:#a23e2b;padding:4px;display:inline-block;transform:rotate(-4deg);vertical-align:middle;letter-spacing:1px;margin-left:7px}
-.year{font:14px Georgia,serif;color:#e2d5b4;letter-spacing:.13em;line-height:1.5}
-.open{display:flex;flex-wrap:wrap;gap:15px 30px;justify-content:center;margin:27px auto 0;font:16px var(--song)}.open a{color:#f4e3bb;border-bottom:1px solid #b79e6e;padding-bottom:4px}
-.lead{max-width:680px;margin:40px auto;font-size:18px;line-height:2;text-align:justify;padding:0 12px}.lead strong{font-weight:400;color:var(--red)}
-.intro{max-width:720px;margin:28px auto 65px;font:15px/1.85 var(--hei);color:var(--faded)}
-.intro summary{color:var(--gold);text-align:center}.intro p{margin-top:12px}
-h2{font-size:clamp(26px,3vw,34px);line-height:1.55;letter-spacing:.11em}h3{font-size:21px;margin:28px 0 7px}
-.eyebrow{color:var(--red);font:600 15px/2 var(--song);letter-spacing:.32em;margin-bottom:8px}
-#contents{max-width:850px;margin:0 auto 84px;border-top:4px double var(--line);border-bottom:4px double var(--line);padding:25px 0}#contents>h2{text-align:center;font-size:26px;letter-spacing:.6em;padding-left:.6em}
-.toc{column-count:2;column-gap:9%;margin:20px auto;width:95%}.vtitle{font:600 18px/2.4 var(--song);letter-spacing:.18em;border-bottom:1px solid var(--gold);color:var(--gold);break-after:avoid}.vtitle b{color:var(--red)}
-.ct{display:flex;align-items:center;gap:18px;line-height:1.55;letter-spacing:.09em;color:var(--ink);border-bottom:1px dotted var(--line);padding:13px 0;break-inside:avoid}
-.ct em{font:italic 18px Georgia;color:var(--red)}.ct span br{display:none}.ct span br:after{content:' '}.ct span{white-space:normal}.ct span br+span{margin-left:1em}
-.links{display:flex;justify-content:center;gap:12px 24px;flex-wrap:wrap;color:var(--red);font:14px var(--hei);margin:32px auto 2px}
-.divide{background:var(--shade);text-align:center;border-block:1px solid var(--line);padding:46px 24px;max-width:850px;margin:62px auto}
-.divide>div{color:var(--red);letter-spacing:.4em}.divide h2{font-size:36px;letter-spacing:.27em;padding-left:.27em;margin:5px auto 14px}.divide p{max-width:28em;margin:auto;font-size:17px}.divide a{display:inline-block;font:14px/2 var(--hei);margin-top:12px}
-article,.sup{max-width:715px;margin:0 auto 64px;padding-top:20px}article header{text-align:center;margin:0 0 36px}article h2 span{display:inline-block;white-space:nowrap;margin:0 .35em;font-size:clamp(23px,3.65vw,31px);letter-spacing:.07em}
-.dt{font:13px/1.8 var(--hei);letter-spacing:.04em;color:var(--faded);margin-top:13px}.dt i{display:inline-block;height:8px;width:1px;background:var(--gold)}
-.story{font-size:var(--size);line-height:2.04;letter-spacing:.034em;text-align:justify;line-break:strict;overflow-wrap:anywhere}
-.story p{text-indent:2em;margin:.7em 0;widows:2;orphans:2}.story p:first-child{text-indent:0}.story p:first-child:first-letter{color:var(--red);font-size:1.5em;font-weight:bold}
-.plates{display:flex;flex-wrap:wrap;gap:14px;margin:29px 0}.plates a,.grid a{flex:1 1 136px;max-width:221px;display:block;line-height:1.55;color:var(--ink);font-size:15px}.plates img,.grid img{width:100%;height:160px;object-fit:contain;background:#eee9dd;display:block;border:1px solid var(--line);margin-bottom:6px}.plates a:hover img,.grid a:hover img{border-color:var(--red)}small{display:block;font:12px/1.8 var(--hei);color:var(--gold)}
-.evidence,.foot{border-top:1px solid var(--line);padding:15px 0;font:14px/1.7 var(--hei);color:var(--faded);display:flex;justify-content:space-between;align-items:start;gap:16px}
-.evidence{margin-top:28px}.evidence button{color:var(--red);flex-shrink:0}.refs{display:flex;flex-wrap:wrap;gap:5px 13px;margin:8px 0 4px;font:13px/1.8 var(--hei)}.refs a{border-bottom:1px dotted var(--line)}
-.foot{border-bottom:3px double var(--line)}.foot a{color:var(--gold)}.sup{border-top:3px double var(--gold);padding:35px 0}.sup>p{margin:15px 0 25px;font-size:17px;text-align:justify}.money{border-top:1px solid var(--line);display:grid;grid-template-columns:96px 1fr;padding:18px 0 12px}.money time{font:italic 16px/2 Georgia,var(--song);color:var(--red)}.money strong{font-size:19px;margin-right:1em}.money span{display:inline-block;font:14px var(--hei);color:var(--gold)}
-footer{border-top:1px solid var(--line);font:14px/1.8 var(--hei);color:var(--faded);text-align:center;margin-top:32px;padding:25px}
-dialog{width:min(94vw,1080px);height:90vh;max-height:94dvh;padding:0;border:1px solid var(--line);background:var(--paper);color:inherit}
-dialog::backdrop{background:#17201fe0}dialog[open]{display:flex;flex-direction:column}
-.tools{padding:14px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;font:14px var(--hei);border-bottom:1px solid var(--line)}
-.tools>:first-child{margin-right:auto}.tools b{font:700 19px var(--song)}.tools button,.tools a,.tools input,.tools select{border:1px solid var(--line);padding:7px 10px;background:transparent;max-width:100%}.tools button:last-child{color:var(--red)}
-#list{overflow:auto;padding:16px 20px;flex:1}#count{font:14px var(--hei);margin-bottom:12px;color:var(--faded)}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:16px}.grid a{max-width:none}.grid img{height:204px}.grid small{font-size:13px}.grid span{font-size:13px;color:var(--faded)}
-.row{display:grid;grid-template-columns:102px 145px 90px 1fr;gap:6px;padding:9px 0;border-bottom:1px solid var(--line);font:14px/1.8 var(--hei)}.row button{color:var(--red)}.row time{font-variant-numeric:tabular-nums;color:var(--faded)}
-#photo{width:min(97vw,1350px);height:95vh;max-height:97dvh}#view{overflow:auto;flex:1;background:#262c2a;text-align:center}#view img{display:block;margin:auto;max-width:100%;max-height:100%;width:auto;height:auto;cursor:zoom-in}#view.wide img{max-height:none;width:min(100%,920px);cursor:zoom-out}
-#view.natural img{max-width:none;max-height:none;cursor:zoom-out}#cap{padding:8px 16px;text-align:center;font:14px/1.6 var(--hei)}
-@media(max-width:930px){.ct span br{display:block}.ct span br+span{margin-left:0}.toc{column-gap:7%}}
-@media(max-width:690px){.brand{display:none}nav>div{gap:9px;height:49px;padding:0 12px}main{margin:18px auto;width:90%}h1{font-size:clamp(24px,7.2vw,40px);letter-spacing:.04em}.seal{font-size:11px;margin-left:2px;padding:2px}.cover{padding:45px 10px 40px 33px}.cover:before{inset:8px 8px 8px 27px}.kicker{font-size:12px;letter-spacing:.25em}.year{font-size:12px;letter-spacing:.035em}.lead{font-size:17px;margin:23px auto;padding:0}.open{font-size:14px;gap:18px}.toc{font-size:15px;column-gap:5%;width:100%}.ct{gap:6px;letter-spacing:0}.ct em{font-size:14px}.vtitle{letter-spacing:.02em;font-size:15px}.vtitle b{display:block;line-height:1}.ct span{white-space:nowrap}.intro{margin-bottom:35px}article h2 span{display:block;line-height:1.55}.dt{font-size:12px;letter-spacing:0}.dt i{display:none}.story{line-height:1.95;font-size:calc(var(--size) - 1px);letter-spacing:.02em}.plates a{max-width:48%}.evidence{flex-wrap:wrap;gap:7px}.money{grid-template-columns:74px 1fr}.money time{font-size:13px}.tools{padding:8px;gap:6px;font-size:13px}.tools b{font-size:15px}.tools button,.tools a,.tools input,.tools select{padding:6px}.row{grid-template-columns:80px 1fr}.grid{grid-template-columns:repeat(2,1fr);gap:10px}#list{padding:10px}.grid img{height:155px}}
-@media(max-width:360px){.ct{font-size:13px}.ct em{font-size:12px}.seal{display:none}nav>div{gap:5px}}
-@media print{body{background:white}main{width:100%;margin:0}.cover,.divide{color:#141d1b;background:white}.cover{border:none}.binding,.open,nav,.foot,dialog,.tools,.links,.evidence,.intro{display:none!important}.kicker,.year{color:#34352a}.divide{break-before:page;break-after:avoid;margin:16px auto}article{margin:0 auto 25px}article+article,.sup,#contents{break-before:page}.story{font-size:12pt;line-height:1.78}.story p{margin:.35em 0}.plates{break-inside:avoid}.plates img{height:85px}.ct{padding:7px 0}.money{break-inside:avoid}}
-
-.strip{margin:32px 0;padding:17px 19px;background:var(--shade);border-top:3px double var(--gold);border-bottom:1px solid var(--line)}
-.strip figcaption{font-weight:bold;letter-spacing:.07em}.strip>div{display:flex;gap:8px;margin:12px 0}.strip>div>div{flex:auto;border-left:1px solid var(--line);padding-left:12px}
-.strip span{font:14px var(--hei);color:var(--faded)}.strip strong{display:block;color:var(--red);font-size:clamp(16px,3vw,23px)}
-.refs span{color:var(--faded)}#results{overflow:auto;padding:5px 22px 24px}#results a{display:block;padding:14px 0;border-bottom:1px solid var(--line)}#results a span{display:block;color:var(--ink);font-size:16px;line-height:1.75}#find{width:100%}.tools form{flex:1}.plates{justify-content:center}.plates a:only-child{max-width:360px}.plates a:only-child img{height:222px}.grid{grid-template-columns:repeat(auto-fill,minmax(193px,1fr))}
-@media(max-width:620px){.grid{grid-template-columns:1fr 1fr}.strip{padding:14px 9px}.strip>div>div{padding-left:5px}.strip span{font-size:12px}.strip>div{gap:4px}.strip figcaption{font-size:15px}}
-@media print{.strip{break-inside:avoid}}
-.foot{flex-wrap:wrap}.story p:last-child{margin-bottom:26px}.trace{display:block;font:14px/1.8 var(--hei);color:var(--gold);margin:14px 0}
-#contents{max-width:960px}
-.toc{columns:auto;width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3.3vw,44px);align-items:start}
-.vtitle a{display:block;color:var(--gold);letter-spacing:.13em}
-.ct{justify-content:flex-start;line-height:1.65;gap:clamp(12px,2vw,24px);font-size:17px;padding:11px 0}
-.ct>span>span{display:block;white-space:nowrap}
-.ct span br{display:none}
-.ct span br+span{margin-left:0}
-.ct em{min-width:1.5em;text-align:center}
-.divide>div{letter-spacing:.3em}
-.divide>.range{margin-top:8px;font:14px/1.7 var(--hei);letter-spacing:.08em;color:var(--faded)}
-.vtitle,.divide,article{scroll-margin-top:12px}
-.foot{align-items:center;gap:10px;flex-wrap:wrap}
-.foot .back{margin-right:auto}
-.foot .next{margin-left:auto}
-.trace{margin:4px 0}
-.traces{margin:26px 0 16px}
-.traces .trace:only-child{margin:12px 0}
-.smallprint{font:15px/1.9 var(--hei);color:var(--faded)}
-@media(max-width:840px){nav>div{gap:12px}.brand{font-size:16px!important;letter-spacing:0!important}.ct{font-size:16px;gap:10px}.toc{gap:18px}.vtitle a{font-size:16px;letter-spacing:.08em}}
-@media(max-width:705px){.brand{display:none}.toc{grid-template-columns:1fr;gap:30px}.tocvol{width:min(100%,440px);margin:auto}.ct{gap:14px;letter-spacing:0;font-size:16px}.ct>span>span{display:inline}.ct span br+span{margin-left:1em}.vtitle{text-align:center}.vtitle b{display:inline}.vtitle a{font-size:18px}.open{gap:10px 17px}.divide{margin:40px auto;padding:35px 14px}.divide>.range{font-size:13px}nav>div{justify-content:space-between;gap:5px;font-size:14px}nav i{display:none}}
-@media(max-width:390px){.ct{font-size:15px;gap:8px}.ct span br+span{margin-left:.65em}.year{letter-spacing:0}.open{font-size:14px;gap:12px}nav>div{gap:3px;font-size:13px;padding:0 8px}.cover h1{letter-spacing:.035em;font-size:clamp(19px,5.6vw,22px)}}
-@media(max-width:317px){.ct>span>span{display:block}.ct span br+span{margin-left:0}}
-@media print{.toc{grid-template-columns:repeat(3,1fr);gap:12pt}.ct{padding:5pt 0;font-size:10.5pt;gap:5pt}.ct>span>span{display:block}.ct span br+span{margin-left:0}.traces{display:none}.vtitle a{font-size:12pt}#contents{break-inside:avoid}.ct em{font-size:12pt}}
+.kicker{font:14px var(--song);color:#dfcea4;letter-spacing:.3em}
+h1{font:700 clamp(45px,7.2vw,74px)/1.4 var(--song);letter-spacing:.19em;padding-left:.19em;margin:15px auto 8px}
+.subtitle{font-size:clamp(17px,2.3vw,22px);letter-spacing:.15em}
+.open{display:flex;gap:28px;justify-content:center;font:16px/1.7 var(--song);margin-top:24px}
+.open a{color:#f4e3bb;border-bottom:1px solid #b79e6e}
+.open a:hover{text-decoration:none;color:white;border-color:white}
+#preface,.chapter,#sources{max-width:710px;margin:0 auto}
+#preface{margin:46px auto}
+.story{font-size:var(--size);line-height:2.02;letter-spacing:.03em;text-align:justify;line-break:strict;overflow-wrap:anywhere}
+.story p{margin:.78em 0;text-indent:2em;widows:2;orphans:2}
+.story p:first-child{text-indent:0}
+.story p:first-child:first-letter{color:var(--red);font-size:1.43em;font-weight:bold;line-height:1}
+.story .alone{text-indent:0;text-align:center;font-weight:bold;letter-spacing:.1em;margin:1.6em 0;color:var(--jade)}
+#contents{max-width:850px;margin:45px auto 68px;padding:24px 16px 28px;border-block:4px double var(--line)}
+#contents h2{text-align:center;font-size:24px;letter-spacing:.38em;padding-left:.38em}
+.toc{column-count:2;column-gap:9%;margin:16px auto 0}
+.toc a{display:flex;align-items:baseline;padding:10px 0;break-inside:avoid;gap:20px;color:var(--ink);border-top:1px dotted var(--line);font-size:17px}
+.toc em{font:italic 17px Georgia;color:var(--red);width:1.65em;text-align:center}
+.toc a:nth-child(7n+1){border-top:0}
+.chapter{padding-top:10px;margin-bottom:70px}
+.chapter header{text-align:center;margin:0 0 32px}
+.eyebrow{font-size:15px;letter-spacing:.3em;color:var(--red);margin-bottom:7px}
+h2{font-size:clamp(25px,3.4vw,33px);line-height:1.48;letter-spacing:.11em}
+.alias{display:block;height:0}
+.chapter details{margin-top:28px;font:14px/1.7 var(--hei)}
+summary{color:var(--gold);padding:9px 0;width:fit-content}
+details a{display:flex;align-items:baseline;gap:18px;padding:7px 0;color:var(--ink)}
+time{font:15px Georgia;color:var(--red);font-variant-numeric:tabular-nums;white-space:pre}
+.foot{margin-top:8px;padding:16px 0;border-block:1px solid var(--line);font:14px/1.65 var(--hei);display:grid;grid-template-columns:1fr auto 1fr;gap:12px}
+.foot a:last-child{text-align:right}
+.end{font:15px var(--song);color:var(--red);text-align:center;letter-spacing:.3em;margin:40px auto}
+#sources h2{font-size:25px;margin-bottom:20px}
+#sources p{font-size:17px;margin:12px 0;text-align:justify}
+#sources ul{padding:0;margin:24px auto;list-style:none}
+#sources li{display:grid;grid-template-columns:150px auto;gap:12px;border-top:1px solid var(--line);padding:13px 0}
+#sources li>span{color:var(--faded);font:14px/2 var(--hei)}
+.link-end{font:inherit;white-space:nowrap}
+footer{padding-top:24px;border-top:3px double var(--line);text-align:center;display:flex;justify-content:center;gap:30px;font:14px/1.6 var(--hei)}
+body:has(dialog[open]){overflow:hidden}
+dialog{color:var(--ink);background:var(--paper);border:1px solid var(--line);padding:0;width:min(92vw,680px);height:min(76dvh,740px)}
+dialog::backdrop{background:#152621c4}
+dialog[open]{display:flex;flex-direction:column}
+form{display:flex;font:15px/1.6 var(--hei);gap:20px;align-items:center;padding:16px 22px;border-bottom:1px solid var(--line)}
+input{min-width:0;flex:1;padding:7px 10px;border:1px solid var(--line);background:transparent}
+form button{color:var(--red)}
+#results{overflow:auto;padding:12px 22px 25px}
+#results a{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
+#results a span{display:block;color:var(--ink);margin-top:5px}
+mark{background:#f4dfb4;color:inherit}
+@media(max-width:760px){
+nav>div{padding:0 14px;gap:10px;height:49px}
+main{margin-top:18px}
+.toc{column-gap:5%}.toc a{gap:9px;font-size:16px}
+}
+@media(max-width:650px){
+nav .brand,nav i{display:none}
+main{width:90%}
+.cover{padding:35px 16px 33px 34px}.cover:before{inset:8px 8px 8px 27px}
+.kicker{font-size:12px;letter-spacing:.18em}.subtitle{letter-spacing:.07em;font-size:16px}
+.open{gap:17px;font-size:15px;margin-top:20px}
+#preface{margin:30px auto}
+#contents{padding:20px 0;margin:32px auto 42px}
+.toc{column-count:1;max-width:380px}
+.toc a{gap:20px;font-size:17px;padding:9px 0}
+.toc a:nth-child(8){border-top:1px dotted var(--line)}
+.story{line-height:1.95;letter-spacing:.02em}
+.chapter header{margin-bottom:26px}
+.chapter{margin-bottom:52px}
+details a{display:block}time{display:block;margin-bottom:4px}
+#sources li{display:block}#sources li>span{display:block;font-size:13px}
+form{padding:13px;gap:13px}input{font-size:16px}
+}
+@media(max-width:370px){
+nav>div{padding:0 8px;font-size:13px;gap:3px}h1{letter-spacing:.1em}h2{font-size:22px}
+.subtitle{font-size:14px}.open{font-size:14px}.kicker{letter-spacing:.13em}
+}
+@media print{
+body{background:white;color:black}nav,dialog,.open,.binding,.foot,article details,footer{display:none!important}
+main{width:100%;margin:0}.cover{background:white;border:none;box-shadow:none;color:black;padding:20pt 0}
+.cover:before{display:none}.kicker{color:black}
+#contents,.chapter,#sources{break-before:page}.chapter{margin-bottom:0}
+#preface{margin:20pt 0}.story{font-size:12pt;line-height:1.72}.story p{margin:.5em 0}
+.toc{column-count:2}.toc a{font-size:12pt}
+}
 </style></head>
 <body id="top">
-<nav><div><a href="#top" class="brand"><b>卷</b>本质哥创业纪实</a><a href="#contents">目次</a><a href="#vA">上卷</a><a href="#vB">中卷</a><a href="#vC">下卷</a><a href="#account">校记</a><i></i><button id="finder">检索</button><i></i><button id="smaller" aria-label="减小字号">字−</button><button id="bigger" aria-label="放大字号">字+</button></div><div id="bar"></div></nav>
+<nav aria-label="阅读导航"><div><a class="brand" href="#top">另开一桌</a>
+<a href="#contents">目次</a><a href="#chapter-14">终章</a><a href="#sources">取材</a><i></i>
+<button id="finder">检索</button><button id="smaller" aria-label="减小字号">字−</button><button id="bigger" aria-label="放大字号">字＋</button><i></i>
+<a href="../">时间线 ↗</a></div><div id="bar"></div></nav>
 <main>
-<section class="cover"><div class="binding"><i></i><i></i><i></i><i></i></div>
-<div class="kicker">交嵘 · 章回纪事 · 完结本</div>
-<h1>本质哥创业纪实<span class="seal">三卷<br>修订</span></h1>
-<div class="year">2026.11.17　—　2026.12.18　／　凡二十二回</div>
-<div class="open"><a href="#ch1">从头读起</a><a href="#contents">三卷目次</a><a href="#ch22">读终章</a></div></section>
-<div class="lead">十一月，张总说要替那些埋头做事、还没被人看见的人<strong>另开一桌</strong>。他想请十个朋友吃饭，每人带个主意来。十二月，果然有一桌坐了七人。待到次日散席，桌边只剩他自己。那顿十个人的饭，究竟吃成了没有？</div>
-<details class="intro"><summary>凡例与取材范围</summary><p>上卷从一纸招贤写到张总辞别。中卷循着两日间的邀约和答复，记一桌人怎样聚散。下卷从散席后的一句提问写起，末两回回看早年的生意和一场小小的答问。</p><p>张总、本质哥均为叙事称呼。书中隐去姓名、账号和往来出处。自述、转述与回忆各依所见叙说。戏拟、设问与评点随文标明。第十八回试纸杯一节出自戏拟，未见相应的实机演示。</p><p>各回日期取所叙事情或材料传来的时间。时刻一律用北京时间。遇见同一封信的长短两版，分记传到的先后。卷末另有钱数校记，各回附有时间线中可对读的条目。</p></details>
-<section id="contents"><h2>目次</h2><div class="toc"><div class="tocvol"><div class="vtitle"><a href="#vA"><b>上卷</b>　另开一桌</a></div><a class="ct" href="#ch1"><em>01</em><span><span>一纸招贤惊夜客</span><br><span>两行大数费筹量</span></span></a><a class="ct" href="#ch2"><em>02</em><span><span>十年大计分四步</span><br><span>一席长谈引五问</span></span></a><a class="ct" href="#ch3"><em>03</em><span><span>两道红痕添筹码</span><br><span>一张新桌问本钱</span></span></a><a class="ct" href="#ch4"><em>04</em><span><span>限时交卷迟三分</span><br><span>劝人补课逢双问</span></span></a><a class="ct" href="#ch5"><em>05</em><span><span>夜半故人谈石榴</span><br><span>午间新业再招贤</span></span></a><a class="ct" href="#ch6"><em>06</em><span><span>旧账重分两百万</span><br><span>新名先定本质哥</span></span></a><a class="ct" href="#ch7"><em>07</em><span><span>十人小聚先招友</span><br><span>千卡长租细算钱</span></span></a><a class="ct" href="#ch8"><em>08</em><span><span>九分钟内三番答</span><br><span>一声别后众人传</span></span></a></div><div class="tocvol"><div class="vtitle"><a href="#vB"><b>中卷</b>　上桌下桌</a></div><a class="ct" href="#ch9"><em>09</em><span><span>千亿分来成四笔</span><br><span>七人转眼只余三</span></span></a><a class="ct" href="#ch10"><em>10</em><span><span>两路传书差四秒</span><br><span>满堂看客猜褒贬</span></span></a><a class="ct" href="#ch11"><em>11</em><span><span>两篇习题争分秒</span><br><span>一行撮要误先生</span></span></a><a class="ct" href="#ch12"><em>12</em><span><span>一封邀约催当日</span><br><span>几处传闻共一篇</span></span></a><a class="ct" href="#ch13"><em>13</em><span><span>三年算力争先订</span><br><span>一纸合同索未成</span></span></a><a class="ct" href="#ch14"><em>14</em><span><span>夜半答题得满分</span><br><span>纸边余字续前书</span></span></a><a class="ct" href="#ch15"><em>15</em><span><span>通话只求一分钟</span><br><span>散席只留东道主</span></span></a></div><div class="tocvol"><div class="vtitle"><a href="#vC"><b>下卷</b>　散席以后</a></div><a class="ct" href="#ch16"><em>16</em><span><span>一纸招贤添两职</span><br><span>半幅空白算毕业</span></span></a><a class="ct" href="#ch17"><em>17</em><span><span>旧日邀人教功课</span><br><span>新来上网问头条</span></span></a><a class="ct" href="#ch18"><em>18</em><span><span>五十块钱重入戏</span><br><span>一只纸杯再上桌</span></span></a><a class="ct" href="#ch19"><em>19</em><span><span>隔桌惊闻一万亿</span><br><span>回头细算一堂课</span></span></a><a class="ct" href="#ch20"><em>20</em><span><span>张总托人寻贵客</span><br><span>贵客托人觅张总</span></span></a><a class="ct" href="#ch21"><em>21</em><span><span>一纸合约催开业</span><br><span>六页旧谈话投资</span></span></a><a class="ct" href="#ch22"><em>22</em><span><span>千言万语收三卷</span><br><span>十人一席可曾开</span></span></a></div></div><div class="links"><a href="#account">钱数校记</a><a href="#records">存卷说明</a><a href="../index.html">事件时间线 ↗</a></div></section><section class="divide" id="vA"><div>上卷</div><h2>另开一桌</h2><div class="range">第一回至第八回</div><p>一张招贤榜引来五个问题。公司还在征名，张总先给自己取好了名字。</p></section><article id="ch1"><header><div class="eyebrow">上卷　·　第一回</div><h2><span>一纸招贤惊夜客</span><span>两行大数费筹量</span></h2><div class="dt">11 月 17 日深夜至 18 日中午　·　正文 831 字</div></header><div class="story"><p>话说二〇二六年十一月十七日，夜里十一点二十五分，一纸招贤辗转传来。东家叫交嵘。传信的人遮去了姓名，把那幅长纸从头铺到尾，末了只问了一句。</p><p>这消息当真么？</p><p>看招贤榜，照例先看招什么人，给多少薪水。这一晚，先开口的几位径直翻到第三条。上写首轮要融三十亿，估值三百亿。下面还留着一行，待这一轮办完，往后再分批筹措。有人忙着拿前后两个数作比，有人已替东家相中一家现成的公司，打趣说，有这么多钱，何必费工夫从头训练模型，买来岂不省事？</p><p>这笔买卖先别忙着做。三百亿是东家估的身价，头一回打算往钱柜里收的，纸上写着三十亿。至于这个亿字前头省了哪一种钱，翻来覆去看，没见写明。</p><p>且从头读起。东家想给机器人造个通用的物理大脑。起初只卖一样本领。譬如你造得一条好手臂，手指也灵巧，偏听不懂主人吩咐，把机器接到交嵘的模型上，便能请它出主意，下一步该去拿什么，往哪里放。两家靠一个接口做生意。</p><p>翻到第五条，东家将来连那条手臂也想自己造。再往远处，还有芯片、存储。厂商今日做顾客，来日做什么，已有得商量了。</p><p>再往下是一段履历。按年一节，先讲办公司，再讲大规模训练，后来又管数据与评测。有人一口气读下来，以为这几节各写一员干将，待旁人指给他看，才发觉从头到尾写的是同一个人。</p><p>这便是本书的主人公。诸位且随我叫他一声张总。至于书名上那三个字，得再等三天，才轮到他自己来取。</p><p>履历里有一笔旧生意，营收过了两百万。有人取个整数，拿三百亿来除，报出十五万倍。这个数后来还进过一篇撮要。</p><p>烦看官也拨一拨算盘。只当两边用的是同一种钱，三百亿除以两百万，算到一万五千倍，零便用尽了。多出来的一个零容易抹去。底下那两百万，该记在哪一家账上，倒一时无人说得清。</p><p>子夜才过，真有两位出来认投。一位豪掷五十，另一位跟进三百。问起银钱成色，却是游戏里攒的原石。倒是这两笔说笑的出资，既报了数目，又报了单位，记得格外周全。</p><p>天明后，渐有人认出旧相识，记得从前听他讲过怎样把一门门功课考得出色。那股神采，读到长纸末尾依稀还在。也有人先替他高兴，回头若叫自己坐到出资的位子上，却要把钱捂紧。到近午，眼前的账已算过好几遍，东家最初那笔账还没人会算。三十亿同三百亿，究竟是怎么算出来的？</p><p>十八日午后十二点三十五分，自称是那位创业者的人，带着自己的一份长文来了。</p></div><figure class="strip"><figcaption>招贤纸上的两项预期</figcaption><div><div><span>首轮拟融</span><strong>30 亿</strong></div><div><span>目标估值</span><strong>300 亿</strong></div><div><span>币种</span><strong>未注明</strong></div></div></figure>
- <div class="traces"><a class="trace" href="../index.html#recruit">11/17 23:25　首轮拟融 30 亿，估值目标 300 亿 ↗</a><a class="trace" href="../index.html#interface">11/17 23:25　先向机器人厂商提供模型接口 ↗</a></div>
- <div class="foot"><a class="back" href="#top">← 封面</a><a href="#contents">目次 ↑</a><a class="next" href="#ch2">下一回 →</a></div></article>
-<article id="ch2"><header><div class="eyebrow">上卷　·　第二回</div><h2><span>十年大计分四步</span><span>一席长谈引五问</span></h2><div class="dt">11 月 18 日午后　·　正文 902 字</div></header><div class="story"><p>张总这一来，先替自家换了块招牌。招贤纸上说做物理基础模型，这回要做通用物理基础设施。两个名目只差几个字，生意却多出好些年。</p><p>眼下，先和造机器的厂商合伙，挑几件机器派得上用场的事，一起做给顾客看。及至家家有了机器人，他想在背后长年开一间云铺。机器归各家各户，遇着要动脑筋的差事，还来这间铺子里讨主意。</p><p>他把此后十年的路程画作四步。头一步造大脑，第二步要造一个能试机器的世界。真手臂改短一寸，得重新做件。真机器跌一跤，零件许要报废。照他的意思，先在模拟器里把硬件的脾性摸透，便能多试几遭。再向前，算力不足便去做芯片。芯片多了，用电是桩大事，末了一步竟说到了核聚变。</p><p>从一条手臂说到核聚变，读来走得极快。至于请什么人来走这十年，他盼的是手里有好作品、能引同行往前走的人。进来尽可挑最难的题做，不必日日被考核追着跑。筹钱一节，这回有了币种。天使轮计划四亿美元，估值四十亿美元。与昨夜那笔三十亿可是一桩，文里没说。</p><p>有人只问头一步怎样下脚。下午一点十七分，张总又把大脑单拎出来，列成三步。先借现成模型搭一套使唤机器的工具，再拿仿真里走过的路数训练头一版，约千亿参数，既给人调用，也开放权重，任各家带回去教自家的机器。第二版才从头训练，打算把规模收在三千亿参数以内，争取每秒能推断一回。</p><p>读者自有仔细的，顺着三步往下数，数出了第四项。末一项要验一验模型做大以后，本领是不是真跟着涨。</p><p>且容说书的插一句，大脑每秒拿一次主意，手指捏着东西，眼见就要滑了，等得起么？照张总的分工，感知、谋划归大脑，手上动作另有底下一套控制本领。这触觉、力觉如何往回传，连同模型架构、各色数据配几成，他说还有许多地方没定。</p><p>三点零六分，一位自称外行的读者递来五问。第一问，手中究竟有什么？同叫一张计算卡，换个型号，相差甚远，要凑起万张，货源在哪里，哪一日到？第二问，这几门产业各要人带队，如今班底已有些什么本领？第三问，等芯片赶上来的几年，靠哪一门收入活下去？</p><p>第四问紧跟着第三问来。纵然好卡造了出来，头一批数量少，同行都等着，凭什么先拨给你？末一问把前头十年光阴一概奉还，容他真做上十年。万一到头来通用智能仍旧没做成，另有哪一桩生意，能让出钱的人收回本钱？</p><p>提问的人先说了，肯认真创业，想头再奇也值得敬重。张总当日没有一道一道答下去。这五问却像一张极长的考卷，此后每逢谈兴正浓，话头将要奔去十年以外，便有人把卷子铺开，指一指还空着的地方。</p><p>次日一早，头一个改过的数目，偏偏在考卷以外。</p></div>
- <div class="traces"><a class="trace" href="../index.html#questions">11/18 15:06　五项追问从计算卡问到第一笔收入 ↗</a><a class="trace" href="../index.html#simulation">11/18 13:17　首版拟用千亿参数，第二版目标是每秒推理一次 ↗</a></div>
- <div class="foot"><a class="back" href="#ch1">← 上一回</a><a href="#contents">目次 ↑</a><a class="next" href="#ch3">下一回 →</a></div></article>
-<article id="ch3"><header><div class="eyebrow">上卷　·　第三回</div><h2><span>两道红痕添筹码</span><span>一张新桌问本钱</span></h2><div class="dt">11 月 19 日清晨至傍晚　·　正文 839 字</div></header><div class="story"><p>十九日早上七点二十四分，有人报说，昨天还是四亿配四十亿，今日已是六亿配六十亿。报信的人心算极快，笑问，莫非一夜之间又筹了两亿美元？</p><p>八点十九分，两份介绍并排摆到了眼前。一份标着昨日，一份标着今日，怕人再数错，连红线也替人画好了。</p><p>顺着红线读去，两处都写美元，融资目标、估值各长了一半。若只看数目，反倒漏了个好去处。昨日这一行居第三，今日往上挪了一位，连小标题也换了。</p><p>钱有没有筹到，纸上没写。只知这笔钱已经从计划那一栏，搬到了筹码这一栏。</p><p>既有筹码，便有好事者来凑一注。只消给他五十块，便愿在满堂疑声之中独撑张总。算起日子，恰好星期四，一顿饭钱就能招来一员忠臣。且记住这位肯出面保驾的，入夜以后，他还有一番去就。</p><p>午后一点半，张总说，训练基础模型要花多少钱，做过的人自然晓得。说到机器人走进寻常人家，他估摸着只消两年。十年的大计，两年后就要开门迎客，有人替他操心摊子铺得太大，须寻个能打理全局的总经理，索性把一家有名的芯片公司的掌门请来。出主意的人未必当真，张总却已有了会客次序。他说这人原在考虑之中，眼下想先见一位做汽车的企业家。</p><p>此人也造机器人，也做芯片，也做能源。三样摆齐，恰好同十年图合得上。至于能源这一路，张总自有一番主张，正有商量的余地。读到这里，旁人急着想知道的是约上了没有，他却把一桩问题接连递还给众人，要大家猜猜看，他究竟为什么挑这件事来做。</p><p>有人拿生意的常理去猜，有人埋头找技术上的长处，另有人想起前日那两行数字，仍旧朝投资人身上猜。直到傍晚六点零七分，张总才自己揭开谜底。依他的说法，眼下并没有请在座诸位出钱的意思，也无须个个都信服。他想让人知道，自己准备做一件极难的事。</p><p>跟下来的一段，很少讲机器。他说，照旧有的办法评量本领、分派机会，许多埋头做事的人，忙上几年也少有人看见。他自己尝过这滋味。如今要先让人看见自己，证明自己够格。倘若这一步跨得出去，身后还有一批一样默默用功的人。</p><p>既然旧席上难寻位置，何妨另开一桌？</p><p>片刻工夫，便有一人接过他的话，赞成他把桌子另开。只是桌子眼下搁在哪里？万张卡要买，机器要连在一起，日日还要用电。既说无须说服投资人，这一桌由谁付钱？</p><p>十一月里说起这张桌子，众人争的是谁出钱。又过二十多天，席上果然挂出了交嵘上桌的名目。那时争的又换了一样，谁还坐得住？</p></div><figure class="strip"><figcaption>两版天使轮计划 · 美元</figcaption><div><div><span>前版拟融</span><strong>4 亿</strong></div><div><span>后版拟融</span><strong>6 亿</strong></div><div><span>增幅</span><strong>50%</strong></div></div></figure>
- <div class="traces"><a class="trace" href="../index.html#terms">11/19 08:19　另一版介绍将金额写作 6 亿美元与 60 亿美元 ↗</a><a class="trace" href="../index.html#intent">11/19 18:07　面对资源追问，先解释这轮介绍的用意 ↗</a></div>
- <div class="foot"><a class="back" href="#ch2">← 上一回</a><a href="#contents">目次 ↑</a><a class="next" href="#ch4">下一回 →</a></div></article>
-<article id="ch4"><header><div class="eyebrow">上卷　·　第四回</div><h2><span>限时交卷迟三分</span><span>劝人补课逢双问</span></h2><div class="dt">11 月 19 日傍晚至 20 日凌晨　·　正文 944 字</div></header><div class="story"><p>桌上的账还没结清，先有人把钟摆了出来。十一月十九日，傍晚六点五十七分，两道技术题到了张总跟前。</p><p>头一道，为什么非做物理基础模型不可？可否画张图，叫人看明白从头到尾怎么走？第二道，你管它叫操作系统，那么寻常机器里的操作系统做些什么，两者相像在哪里？</p><p>张总夸这一位懂行，四十来秒便认领了作业，答应稍后交来。出题的人却不肯收下这个稍后，只要他凭眼下所想作答，当晚七点半为限。</p><p>往后书里，常有张总给人定钟点的事。诸位且记住，头一回坐在钟底下赶着交卷的人，正是张总。</p><p>等交卷的工夫，门外又传来几版价目。有人记得见过十亿美元一版，只因消息过长，偏把要紧的数折了进去。七点零四分，又有引文把天使轮写成五十亿美元，估值五百亿美元。有人索性用箭头串起几个数，画出一道节节抬高的长梯。细看梯脚下附的凭据，能并着摊开的，仍只有早上划过红线的两份。</p><p>七点零五分，张总倒回头答了一句谁来付账。他盼公司自己做出生意，尽量少用外头的钱。众人一时还得等着看，这门生意能卖些什么。</p><p>七点半过了。又过三分，答卷来了。没有图。</p><p>他从自己熟悉的自动化说起。大脑发出指令，机器伸手去办，办得怎样，还得有消息传回来。手刚碰到一个物件，力道够不够，再捏紧一分会不会伤了它，人的手指顷刻就能觉出来。到了机器这里，想把触觉、力觉化成合用的信号，连该取些什么都还有得商量。这一来一回的控制与反馈，正是他想啃的硬骨头。</p><p>第二题倒答得干脆。操作系统这名字，经昨日议论，他也觉得叫得不准。眼下先拿模型同下游把应用做起来，日后各家机器都要来用这套设施，论起身份，更像物理世界的云厂商。交卷后他又续了一句，照此看来，估值兴许又能往上添些。</p><p>出题人听他自己撤了操作系统四字，颇觉遗憾。原来袖里还藏着一道题，正要问宏内核、微内核如何取舍。头一道门关上，精心备下的追兵只得回营。</p><p>入夜，先前许五十块便肯效忠的那位，等到九点一刻，宣布变节。另有人借着这几日的热闹编起一出小戏，给戏中人配了一只纸杯。那只杯子，咱们留到第十八回再取。</p><p>十一点，张总又送来两段讲芯片的视频，请追问的人先把这两课补了。</p><p>对方立刻把功课递了回来。光刻机的样机已连着跑了多久，厂里每月能出多少片晶圆？四分钟后，答复只有三个字，不知道。</p><p>夜里十一点十分，他承认芯片一门还不熟，提议先把芯片和聚变交还行家。余下这桩买卖，先找只肯做硬件、愿把大脑交给别人造的厂商来谈。</p><p>过了子夜二十七分，张总又把六亿美元提了一回。照他的算法，头一版做出来，得算机器想一步要多久，办一件差事花多少钱，顾客肯不肯付。那位顾客若来验货，先请机器当面办件什么差事好呢？</p></div>
- <div class="traces"><a class="trace" href="../index.html#feedback">11/19 19:33　被问及操作系统的边界，改用云服务解释业务 ↗</a><a class="trace" href="../index.html#cost">11/20 00:27　再提 6 亿美元，解释首版产品要跨过的成本门槛 ↗</a></div>
- <div class="foot"><a class="back" href="#ch3">← 上一回</a><a href="#contents">目次 ↑</a><a class="next" href="#ch5">下一回 →</a></div></article>
-<article id="ch5"><header><div class="eyebrow">上卷　·　第五回</div><h2><span>夜半故人谈石榴</span><span>午间新业再招贤</span></h2><div class="dt">11 月 20 日凌晨至午后　·　正文 924 字</div></header><div class="story"><p>上回问，机器伸手，头一件该拿什么。这一夜，有位旧友翻到两人末一次往还，想起当年张总要递给他的一样东西。</p><p>石榴。</p><p>据这位旧友回忆，那时家里寄了石榴来，张总欢欢喜喜要分他吃。翻得出当年的好意，偏有一件事想不起来。那石榴，后来自己究竟吃着没有？</p><p>倒有些当年不觉要紧的小事，隔了这么久还记得。两人求学的时候，张总读得累了，便到操场上跑步，跑过一阵，又回来接着用功。后来大家渐渐长大，自己还得伸手向家里要生活费，故人已能挣钱，往家里送了。若论佩服，自己是早早便佩服过的。</p><p>正为见过他那时的模样，再读这几日四处传的文字，才觉得有些认不出来。旧友劝了几句，盼有个相熟的人能陪张总坐下来好好谈谈。</p><p>隔了两个多钟头，正主回了话。张总先问，自己伤了谁的利益，招得这么多人来指摘？接着问那位旧友，把这些事讲给旁人听，究竟能帮上什么忙？在他读来，对方拿两人今昔作比，倒把自己当众比了下去。旧友把最佩服他的时候拣出来讲，传到本人耳里，竟是这么一个听法。</p><p>有人来替旧友分说。张总说，自己下桌，这一场玩到这里便罢。若照章回书的规矩，话说到这一步，正好收场。偏偏上一句告辞同下一篇长答之间，只容得下十分钟零三十四秒。</p><p>到了上午九点五十四分，有人问起眼下能做出的东西。张总给及格线出了一道抓放题。把一件东西放在桌上，叫夹爪拿起来，再照吩咐放下去。地方不换，情形也从简，只一桩不能含糊，回回都得办成。</p><p>十点三十八分，第二张考卷来了。六十、七十、八十分各要做什么，这回都列了出来。</p><p>六十分，听全指令，及时反应，还得对付平素少见的情形。七十分，换一处地方，不劳人把旧手艺重新教一遍。到了八十分，遇上新地方、新差事，许它自己试，在来往中积攒经验。</p><p>看官若问，张总的机器眼下实得几分？这一张是他出的题，卷子还没收上来。</p><p>考卷的背面，他还替自己留了几道难题。人看一样东西，左右眼所见略有出入，合起来能辨远近。机器安上好几只眼睛，怎样合成一幅有用的景象？大脑还没想完，手指底下的东西已经往下滑了，小脑该不该先动手？到底哪一刻轮到谁作主，他也想听听别人的见解。</p><p>中午十二点零七分，早上那位说要下桌的人，郑重宣布第二次创业。新公司先做机器人云服务，挣来的钱用以支持研究。机器人、芯片、能源，各挑难事做。项目成熟了，经准许可以另行融资，所得再来养研究。他愿同人分股权，末了拍板的权柄，自己却要留着。</p><p>随即招人，先请各路有代表作的行家来，实习和职能岗位也有份。应征者带上简历，还要带一个经得起琢磨的问题。到了午后，有一人果然来问，不过他要问的，是卷首那两百万，究竟挣进了谁家门。</p></div><figure class="strip"><figcaption>张总拟定的产品分数</figcaption><div><div><span>六十分</span><strong>桌面抓取</strong></div><div><span>七十分</span><strong>换境再做</strong></div><div><span>八十分</span><strong>边试边学</strong></div></div></figure>
- <div class="traces"><a class="trace" href="../index.html#benchmark">11/20 10:38　补齐 60、70、80 分三档目标 ↗</a><a class="trace" href="../index.html#second">11/20 12:07　宣布第二次创业，提出由云服务支持长期研究 ↗</a></div>
- <div class="foot"><a class="back" href="#ch4">← 上一回</a><a href="#contents">目次 ↑</a><a class="next" href="#ch6">下一回 →</a></div></article>
-<article id="ch6"><header><div class="eyebrow">上卷　·　第六回</div><h2><span>旧账重分两百万</span><span>新名先定本质哥</span></h2><div class="dt">11 月 20 日下午至夜间　·　正文 999 字</div></header><div class="story"><p>十一月二十日下午五点十六分，开篇那笔两百万的账，等来了张总亲自过目。问话的人说起两百万，言下似有这许多都已落进口袋的意思。张总赶紧分说，这是营收，利润若也有那么多，那门生意可就赚得太厚了。</p><p>五点十七分，他又回来添了一句。两百万，得把几家公司的收入合起来算。</p><p>看官还记得头一回那道除法么？三百亿在上，两百万在下。拨错的一个零，算盘上早改过了。如今才晓得，底下这个数是几家凑的，上头的价却只开给一个项目。真要拿旧生意给新买卖估价，还得先请掌柜的把几本账分开。</p><p>旧业倒也露出一角。有一项是带年轻人做研究。有人替来学的人问，题目是谁出的，活是谁干的，文章写完，名字又凭什么落上去？若花了一番钱和工夫，末了留下的，是自己能再做一次的手艺，还是一页好看的经历？</p><p>张总讲的是从旁指点的好处。他见过有心钻研的孩子，兴趣一上来，肯下的功夫很足。照他的看法，领人跨过最初一道坎，便是一桩值得做的事。问话的人还在等一份分工，答话的人却已讲到学生给自己的惊喜。</p><p>说到提问，前日那张五问的旧卷也被送了回来。张总将午间那篇二次创业的宣言重新铺开，请对方仔细看过再问。晚六点零四分，他还给五十块钱另订了个领法。谁肯把前情看全，提得出一个有针对性的本质问题，便可来领，听见的人都可作证。</p><p>昨儿拿五十块钱说笑，原只够吃一顿饭。今儿想领这顿饭，得先读完几日来的文章，再出一道考题。</p><p>六点四十五分，张总说，想替交嵘找一位职业经理人，自己好腾出手去办新公司。</p><p>新公司要开张，门首却还空着。七点一刻前后，张总出来征名。交嵘这名字，他自己原很喜欢。早年的一番解释中，一字有天地相交、万物相生的意思，另一字拆来，一半记得从何处出发，一半盼着小小草木有朝一日长成大树。轮到再取一个，他嫌自己读的文学哲学都太少，想讨个往后经得起年头的好名字。</p><p>七点三十二分，他又提到，交嵘也可以注销。旧匾能不能留住尚无定论，替新匾题字的人倒已来了好几位。有人把常听他念叨的两个字换了一个字，叫作本智。有人取交本构思，连名带解写了好一篇。更有手快的，早先见他把一个说模型规模的英文术语拼错了，竟照那错字做出个同名网站。中文名实在挑花了眼，张总又问，能否取个叫起来有几分大实验室气派的洋名？</p><p>晚八点出头，一人送来一个英文词，后面缀着人工智能的缩写。张总问是什么意思。两分钟后，对方把那顶帽子端端正正奉还，译作本质。</p><p>原来这几日，旁人说得好，他夸人问到了本质。说得不合意，人家也学会拿这两个字来还他。八点十七分，他索性自己认领，打算开个小红书账号，网名便叫本质哥。九点五十七分，又请大家来关注收藏，助他一周之内闯过一万粉丝这一关。</p><p>一夜征名，那家新公司的匾上写什么，仍没听见定论。倒是本书封面上空了三天的地方，至此有字可填了。</p></div>
- <div class="traces"><a class="trace" href="../index.html#nickname">11/20 20:17　提出用“本质哥”作为小红书名号 ↗</a><a class="trace" href="../index.html#entities">11/20 17:17　一分钟后补充，200 万合计了几家公司的收入 ↗</a></div>
- <div class="foot"><a class="back" href="#ch5">← 上一回</a><a href="#contents">目次 ↑</a><a class="next" href="#ch7">下一回 →</a></div></article>
-<article id="ch7"><header><div class="eyebrow">上卷　·　第七回</div><h2><span>十人小聚先招友</span><span>千卡长租细算钱</span></h2><div class="dt">11 月 21 日至 26 日　·　正文 1070 字</div></header><div class="story"><p>二十一日一早，昨天忙完招人、征名的张总，又来招呼众人起床打太极。几番推手，话头还在机器上。模拟器里练好的手艺，安到真机器上能剩几成？一道题，在纸上解出来，同在厂里昼夜不停地做，哪一头更费功夫？大伙儿以为他仍在替新公司访能人。到了中午，一句回话，把昨日的宣言整个翻了过来。</p><p>他问，自己几时说过要创业？不过一个人太孤单，想找几个朋友说说话。旁人却总以为他一心只管想着挣钱。</p><p>当即有人取来旧文，只留开头宣布再度创业的那一句，摆在旁边。前后相隔一昼夜多半个钟头。哪一句是玩笑，由各人自己去断。交朋友这一节，张总倒往下讲了许久。他说，这几日是他几年来少有的快活日子，每天都盼着有人来问他。</p><p>论起交朋友的花费，张总平日一天吃饭花五十块钱，觉得多请上几顿也还请得起。午后一点二十八分，果然开口约一席十人，费用他包，来人各带主意。两点零七分，又想另开一场，专供诸位随意发问，托热心人代为张罗。</p><p>这两桩事，咱们分开来记。十个人到齐了没有，后来没听见谁来报菜名。问答那一场，倒留下了一笔极细的账，连一位客人等了他几分钟，都有得查。</p><p>二十二日中午，有人记起一周一万的约定，去看小红书。主页上十五名粉丝。当夜又有人报来二十一。日子尚早，旁人也还肯等。到了二十三日，有位把前情细读一遍的看客，代造机器的厂商来同他算账。</p><p>那人问，若我自己养着一班写算法的人，最值钱的恰好是这班人的本领，连同真机器日日跑出的资料。我为什么付钱买你的接口，还要把这些资料交回来，养成你的本领？哪一日有了更好的模型，我又为什么不能换？这一问把两家合伙做生意的图纸翻过一面，背面那位顾客，原来也有自己的算盘。</p><p>二十四日下午四点十二分，张总开场迎客，许人随意发问。到次日上午，他自己先提起一件事。原想请人吃饭，如今想试一个月，替有研究要做的人付些工具钱。题目是什么，要用多少，打算怎样用，请各人讲明。没地方报销的，放在前头。若问能否直接给算力，这一项还得再议。</p><p>午间有人问到旧业。据早先记下的答问，张总说起年营收两百万，利润率三成。又过五分钟，补说收入来自教培。这三成扣了哪些开销，同前番几家公司的账怎样对得上，问答里没有细目。</p><p>下午四点四十七分，终于有人把算力折成了租金。一千张计算卡，八张一台，排开正好一百二十五台。照这位读者找到的行情，一台每月两万五千元，起租一年。每月三百一十二万五千，一年三千七百五十万元。</p><p>算账的人嫌如此费钱，所得的算力还未必够用。张总读罢却很满意，正好替天使轮要三十亿作一番说明。同一行乘法，算出了两种脾气。至于真租了哪一款卡，所谈条件同例题合不合，还须另看租约。</p><p>将近傍晚，张总说，眼下想先拿人工智能帮着改进芯片。技术归团队，自己负责找资源，往后会有技术报告。夜里，有位做手工图样的客人也来讨主意。且把这番问答留到全书末回。</p><p>二十六日上午，另有人来问一句，出钱的是哪一家，可有个凭据？</p><p>待张总把钱要多少、同谁谈、到没到手分作三次回答，已是半个月以后的事了。</p></div><figure class="strip"><figcaption>按读者所举租价测算</figcaption><div><div><span>八卡一台</span><strong>125 台</strong></div><div><span>每台月租</span><strong>2.5 万元</strong></div><div><span>全年</span><strong>3,750 万元</strong></div></div></figure>
- <div class="traces"><a class="trace" href="../index.html#rent">11/25 16:47　按八卡服务器的租金试算，千张卡年租 3,750 万元 ↗</a><a class="trace" href="../index.html#research">11/25 10:55　提出为研究课题提供模型订阅和使用额度 ↗</a></div>
- <div class="foot"><a class="back" href="#ch6">← 上一回</a><a href="#contents">目次 ↑</a><a class="next" href="#ch8">下一回 →</a></div></article>
-<article id="ch8"><header><div class="eyebrow">上卷　·　第八回</div><h2><span>九分钟内三番答</span><span>一声别后众人传</span></h2><div class="dt">12 月 10 日深夜至 11 日傍晚　·　正文 1031 字</div></header><div class="story"><p>十一月末，招贤榜前渐渐静了。十二月初，偶尔有人回来寻旧话，已经分不清哪一位只管传信，哪一位才是要办公司的。倒是那份出钱帮人做研究的提议，十日深夜还有下文。</p><p>据早先留下的答问，临近子夜，张总说起自己的天使轮，又用了四亿美元这个数目。随后谈起怎样挑投资人。过了午夜，已是十一日。话锋一转，换他来出钱了。</p><p>做工业基础模型，想请有经验的人来做全职。若是手上已有个好课题，也可以按项目来谈。有人请教，想多看些介绍，往哪儿去找贵公司的主页？零点四十八分，他说还没有，盼等融资谈妥了再建。</p><p>到了一点，他说起自己愿意长久支持的一种人。研究做得扎实，偏偏不大会讲故事。若能帮上忙，一项五万到十万元，再多些也可商量。还曾有人拿看视频号打趣，他连这桩生意也肯听一听，谁若真能从中挣到钱，他倒愿意投上一笔。</p><p>天亮以后，谈起一家做消费电子的厂商，他看中人家手里有模型、有硬件、也有供应链，若来做高端家庭机器人，正有许多事可为。五十万元一台，一年卖一万台，便是五十亿元。看官且认清东家，这笔乘法眼下是替旁人算的。过上几日，就要写在交嵘自家的纸上了。</p><p>九点零三分，说到一家芯片厂商旗下的投资机构，张总说是否请人家出钱还在考虑。倒是人家的计算卡，自己主意已定，是要的。</p><p>九点十八分，有人把那笔悬了半个月的租金又送上门来。租算力用的钱打哪里来？照你租的这点机器，又能干出什么事？</p><p>九点十九分，头一答。天使轮，四亿美元。</p><p>九点二十分，问话的人追了一步，谁出？</p><p>比方有人要买一间铺子，问他向谁借的银，他报个房价，纵然一个子也没报错，等信的人还得再跑一趟。</p><p>九点二十二分，第二答。这回举了三家机构的名字，说起谁来领投，细节正在谈，想来很快便能定下。</p><p>九点二十六分，另一人把话问得不能再短。这一轮钱，已经拿到了么？</p><p>九点二十八分，第三答。尚未交割，还在谈。真轮到自己坐下来商议，方知细处有这许多。财务投资和产业投资各占几成，各方自有各方的算盘。</p><p>从头一个四亿美元到这句还在谈，钟面上走过九分钟。三答都出自张总一人。这里没有一家机构出来签押。九点三十三分，一位素日爱存旧文的看客，带着五十亿、四亿、六亿几版旧说依次登场。前一月的账本果然没白留。</p><p>众人另挑中他话里一个极小的字眼。你每说我们，除你以外，还有谁？他起初不肯当众列名，稍后给了个大概，称管技术的头一位已定，往下几位合伙人怎样安排，还想同别家商议，看能否连人带投资一起来。读者问的是今日同他共事的有几位。他的回答里，有一位是已定的，其余几位还得等着谈。</p><p>午间，他想单开一部创业日记。下午五点三十二分，又打算花一周工夫，去摸一摸国内各家模型团队手里有多少算力。到了傍晚，便来向众人告辞，说要先去沉淀一阵，往后顶峰再见。</p><p>有人先前留过话，近来无暇守候，哪天有融资、网站、报告、招人消息，随便一样落地，烦请招呼一声。</p><p>几日过后，再有人送来新消息，先报的却是房租。</p></div><figure class="strip"><figcaption>九分钟里的三次回答</figcaption><div><div><span>09:19</span><strong>报金额</strong></div><div><span>09:22</span><strong>谈来处</strong></div><div><span>09:28</span><strong>仍在谈</strong></div></div></figure>
- <div class="traces"><a class="trace" href="../index.html#close">12/11 09:28　第三答明确尚未交割，仍在谈投资比例 ↗</a><a class="trace" href="../index.html#quiet-research">12/11 01:00　张总解释想长期支持怎样的研究者 ↗</a></div>
- <div class="foot"><a class="back" href="#ch7">← 上一回</a><a href="#contents">目次 ↑</a><a class="next" href="#vB">翻至中卷 →</a></div></article>
-<section class="divide" id="vB"><div>中卷</div><h2>上桌下桌</h2><div class="range">第九回至第十五回</div><p>清早催人引见，近午看见一桌七人。次日近午再看，桌边只剩东道主。</p></section><article id="ch9"><header><div class="eyebrow">中卷　·　第九回</div><h2><span>千亿分来成四笔</span><span>七人转眼只余三</span></h2><div class="dt">12 月 15 日凌晨至 16 日午后　·　正文 1245 字</div></header><div class="story"><p>十二月十五日凌晨一点二十三分，传来一份请机器人进门的办法。诸位若想算出一月租金，先得回答一个问题。贵宅有多大？</p><p>照这份设想，先同物业合办，连屋子一道为机器重新装过。每百平方米，月租五万。若只想买机器，也另有价目，同造机器的厂商合办，每台五十万。两样都提到年年换新。先靠肯出大价钱的顾客养活研究，再慢慢把价钱做低。</p><p>一见五万、五十万，很容易就把十个月的租金凑作一台机器钱。且慢，买卖按台算，租的那一份连住处也算在里头。倒是第五回那张考卷，还值得翻出来看看。七十分，要机器换一处地方也会做事。如今头一批人家，要先替机器改一改住处了。</p><p>下午两点三十四分，交嵘的旧招牌重新挂出来，底下缀着《交嵘战略 2.0》。随文件传来的介绍，把二百亿同一成写在一处，估值两千亿，三年要做五十亿营收。十一月说交嵘另寻经理，十二月新计划仍用此名。两门事业中间怎样衔接，单凭封面还看不出。</p><p>次日清早六点五十三分，交嵘上桌那一席已在分派差使。留下的人请帮忙引见投资人，最好当天办妥，本周或下周好坐到一起谈。三分钟后，张总又替一千亿物色起管钱的人来。若请不来亲自掌管，肯做个顾问也好。七点刚过，招技术人才的条件又开到一亿现金签约费。</p><p>七点零六分，他请人合计一场访谈，讲讲往后五年，具身智能究竟能派上什么用场。七点二十五分，又说起将来上市，盼到那时估值十万亿，股份全在自己手里。昨日那一成究竟作何安排，手头没有条款，两处还合不到一张纸上。</p><p>八点十三分，又说原先想一道筹划的那位，已给请了出去。访谈还没开场，席上的人先有了变动。</p><p>到这里，许多看官想问，这一桌究竟坐了几位？且按画面角上的时钟来数。</p><p>十点三十七分，七人。张总请其中两位帮着引见一家模型企业的负责人，还安排了整理前情、料理开源事务的差使。七人是这时看见的数。开席时几位，还得另问。</p><p>十一点五十分，六人。又见二百亿三个字，这回算的是钱怎么花。他要先有一千亿现金，算力二百亿，数据二百亿，人才二百亿，余四百亿供公司日常运转。前面三笔同样大，最后留的恰是两笔。上回追问租金的若在场，此番账上连余数都能验明，来处却仍须另问。</p><p>十一点五十六分，张总商量，倘若来春把住宅里的演示做好，能不能请人届时替他约一次见面？到十二点十九分，自己也认领了两件差使，备钱，备演示。</p><p>十二点二十四分，五人。方才商量演示的那几句话还在，人数已少了一位。</p><p>十二点三十四分，另一路传来的材料里也有二百亿。此番打算拿这笔现钱去收购一家机器人企业。半天里读了这许多二百亿，倘若来一个便添一笔，这张账怕是算到天黑也结不了。</p><p>十二点五十一分，有一道请人离席的提示。十二点五十六分，三人。有人反问留下的两位可也要走，对面送来一句勉励，祝他好好干。</p><p>七、六、五、三。四幅画面，少了四个座位。中间谁自己起了身，谁又是叫人请出去的，手头的字据凑不齐四份。说书的只好照数点人，不敢代写一份散席名册。</p><p>午后一点五十一分，两页方略的正文也到了。头一款通用人形机器人，打算来年六月底推出。多模态模型听吩咐、看周遭，再通过接口使唤机器。五十万元一台，年卖一万台，果然又是那五十亿元。先前的介绍写港股，正文却写了三年之内到 A 股上市。</p><p>有读者问，上游找谁供货，下游谁肯买，中间几步如何接上？有人倒愿意替张总把这两页纸重整一遍，开价五万。旁人一万便肯排版，叫到末了，五十块也有人接。</p><p>按说桌上只余三人，该当清静了。偏在这天下午，另一拨传信的人也忙了起来。同一段话，两边各递一遍，竟只差了四秒。</p></div><figure class="strip"><figcaption>十二月十六日 · 四次点数</figcaption><div><div><span>10:37</span><strong>7 人</strong></div><div><span>11:50</span><strong>6 人</strong></div><div><span>12:24</span><strong>5 人</strong></div><div><span>12:56</span><strong>3 人</strong></div></div></figure>
- <div class="traces"><a class="trace" href="../index.html#allocation">12/16 11:50　页面显示 6 人，千亿资金分为四笔 ↗</a><a class="trace" href="../index.html#seven">12/16 10:37　“交嵘上桌”显示 7 人 ↗</a></div>
- <div class="foot"><a class="back" href="#ch8">← 上一回</a><a href="#contents">目次 ↑</a><a class="next" href="#ch10">下一回 →</a></div></article>
-<article id="ch10"><header><div class="eyebrow">中卷　·　第十回</div><h2><span>两路传书差四秒</span><span>满堂看客猜褒贬</span></h2><div class="dt">12 月 16 日傍晚　·　正文 893 字</div></header><div class="story"><p>花开两朵，各表一枝。上回点过十二月十六日中午那一桌，眼下还余三人。这天下午四点四十分光景，另一处却忙得加不进椅子来。有人正收拢近来四下传的消息，打算依人依事分开，便于后来人查阅。才铺下纸，第一拨赶来的，竟有几位连本质哥是谁也不晓得。</p><p>请一个读过前情的来说，他把前月那许多日日夜夜压成一句话，大意是有个年轻人刚创业就打算融三十亿。若以长短论，这一笔省极了墨。只是随后赶来的，有人今日才见一千亿，有人记得四亿美元，各拿手里的数去认这位年轻人，竟认不大出来。</p><p>信也来得快。有的从几个月前的请教起笔，起头说得十分客气，想找个机会学些东西。有的问仿真怎样帮得上真机器，初读是一封谈学问的信，转眼已是给对方的本事下评语。也有从头赞到尾的，说某位埋头实干，不擅替自己张扬，倘论眼光，这一行最好的前程该归他才是。</p><p>将近五点，有人说刚打开手机，往下翻了好长一截，尽是张总一人的消息。整理的人渐渐招架不住，想寻个众人合编的办法。此后有人递来全幅，有人只补前面缺的一角，也有人看见没遮好的姓名，先招呼收拾妥当。还有一位先在别处辛苦续了半天，转到这里一看，简直不知自己方才忙的是什么。</p><p>倒是有一封，最宜拿来校钟。其中文字讲起从前请教一位研究者，得过一句劝，趁早往具身智能上用功。张总回顾旧事，自觉彼时本领尚浅，没能合力做出一件扎实的工作，很是可惜。继而说起做事同讲故事的难易，末了祝对方的公司早些上市。</p><p>下午四点五十九分，一边先收到长文，底下分附三幅图。四秒以后，另一边也收到这封信，文字相同，三幅图缩成一排小影。要是按送信的人头算，两路来信，正好互证。可把图一幅幅比过，写信的人从头到尾只有一个，岂不是请张总自己替自己作证？</p><p>五点零五分，再来一封，算力和现金也有了用场。张总想等两样备齐，便请一位研究者来做首席科学家。主家给人留了把交椅，客人肯不肯来坐，信上还看不出来。</p><p>信越积越多，众人另想出一桩消遣。能否不读末尾，先猜出下一位要得个什么评语？</p><p>一人细究了半晌，试定一条，凡肯回张总话的，便是本质。约莫两分钟，反例送到，有一家压根儿没有理会，怎么也得了上评？再隔一阵，又有人追问，若加上好友，头一句问候是机器照例代发，这一声招呼算谁的功劳？</p><p>恰有一位被谈论到的先生，亲自出来说明，自己连话都没同张总讲过。听课的人见先生在座，倒想出一样新用处，问这段插曲可否放进往后的讲义里去。</p><p>且记牢这句话是谁问的。待一篇撮要送来，开口的人竟换了座位。</p></div>
- <div class="traces"><a class="trace" href="../index.html#messages">12/16 16:59　同一份研究合作回顾在四秒内出现两次 ↗</a><a class="trace" href="../index.html#scientist">12/16 17:05　提出在算力和资金备妥后邀请首席科学家 ↗</a></div>
- <div class="foot"><a class="back" href="#ch9">← 上一回</a><a href="#contents">目次 ↑</a><a class="next" href="#ch11">下一回 →</a></div></article>
-<article id="ch11"><header><div class="eyebrow">中卷　·　第十一回</div><h2><span>两篇习题争分秒</span><span>一行撮要误先生</span></h2><div class="dt">12 月 16 日 18 时至 20 时　·　正文 841 字</div></header><div class="story"><p>且让那位先生想想怎样回话。十二月十六日傍晚六点刚过，另有一人自告奋勇，要讲一段亲眼见过的旧事。</p><p>众人读了一下午的信，正想听人从头讲一遍。偏这位讲故事的写得一两句，便先递出一两句。他说那年自己还小，随大伙儿去参观，走过一处，再走一处。快到末一站，已有性急的催他，可否先把故事写完，叫大家一次看个痛快？</p><p>末一站在一间教室里，台上安排两位学长。报出其中一个名字，果是张总。另一个名字还没报，今日听故事的人里，先有一位犯了嘀咕。</p><p>剩下的那一位，怎么听着像是我？</p><p>先说那天坐在台下的这位，究竟听到了什么。</p><p>据他回忆，张总上台兴头极好，要教后来人从一天里挤出工夫。旁人洗衣裳得另择时候，他洗澡时顺手就办了。到了吃饭钟响，抢先一步跑到食堂，两分钟吃完，回身又跑。众人正端着饭碗，他已坐回座位，埋下头做起英语题来。</p><p>题型他还记得，是从一排词里挑合适的填进空处。等旁人从食堂慢慢踱回来，两篇已经做完。课间有人闲谈，有人出去散步，他也另有一套用法。讲到后来，换了地方读书，又从入门时排在何处，一路讲到头一个学期怎样追了上去。</p><p>有人就想查一查，当年究竟第几？这下难住了讲故事的。饭吃了两分钟，题做了两篇，这两个二他记得牢。名次实在记不得了。</p><p>倒有另一位提醒他，怎的漏了换专业的经过？经这一提，才想起来，确也讲了。再问提醒的那位，原来那天也登过台，却在隔壁一间。</p><p>为何隔壁也记得？原来别的学长守着一间教室，张总却在这里讲完，还要赶去下一间再讲一遍。临散之前，先请台下诸位聚到一处，再逐个结为好友。讲到逐个二字，已有一人接上眼下的新闻，说这位学长如今正逐个往外送人。</p><p>故事还没讲完，说故事的人倒来告假。缘故说来凑巧，有人拉他吃饭去了。</p><p>六点四十多分，上回那位先生也回了话。临近考试，叮嘱学生把手里的复习材料逐项过好，题也一道道做完。再过一阵，众人正忙着读新来的投资消息，忽有一位从撮要里抬起头来。怎么那里写得言之凿凿，先生已打算把这桩事编进讲义？</p><p>回头一查，想把这件事编进讲义的，是学生。先生要学生读的，是手里已有的讲义。前头的问号明明还在，到了撮要里，两句话头尾一接，竟替先生添了桩备课的差事。</p><p>若把这误会编成一道选词填空，倒不用出许多备选的词。一个先生，一个学生，两处空白。那位趁别人吃饭便能做完两篇的学长，遇到这一题，想来也得回头多读一遍。</p></div>
-
- <div class="foot"><a class="back" href="#ch10">← 上一回</a><a href="#contents">目次 ↑</a><a class="next" href="#ch12">下一回 →</a></div></article>
-<article id="ch12"><header><div class="eyebrow">中卷　·　第十二回</div><h2><span>一封邀约催当日</span><span>几处传闻共一篇</span></h2><div class="dt">12 月 16 日 20 时至 21 时许　·　正文 827 字</div></header><div class="story"><p>一篇撮要，能把学生的问号改成先生的主意。如今再看一封只带来半页的信，诸位猜猜，少看两行，能差出多少事来？</p><p>十二月十六日晚八点零三分，传来一封邀约。受邀的是另一位先生。张总愿意每年拿十亿出来，捐给一所做研究、育人才的学院，盼先生来主持，问可有工夫谈一谈。</p><p>这封信只见钟点，没露出日子。咱们照信里的钟另走一遭。</p><p>清早六点二十八分，提出捐赠和任职的打算。七点四十五分，又追了一道，盼在当天之内得到答复。若照寻常讲法，一年十亿，先问从何处来，再谈怎样花，话头少说也有三五折。到了九点四十分，收信人只回说，今日事情已排得很满。</p><p>先讲给众人听的那位，讲到此处便停。大家有的佩服先生好涵养，有的说，限期当日，这不正是当日上午就回了么？稍后另一位重讲，把落在末尾的两个字也捎了回来。张总听说对方今日忙，规规矩矩回了声好的。</p><p>前面一路从年年十亿追到当天答复，读到这声好的，忽然就收了。那一页纸再往下，还有话没有？</p><p>这一等，等过了午夜。</p><p>等信的工夫，且听一段戏文。有人拿近来这番忙碌编起一部奇书。书里主人公偶得一样异宝，每去联络一批做学问的人，便算过了一关。关口一过，自有成批的计算卡和大笔的钱送上门来。若照这部书办，第八回那位问租卡钱从哪里来的，总算得了一个十分爽快的回答。</p><p>这边在纸上送卡，那边一位当过搭档的人，却想起从前手里真有的一辆小车。两人原要合力把车调好，照他这一面的记法，末了主要是自己在动手。日后听张总大讲机器人，他脑中最先开过来的，仍是这辆车。旧搭档所记，未有另一方的说法相对，只好留作一人的回忆。</p><p>且把钟拨回这天晚上。按早先留下的收录记录，八点十分，一篇谈创投圈的文章已有了摘要，把那千亿的筹款设想和四下求见的经过写到了一起。九点零八分，同一篇文章做成的一张卡片，转到了平日只管读书应考的人手里。</p><p>翻看其中一页，上面一条还是考前的例行叮嘱，提醒诸位把规矩读清。挨着它，忽然来了这张讲创投圈的文章卡片。此后这边刚说见着，那边也说收到了。有人想找方才送信的，翻了一遍，竟没找见。又有人用了同一张头像，究竟哪一封是谁送的，连日日守候的人也拿不稳。</p><p>消息走得这样远，好几处写的，却又是白天那一桌的事。正当读者忙着替旧信分家，晚九点三十七分，有人带进一件新材料。</p><p>这一件，须得用耳朵听。</p></div>
- <div class="traces"><a class="trace" href="../index.html#invitation">12/16 20:03　一份任职邀约同时提出每年捐赠 10 亿 ↗</a><a class="trace" href="../index.html#forward">12/16 21:08　当晚的创投文章出现分享卡片 ↗</a></div>
- <div class="foot"><a class="back" href="#ch11">← 上一回</a><a href="#contents">目次 ↑</a><a class="next" href="#ch13">下一回 →</a></div></article>
-<article id="ch13"><header><div class="eyebrow">中卷　·　第十三回</div><h2><span>三年算力争先订</span><span>一纸合同索未成</span></h2><div class="dt">12 月 16 日 21 时许至深夜　·　正文 868 字</div></header><div class="story"><p>九点三十七分传到的这段录音，捎信者自己先落了个疑字，说听着像张总。又有一位听过他从前讲话的，偏说依自己的记性，声音不大像。</p><p>这段买卖，后来有好些人拿来同张总的计划对照。咱们也听一听，姑且只称买家、卖家。哪一日谈，谁同谁谈，单凭手上这段录音的来历，还认不准。</p><p>刚过一分钟，旁边又递来一张小红书的问答卡片。上月本质哥想一星期得一万粉丝，如今给自己写的新目标是一百万。倒有一位想进去看个究竟，见着的是笔记尚在审核。一边等声音，一边等文章，九点多钟过得极慢。</p><p>十点一刻前后，一份极短的提要抢先到了。千亿、十万张卡，又是借壳，又是收购，几样要紧东西一字排开，看得人几乎以为钱已凑齐，机器正待装车。</p><p>十点十九分，才见那份长长的转写。里头同一句话有时连着说上三遍，有时把算力写成算利，许多名字更难辨认。可有一件事，两头说得都很明白。</p><p>买家要卖家先起一份合同。</p><p>这合同有两处最费笔墨。一处是期限，买家肯付预付款，把往后三年的算力都定下来。一处是价钱，得跟着市面走，到用的时候，照那时市面上最低的价钱结。</p><p>他也有一笔账。眼下货紧，再过一两年产能宽了，今日若连后日的价钱一道锁死，届时岂不白白吃亏？</p><p>到说起眼下急着找的那一批卡，他又肯往高处出价，要卖家先给一个十万张卡的总数，好带着这个数去谈钱。卖家这边话还没说完，他已替人家另想出调货的办法。手里若没有那么多现成的，能否同先订了货的商量一番，给人换一批，腾出的由自己来接？</p><p>卖家好容易把话头扳回第一步。先得有个公司，办好企业认证，归到经手的销售团队名下，系统里才开得出这笔买卖。再填什么机器，要多少，往上报批，才有后头的报价。</p><p>买家说，新公司正在加紧办，估摸周五就好。若等不及，眼下另有一家现成的，拿那一家先报如何？听说财务还要看资质，转眼又改了主意，索性等新公司。可是这头等着，那头别闲着，总能先写个草稿。正式合同不便给，私下拟一份简略的，让自己先看看也好。</p><p>卖家的回答又绕回那套系统。经手人手里没有在外头另起合同的权柄。</p><p>听到这里，倒可把两人的算盘并排一摆。买家须得先拿到价钱，才好去谈钱。卖家须得先知道同哪家公司谈，才好去问价钱。两个人都等着对面先递一张纸。讲到最后，连下周要约哪些人都盘算到了，那张纸还没露面。</p><p>转写收尾还有一句，问对方吃完了没有。究竟哪位问的，字面分不清。听了半晌三年以后的行情，这才想起，说话的人也要吃眼前这一顿饭。</p></div>
- <div class="traces"><a class="trace" href="../index.html#transcript">12/16 22:19　录音转写提出锁定三年算力，价格随市场走 ↗</a><a class="trace" href="../index.html#audio">12/16 21:37　流传一段涉及算力采购的录音 ↗</a></div>
- <div class="foot"><a class="back" href="#ch12">← 上一回</a><a href="#contents">目次 ↑</a><a class="next" href="#ch14">下一回 →</a></div></article>
-<article id="ch14"><header><div class="eyebrow">中卷　·　第十四回</div><h2><span>夜半答题得满分</span><span>纸边余字续前书</span></h2><div class="dt">12 月 16 日深夜至 17 日凌晨　·　正文 908 字</div></header><div class="story"><p>且把那份不知何时签得成的合同搁下。十二月十六日夜里，离子夜还差半个多钟头，忽有人报说，等候多时的一个具身模型当日发布，连介绍文章也带来了。白日里跟着张总认了一整天的公司和人名，到此又从头问起，这个模型是哪一家的？认得的人忙来讲解，那家公司原是专做机器人智能的。便有人笑，张总白天一通念叨，夜里竟把新模型念出来了。</p><p>待到十一点五十九分，介绍研究的文章果然又同张总的消息摆在了一处。他另有一番收购同行的打算，提到的名字里便有这一家。文章是人家发的，收购是他说的。一张纸上离得近，两件事的远近，还得各算各的。</p><p>过了子夜，已是十七日。零点零三分，又见一份邀约有了回音。看官若还惦记着第十二回那位先生，这里须得分开两封信。眼前这一封谈的是采访，张总提议当面来一场，技术问题尽管由对方来问，自己来答。</p><p>对面提议，下周找时间，寻一处彼此方便的地方碰头。张总答应把时候地点都交给对方定。一分钟以后，这场答问已有一部分给人看见了。小影里最惹眼的是下周二字。展读全幅，才晓得两人只约到下周再择日。等采访的读者，还不能照着日历守某一个钟点。</p><p>倒是有一场考试，说考便考，说交便交，半夜里已有一张满分卷。有人把这些日子的口头禅、邀请人的办法、问人值多少钱的习惯，编成了一套测验，考一考答题的人究竟够不够本质。一共十格，那位来报喜的十格全满，领了一百分。</p><p>判词还要多揣一层心意。答题人稍有迟疑，原以为他在思考，后来才懂，连眼前这套出题的系统，他也在默默给人家估价。</p><p>另一位专把末一题留下来给大伙儿看。题目问，做完这场测验，最想反问出题人什么？可问怎样加分，可问这网站卖不卖，亦可请它先把价钱报过来，一周之内就办。末了，还给只想转给朋友一乐的人留了个选项。读到这里，场上已有好一阵没人报张总的新话了。有人问，他睡了么？紧跟着一小幅黑底白字，倒在劝人早些歇息。</p><p>凌晨一点二十二分，第十二回那封请人主持学院的信，终于等到了后半页。这个钟点，是长本送到的时候。先生回话，可未必是在深夜。</p><p>两份从头对读。每年十亿，催当日答复，对方说忙，张总答好的。读到这里，一个字也没少。</p><p>较长的一份再往下走，先生还有两件事要托付。头一件，请向大家讲清，两人并没有外头所说的那一层师承。张总应了。</p><p>第二件，往后也请别再把自己往人堆里拉。张总又应了。</p><p>到此，第一声好的，才有了紧挨着的后两声。方才只读半页，诸位还在替先生盘算，明日得不得空？</p><p>所幸有人肯把同一封信再送一遍。否则这位先生，当真要在书里永远只忙那一天了。</p></div>
- <div class="traces"><a class="trace" href="../index.html#later-version">12/17 01:22　较长版本补上前一晚任职邀约的后续 ↗</a><a class="trace" href="../index.html#interview">12/17 00:03　技术访谈邀约得到初步答复 ↗</a></div>
- <div class="foot"><a class="back" href="#ch13">← 上一回</a><a href="#contents">目次 ↑</a><a class="next" href="#ch15">下一回 →</a></div></article>
-<article id="ch15"><header><div class="eyebrow">中卷　·　第十五回</div><h2><span>通话只求一分钟</span><span>散席只留东道主</span></h2><div class="dt">12 月 17 日凌晨至 11 时许　·　正文 897 字</div></header><div class="story"><p>夜深以后，有个后生想起，自己初来乍到，头一个联系上的学长正是张总。那时为换个方向读书，许多关节不清楚，学长特地打来一通电话，把自己当年怎样一步步走过来的，讲了半个多钟头。两人也一道吃过饭。许久没再通消息，如今重听见这名字，后生先想到的是从前那通长电话。</p><p>半个多钟头，原是他当年肯花在一个后生身上的工夫。天亮以后，张总托人引见一位企业家，也想求一通电话。</p><p>这一回，他只求借一分钟。</p><p>要讲这一分钟，却得先把钟校准。十七日凌晨快到四点，有人又送来一张三人图。瞧那画面上角，明明写着十二点五十六分，细对下头的几句话，正同昨日中午见过的一样。若随消息到了的先后记下来，便要替那几位客人多演一回散席。</p><p>早上九点零八分，才有了一幅真能续下去的画面。还是交嵘上桌，括号里从三回到四。中间添了谁，怎样添的，眼前没有那一段。</p><p>在九点零七分起的几句话里，张总说要尽快把财报理出来，又说交嵘经营一年，几乎没落下利润。旧时的两百万，这会儿又有人提。几家公司合在一起进过多少钱，单独一家刨去开销剩下多少钱，这两本账，咱们在第六回已经分开放了。</p><p>九点三十七分，四个座位还在。这一页上，张总先请人务必在当天之内想想法子，叫他同那位企业家通上一分钟电话。下头是九点三十六分列的清单。买数据、买算力、请做研发的人，各列二百亿。前一天的三笔又齐了。清单头一项却要先把小红书做到一千万粉丝。</p><p>昨日传来的是一百万，今早又添了个零。九点二十九分传来的主页上，实数是八百五十。</p><p>九点四十五分，他要在十点以前拿到那位企业家的联系方式。</p><p>九点五十四分，再催一次。</p><p>九点五十九分，发话说那位下桌了，又说已经请了人出去。</p><p>十点整，画面上是三人。还有个小小的变化。平日认熟了的发话人，忽然从画面右边挪到了左边。这一幅，原来是从桌子另一头看的。</p><p>听到这里，切莫替那位企业家添一段入席的前情。被求见的人，受托引见的人，口头上被判下桌的人，未必都在桌边有一把椅子。能数清的是十点整还有三人。</p><p>十点三十四分，张总对余下两位说，自己已经在联系人那边作了处理。两人却还在席上，话也照旧往下说。</p><p>十点四十分，余下两位也有了钟点，十一点。</p><p>十一点零三分，画面上端写着交嵘上桌，括号内一人。下边挨着两行浅色小字，先报移出一位，再报移出一位。</p><p>七人，六人，五人，三人。又是四人，三人，一人。</p><p>那一分钟电话到底通了没有，几幅图里没有下文。倒有一位从头看到散席的，临近中午，忽然想起开席以前的一件小事。</p><p>这家公司，到底想做个什么产品？</p></div><figure class="strip"><figcaption>十二月十七日 · 再看同一桌</figcaption><div><div><span>09:08</span><strong>4 人</strong></div><div><span>09:37</span><strong>4 人</strong></div><div><span>10:00</span><strong>3 人</strong></div><div><span>11:03</span><strong>1 人</strong></div></div></figure>
- <div class="traces"><a class="trace" href="../index.html#members">12/17 11:03　连续出现两条移出提示，页面只剩 1 人 ↗</a><a class="trace" href="../index.html#minute-call">12/17 09:37　仍为 4 人，发起人请求安排一分钟通话 ↗</a></div>
- <div class="foot"><a class="back" href="#ch14">← 上一回</a><a href="#contents">目次 ↑</a><a class="next" href="#vC">翻至下卷 →</a></div></article>
-<section class="divide" id="vC"><div>下卷</div><h2>散席以后</h2><div class="range">第十六回至第二十二回</div><p>人散了，席间的事却越传越远。几位旧识各翻出一页往事，最后一页上，画着小小的方格。</p></section><article id="ch16"><header><div class="eyebrow">下卷　·　第十六回</div><h2><span>一纸招贤添两职</span><span>半幅空白算毕业</span></h2><div class="dt">12 月 17 日 11 时许至 14 时许　·　正文 1108 字</div></header><div class="story"><p>上桌那一席只剩了一人，临散却有人想起问产品。上月招贤要造大脑，昨日方略要造整机，到了十二月十七日中午，倒有篇报道把那副身架也描了出来。</p><p>说起报道，还得先从一枚红叹号讲起。</p><p>十一点十分，有人看见一段张总同昨晚那篇创投文章发布方的往来。张总想打电话问个明白。对方说人在外面，不便接听，几次没接成，两下只好靠文字交涉。读到末了，一方已决意收住，另一方还有删文、道歉、索赔几样要求，要一齐送去。</p><p>偏在最长的那一段话旁边，落下那枚小小的红叹号。底下有拒收的提示。几次交涉，双方都说过话。独独末了这一份开列得最周全的要求，没能从眼前这条路送过去。</p><p>中午十二点半，新传来的启事上，前面仍催人当日删文，往下看，忽然多出两桩招人的差事。张总打算自己办公众号，寻一位管文章的，再开视频号，寻一位管影像的。上月招贤，要人料理预训练、后训练、数据管线。隔了一个月，又要找人料理东家自己的文章和影像了。</p><p>有人顺口问，可有愿意应聘的？才过十分钟，一张公众号文章卡片便传了起来。论起快慢，像是那边才贴招牌，这边就印好了头一张报。细察起来，十分钟里只知这两样东西先后传到。谁写的文章，何时写成，可不能据此替人补上一段应聘的经历。</p><p>同在十二点四十分，鞭牛士刊出一篇报道。这才轮到开篇那副身架。照文里写的设想，机器人底下安轮子，上头有两条机械臂，手用夹爪。请它干活，仍得有个能听懂话的大脑。算力配套一项，拿十万张 H200 作参照。</p><p>这十万张，倒同昨晚录音里那位买家要的数目一般大。可惜一个数目认不得一把嗓子。报道里也没有机器到货的消息。</p><p>另有一桩收购的设想，主客换了个座位。昨日传来的是交嵘打算买一家机器人企业，今日读到的是张总盼一家做模型的公司买下交嵘。至于张总先打的哪一个主意，咱们只知消息传到的次序，还排不出他开口的先后。</p><p>说回那些自愿替人传信的。一位答应，只要自己还多留得一分钟好友的交情，便替大家多报一分钟消息。说话间，有人看见张总还在往外发，有人却看见先前的正一条条少下去。午后一点二十分，送来一张历来最省字的画面。上半还在，下半空空，单在当中留了一道短横线。</p><p>送来的人怯生生问，照此看来，自己是不是已经毕业了？</p><p>这两个字一出，顷刻有了许多同窗。方才看得见，现在看不见的，叫毕业。旁人都已不见，自己侥幸还能看见的，便算延毕。也有人一面替自己道喜，一面回去查验，觉得交情似乎还在，未必真被删了。或许旧文已经撤光，或许各人能看的范围有别。那道横线倒是从头到尾，一句也不肯多说。</p><p>两点十四分，小红书的主页也有人去看了。粉丝数已到一千三百一十，笔记一栏却见空白。</p><p>另一边，早有人把各人的消息攒在一起，推想毕业总该有个次序，大约是照名字的头一个字母来。先报中间一段已全数办完，再过一阵，连排到字母表最末的也有两位来报到了。</p><p>正要宣布礼成，前面跳过去的一位举手，自己还看得见，手里还有凭据。主张按字母办事的赶紧增补章程，兴许先分了班，各班再照字母点名。</p><p>还有一位比众人更盼着毕业。人家手里藏着一份张总从前的访谈，已经许下话来，等自己毕业了，便请诸位来读。</p></div><figure class="strip"><figcaption>两次观察 · 关注数</figcaption><div><div><span>上午</span><strong>850</strong></div><div><span>下午</span><strong>1,310</strong></div><div><span>相差</span><strong>460</strong></div></div></figure>
- <div class="traces"><a class="trace" href="../index.html#operators">12/17 12:30　回应报道的同时，招募公众号和视频号运营人员 ↗</a><a class="trace" href="../index.html#wheel-base">12/17 12:40　机器人拟用轮式底盘，配双臂和夹爪 ↗</a></div>
- <div class="foot"><a class="back" href="#ch15">← 上一回</a><a href="#contents">目次 ↑</a><a class="next" href="#ch17">下一回 →</a></div></article>
-<article id="ch17"><header><div class="eyebrow">下卷　·　第十七回</div><h2><span>旧日邀人教功课</span><span>新来上网问头条</span></h2><div class="dt">12 月 17 日 14 时许至 16 时　·　正文 839 字</div></header><div class="story"><p>这份访谈且慢开卷。十二月十七日下午，先到的只是一纸预告。那位等着毕业的，先把访谈的来历讲了。去年有门讲职业生涯的课，期末要访一个人，回来向大家讲讲所见所得。选来选去，选中张总。据他说，先生当日给这番访谈和讲述的评语还颇好。</p><p>记得张总替人讲前程的，倒不止这一位。有人取出两年前的旧信，劈头便问两样功课学得好不好，会不会写程序，熟不熟数据结构。若都还拿手，可愿意教一教竞赛，挣些外快？随后又来一份，月份不同，开头那几步却十分相像。上月在招人启事里只占几行字的旧业，到此有了怎样找人来教书的小小注脚。</p><p>下午两点四十七分，又有消息传来，张总说已入驻微博。先去探看的几位，有些自己都久不来此地，特为这件事翻出往日的账号。一人回来报说，起初看见捧场的只有一位，看清名号，竟是给新手指路的。好在后来再看，已有旁的读者进门。</p><p>还有一人径直去搜本质哥三个字。机器替他讲了一通创投圈的新鲜事，末尾又好心替他猜了几个想问的问题。这位师傅修起牙来，瓷贴面做得如何，术后怕凉又该怎样处置？</p><p>一个名号搜出两门手艺。这一边要替机器人安手，那一边险些被请来替人修牙。</p><p>笑过这一阵，有个读者说起自己看见的张总。一个年轻人，急着靠自己改变处境。那份急切，当年一道埋头用功、盼往上多走一步的人，难道全都没尝过？他愿大伙儿先收一收看稀奇的心。</p><p>有人接话，说自己也懂得想往上走。老老实实做事，日复一日看不到起色，偏偏就是最难熬的一段。只是懂得这份难处的人，能不能替受过打扰的人也答应一声谅解？</p><p>还有人担心的，是排在张总后头的那一个。日后若也有人刚出门创业，手里没有成品，想请旧识引见一个肯听自己说话的人。引见者转去的头一句，多半还得先讲他从哪里来，学过什么。若那一头听罢，先想起这几日满天飞的邀约，第二句话还能不能顺利送过去？</p><p>议论未完，新开的微博底下，已有人来教张总怎样叫更多人瞧见。有人说能帮他上热门，等他来接个话。他倒应得极省，一处只答一个来字。另一处，人家求个回复，他便端端正正递还回复两个字。</p><p>三点四十二分，主页上两条微博，四名粉丝。这位上月还在给十年以后安排芯片和能源的人，眼下自己也有个使用新铺面的小问题，流量怎么还没起来，怎样才能上头条？众人一时等着看有谁来教。过了片刻，有人特意来报，这里竟已安静了足足五分钟。</p></div>
- <div class="traces"><a class="trace" href="../index.html#weibo">12/17 15:42　微博主页当时列出两条内容 ↗</a><a class="trace" href="../index.html#weibo-start">12/17 14:47　动态宣布入驻微博 ↗</a></div>
- <div class="foot"><a class="back" href="#ch16">← 上一回</a><a href="#contents">目次 ↑</a><a class="next" href="#ch18">下一回 →</a></div></article>
-<article id="ch18"><header><div class="eyebrow">下卷　·　第十八回</div><h2><span>五十块钱重入戏</span><span>一只纸杯再上桌</span></h2><div class="dt">12 月 17 日 16 时至 17 时前　·　正文 1051 字</div></header><div class="story"><p>这五分钟的清静，没能留到日落。</p><p>十七日四点以后，一位读者报了一笔自己的损失。早先嫌张总发得勤，特意把他挡在眼外。今日偶然得知，有这么多日子的事情要补看，竟把整整一个下午都赔了进去。</p><p>四点十一分，转来的微博文字里又见机器人大脑四个字。自第一回以来，云铺开过，房租算过，轮子也装上了。回头问起创业做什么，门首最早那样货色还摆在原处。</p><p>三分钟后，那笔五十块钱的悬账也追到微博来了。有人开口讨五十，张总答应可以，让来人另找他领。</p><p>上月也曾许过，谁把前情弄懂，问出一个有针对性的问题，便可来领。再往前，另有那位一顿饭便愿效忠、当晚又宣布变节的好汉。如今几路人马各在一处，认得的都是那五十。问究竟哪位领到了，手里还缺一张收据。</p><p>不多时，又有消息说张总欢迎新朋友来联系。刚办完一场毕业典礼的诸位，听了颇觉意外，这头才送走一班，转脸又来接一班。先前替大家排字母的也不敢收摊，过了四点半，尚有一位本该早早轮到的人来报自己平安。</p><p>四点二十八分，午间启事里提过的视频号传来了两张作品封面，一左一右，新的一张标着刚刚。有一位先前不认得张总，偶然间看见这新开的频道，便也接过传信的差使。八分钟后，有人送来一段能听能看的。听众记得开头连着三声喂，另有人看了半晌，只羡慕说话人那一口好牙。前回错把人引到牙医处的机器，竟也算猜着半分。</p><p>四点四十多分，一位来人报了一句近况，旋即有人问从哪里得知。他说亲眼见过，只苦于不会把凭据贴上来。这一回围过来教他的，有人说用手机该往哪里找，有人说若用电脑，直接粘贴便可。等了几分钟，果然送来一页，头一件事先问，看得见么？</p><p>看得见。画面上四点四十三分，带着作者标记的账号答应了旁人一个见面的提议，还请对方把时间地点告知。到诸位读见这一页，已是四点五十三分。答应赴约的人有没有动身，且等见过面的来讲。第十一回那位先生，便吃过一句问话叫人写成定论的亏。</p><p>天近五点，有人翻出张总先前的一句旧话，说很想单开一部创业日记。倒叫说书的想起第四回那出小戏。</p><p>取出那只纸杯，放在桌子当中，请机器取十回。再把杯子移到桌沿，仍取十回。哪一回掉了，哪一回须人伸手相助，都照实记在纸上。</p><p>还记得第五回那张六十分的考卷么？桌子、夹爪、听令取物，这几件都合得上。十回是戏里编的数，张总当日只说要回回办成。</p><p>那只杯子是戏里的道具。开卷以来，已有许多数字落了纸，惟独这两行，戏外还没得填。</p><p>戏写到收尾，别人已出门，那位立志改天换地的年轻人还留在桌前。编戏的人没再替他安排一篇高论，只给了一个极小的动作。先前为了试杯子，在桌沿贴过一段胶带，一角翘了起来。</p><p>他低下头去，用手把那一角按平了。</p><p>这一个月里，有人记住了千亿，有人记住一桌七人如何散到一人。那位多年的旧友翻到从前的往来，记着的却是张总问他吃不吃石榴。</p><p>若有一日，张总真把创业日记写起来，我倒愿意先翻到他试机器的那页。桌子当中能取几回？挪到桌沿，又能取几回？</p></div>
- <div class="traces"><a class="trace" href="../index.html#reward">12/17 16:14　微博互动又提到 50 元 ↗</a><a class="trace" href="../index.html#return">12/17 16:43　带作者标记的账号回应见面提议 ↗</a></div>
- <div class="foot"><a class="back" href="#ch17">← 上一回</a><a href="#contents">目次 ↑</a><a class="next" href="#ch19">下一回 →</a></div></article>
-<article id="ch19"><header><div class="eyebrow">下卷　·　第十九回</div><h2><span>隔桌惊闻一万亿</span><span>回头细算一堂课</span></h2><div class="dt">12 月 17 日 17 时许至 19 时前　·　正文 954 字</div></header><div class="story"><p>且把纸杯搁下，跟着一位看官吃晚饭去。</p><p>十二月十七日下午五点三十五分，他出来吃饭，听见邻桌在报数。先听见一个亿，接着便是一声惊叹，怎么一下子到了一万亿？他回来便说，今日这顿饭，吃得好生热闹。</p><p>五点四十二分，又有一人来报。他也在吃饭，隔桌也在讲张总。再过三分钟，竟有个正在吃饭的人应声，说自己这一桌，眼下讲的正是张总。</p><p>这一下，报信的倒成了要找的人。有人想瞧瞧，四下里哪一位一面吃饭，一面低头看大家说话。到五点五十多分，有一位说自己刚刚走开，报了衣裳的颜色，问方才可曾看见。倒真等来一句回话。可惜，方才没留意。</p><p>这一晚到底有几桌，容我把算盘收一收。前番那七个人好歹是在同一张桌上，顶头一个数，照着念便是。今晚若每个听见邻桌说话的人，都来报上两桌，保不齐这顿晚饭就得算出一场大宴来。</p><p>席上这一万亿，且让它在耳朵边上搁一搁。另有一笔小账，连着第十七回那两封请人教书的信，得按钟头算。</p><p>前文说到，张总问人会不会写程序，肯不肯出来教书。问到这里便断了。如今有接过这类差事的人，来讲后来怎样教课、怎样领钱。他说，自己教一小时，拿到过上百元。至于请他来教这一小时，家里花了多少，他是听学生说的。那头报的数，比他手里这份高出好些。</p><p>有人就奇怪了，两头差了这许多，怎么还肯接？这位教过课的倒替当年的自己说了句公道话。单论一小时的报酬，在当时已算不低。</p><p>有人说，能替一家找到合适的先生，自然也值一笔钱。有人却说，纵然这门买卖做得成，怎么算钱才厚道，还是两回事。六点多钟，又来了一位，记得自己接的差事是按天算的。听来的按月，拿到的按天，先得知道那个月一共去了几天。况且两头的钱隔着几道手，有些什么开销，也没人见过全账。上月算错一个零的教训还在，今日且不替人算这笔分成。</p><p>话分两头。方才几桌还没认上亲，五点三十八分，另一张预告已传来。张总打算当晚在抖音开播，挨家点评做具身智能的公司。先赶来的人已经替他算起一晚能收多少礼物。偏有人拦住问了一句，诸位里头，有谁真肯付钱？</p><p>六点零七分，有人带来一张个人页。上头还列着一件作品，头像和名字却跟预告所附的模样有别。两张图能不能合认作同一个号，尚且说不准。开播的时辰、讲了哪一家、收了多少礼物，往后翻到这部书收笔，仍旧一件也答不上来。</p><p>六点二十四分，传来虎嗅的一则消息。张总打算在六个月内推出一款通用人形机器人。昨日见到的两页方略里明写着来年六月底。这回的六个月从哪天起算，报道没说。倒是给机器配的模型有个数目，万亿参数。</p><p>这一回的一万亿，数的是什么，听清了。再想起开篇那一声惊叹，忽然觉得，若是当时肯多听一句就好了。</p><p>隔桌那位说的一万亿，后头跟的是个什么字？</p></div>
- <div class="traces"><a class="trace" href="../index.html#six-months">12/17 18:24　虎嗅转述一项六个月内发布人形机器人的计划 ↗</a><a class="trace" href="../index.html#live-plan">12/17 17:38　出现当晚在抖音直播的预告 ↗</a></div>
- <div class="foot"><a class="back" href="#ch18">← 上一回</a><a href="#contents">目次 ↑</a><a class="next" href="#ch20">下一回 →</a></div></article>
-<article id="ch20"><header><div class="eyebrow">下卷　·　第二十回</div><h2><span>张总托人寻贵客</span><span>贵客托人觅张总</span></h2><div class="dt">12 月 17 日晚，追记 10 月底以来的引荐经过　·　正文 1081 字</div></header><div class="story"><p>晚饭过后，邻桌那一万亿究竟是钱还是参数，咱们没听见下文。倒是下午在微博上问怎样上头条的张总，到七点零一分，已有一张讲他四处托人引见的热点卡片传来，上头标着一千零八十九万九千人在看。</p><p>再过四十一分钟，又有一篇报道的转载。照留存的摘要看，张总还打算借一场访谈，叫自己想见的企业负责人反过来找他。那场访谈后来录成了没有，暂且无从查考。至于反过来找他这件事，当晚九点零五分，凤凰网刊出红星新闻的一篇报道，恰有位引荐人，肯从头说一遍。</p><p>且随这位引荐人往回走，先赴十月底的一席饭。</p><p>据他回忆，起初是朋友吃饭，席间认识了张总。到了十二月初，他又张罗了一场要先报名的饭局。第二席上，两人又见着了。</p><p>第九回那张七人的桌子，几时看见七位，几时再看只剩六位，咱们能讲到哪一分。这两席饭，吃的什么，坐了几个人，倒没留下数目。只知道这位引荐人听张总说起做机器人的生意，愿意替他引见几家投资机构。后来还真去替他约了。</p><p>一家，两家，三家，四家。四处牵上了线，三家见了面。</p><p>说书的念到这个三字，险些就把第八回那笔悬账勾了。十二月十一日早上九点二十二分，张总说起领投的，报了几家？也是三家。好在当时另有人多问了一句，钱拿到了么？六分钟后，张总答的是还在商量，尚未交割。</p><p>如今把两份记载摊在一处，左边有张总报过的名目，右边这位引荐人却只报了个数。倘若把左边的名字抄去填在右边，倒是一个空也不剩。只怕诸位再问一句，凭什么认得这三家，便要难倒执笔的人了。罢，暂且把那一勾收回来。</p><p>且说见了面，拿什么给人家看？</p><p>第九回那份方略，统共两页，连一台机器卖多少钱、一年要卖出去多少台，都替它算过。依引荐人所说，他所知道的那几场面谈，张总讲起打算来，几乎全凭一张嘴。要请做研究的人回来，一道办起新公司，借大语言模型的本领来教机器人。至于那两页纸当时写成了没有，倒还得另问。</p><p>到了十二月十四日前后，这位引荐人又添了两桩差使。张总打算分两处开公司，托他留心，一桩是找能帮着办注册手续的，一桩是找会做网站的。十一日来问项目主页的那位客人，若再等一等，便能听见这句回音了。张总还惦记着那位想请来管一千亿的人，问引荐人，可有法子约来见上一面？</p><p>后来，张总限时请人上桌的故事传开了。那位引荐人又接到问话，问的还是能不能约个人见面。</p><p>若照前头的章法，这一回该写第五家了。</p><p>且慢。这一回开口问的是投资人。人家想打听的，却是眼下还能不能约到张总。至于他从哪里听说的张总，未见他说，咱们也不能把这份功劳先记到访谈名下。</p><p>这件差使，诸位说好办不好办？两席饭都曾坐在一处，四家机构都曾替他联络过，如今只消把人家有意相见的意思，照来路递回去便是。</p><p>偏这位引荐人告诉记者，那时张总已经把他从好友里删了。他这头，已经递不过去了。</p><p>后来那位投资人可曾另寻门路，二人到底见着没有，报道里不曾交代。倒是记者还翻到交嵘一张招贤的告示，招总经理助理，月薪两万至三万元。看到这里，我特意把那几行差事又读了一遍。</p><p>有一项，正是替总经理安排会议。</p></div>
- <div class="traces"><a class="trace" href="../index.html#reverse-introduction">12/17 21:05　有人转向引荐人打听能否约见张总 ↗</a><a class="trace" href="../index.html#four-introductions">12/17 21:05　引荐人回忆曾对接四家机构，张总与其中三家面谈 ↗</a></div>
- <div class="foot"><a class="back" href="#ch19">← 上一回</a><a href="#contents">目次 ↑</a><a class="next" href="#ch21">下一回 →</a></div></article>
-<article id="ch21"><header><div class="eyebrow">下卷　·　第二十一回</div><h2><span>一纸合约催开业</span><span>六页旧谈话投资</span></h2><div class="dt">12 月 18 日凌晨至早晨，追记 2025 年的创业访谈　·　正文 1192 字</div></header><div class="story"><p>那位总经理助理若来应聘，头一件难事，恐怕是替张总约一位想约张总的人。到了十二月十八日凌晨一点零二分，倒有位热心人先替这位助理备下了一本用得着的书。</p><p>诸位若猜是本座次簿，便猜近了些。翻开一看，红底金字，竟是部吃饭的指南。</p><p>前后七页，哪一位够得上几颗星，哪一位领过几个客人来，各有各的排场。连几家机构的座次怎样挪动，也单占了其中一页。看罢才知道，前文说的上桌二字，到了这位看官手里，竟可当真开出一家馆子来。可惜翻遍七页，也没找着谁付了账。</p><p>天亮以后，七点四十八分，又传来六页纸。这一回，里头真有一位肯坐下来同张总议价的客人。</p><p>看官若还记得第十七回，那位等着毕业的，手里有份去年的访谈。眼前这六页，题着二〇二五年十一月，年份恰好相合。可就凭一个年份，两份访谈还认不得亲。咱们手上只有这份转写，原声未曾听见。以下且依纸上所记，听张总讲一遍，当初那家公司是怎么开起来的。</p><p>起初做的是教育上的生意。教务上用的系统，能不能替人翻新？孩子们要学人工智能，能不能开成一门课？先生收来成摞的作业，能不能替他批一批？末一件听来很有做头，待到一看，已经有好些人守着这摞作业了。他们做了一阵，渐渐不做了。</p><p>约在那年四月，来了一位做保险的客人。也有一摞纸要料理。</p><p>一份资料送到手里，要从纸上认出字来，挨项填到表里，再出保单，再过一道审核。若能叫前一件办妥了，顺手就把后一件带起来，岂不省事？这回两下谈了起来。价钱怎么开，约要签多久，税费怎么算，一样一样商量过去，临到落款，有一件事，张总还得回去办。</p><p>客人要同一家公司签约。</p><p>诸位读到这里，大约也同我一样，往前翻了两页，想看看这一向替人改系统、开课、批作业的公司，叫什么名字。依他自己讲来，得等到那年六月，才有了可往这张合同上填的公司。办妥了，约也就签了。</p><p>前一晚，红星新闻的报道把交嵘成立的月份查到了六月。十八日中午又有一份企业资料传来，日子也齐了，二〇二五年六月九日。那张约究竟签在哪一天，咱们手上没有底本。</p><p>据他说，这套东西后来用起来了。照做软件的算法，头一家费事些，到了第二家，现成有一套，生意便好做了罢？</p><p>偏有一件事，软件替他省不下来。换一家客户，又得从头找门路。保险行里的规矩，自己也还有许多不熟。第一家的单子能一张接着一张出，第二家的门，却还得自己去敲。</p><p>那年十一月，张总报过一笔数，从六月算起，卖了近一百万元，单是前一个月，便过了四十万。列位且慢替那位保险客人开收条。这是他把几个月的销售合在一处讲的，哪一笔算在谁家名下，没列细账。至于落袋能剩多少，纸上也没写。</p><p>说到拿什么养活公司，他还指望着科创课。先有课可上，再把器材配好，往后孩子们自己也能动手做。至于技术上要下的功夫，他给自己宽放了五年乃至十年。</p><p>这场旧谈将尽，话头又转到他自己。倘若有一日，公司当真做到了上市，往后他还想做点什么？</p><p>上回咱们跟着那位引荐人，一连敲了四家的门。把日子拨回一年前，张总盼着有朝一日，自己也能坐在门里，做个投资人，帮一帮才起步的公司。</p><p>今年十一月，他果然又谈起，愿意拿些钱帮肯做事的人。钱有没有送到谁手上，手里的材料还答不上来。倒有个人，做着一件小东西，跑来问他值不值得往下做。</p><p>这个人来讨的，恰好是个主意。</p><p>说来也巧。保险客人要请张总帮着填表，他来请教的，也是一格一格怎样填。只不过这一回，格子里要填的是颜色。</p></div>
- <div class="traces"><a class="trace" href="../index.html#insurance-negotiation">12/18 07:48　张总回忆，为签下保险项目而设立公司 ↗</a><a class="trace" href="../index.html#early-outlook">12/18 07:48　从科创课程谈到公司上市后的打算 ↗</a></div>
- <div class="foot"><a class="back" href="#ch20">← 上一回</a><a href="#contents">目次 ↑</a><a class="next" href="#ch22">下一回 →</a></div></article>
-<article id="ch22"><header><div class="eyebrow">下卷　·　第二十二回　·　终章</div><h2><span>千言万语收三卷</span><span>十人一席可曾开</span></h2><div class="dt">12 月 18 日上午至午后，回望 11 月 25 日的一次答问　·　正文 1249 字</div></header><div class="story"><p>列位看官，开书那一夜，有人擎着一张好长的招贤榜来，末了问了一句。</p><p>这消息当真么？</p><p>隔了一个月零一天，十二月十八日中午，等在这里的人又想问这句话。这回传来的纸很短，也没人顾得上算那三十亿了。</p><p>上午十点四十六分，有消息说，张总身边已有人陪着，请关心他的人放心。两分钟后，又劝大家莫轻信传闻，也莫再往下传。中午十二点零一分，有人把这两条消息一并带来，说自己已经核对过了。</p><p>过了片刻，传信的人去而复返，又添了一句。往后请别再特意去找张总，给他递话，在他的文章底下拿他取乐。</p><p>说来这一个月，张总很盼着有人来找他。</p><p>十一月里，他说每天都盼有人来问，几年没这样快活过。到十二月，嫌人来得慢，自己四下里去请。请人吃饭，请人入伙，请人掌管一千亿，末了只求有人替他通上一分钟的电话。前一天下午，他刚开了个新铺面，还在打听怎样才能上头条。</p><p>今日倒真有一道谈他创业的题，排在了知乎热榜头一位。上午传来一张榜，午后又传来一张，两张榜上都是他。夹在两张榜中间传来的，偏是那句请大家别再去打扰他。</p><p>有人说，既这样，咱们也都散了罢。</p><p>便有人不肯。前一晚，有位自称同张总相熟的人，写了好长一篇文字，替从前帮过张总、后来却受了委屈的人抱不平。笔下有几句话写得极重。可他写着写着，又写到两个人当年谈过的理想。张总刚创业时，给他打气、盼他能成的，恰好也有这位。</p><p>那篇文字，我读了两遍。头一遍，只觉这个人怎么生了这样大的气。再读一遍，才读出他当初有多盼着张总好。</p><p>那声鼓励，他给过。今日这一声原谅，咱们谁也不能替他给。</p><p>及至午后，还有人在议论究竟该不该散。说书的趁这工夫，把三卷书从头翻到尾，想结一结账。张总的天使轮，末一次问到交割，答的是还在谈。那只纸杯，戏里已从桌心挪到了桌沿，戏外还没见机器去拿。来年六月底，日子倒在方略上写得清楚，今年的书只能记到这里。</p><p>翻过那七人、六人、五人、三人，又翻过四人、三人、一人，忽然发觉，还有一席，竟连头一个数都没点过。</p><p>十一月二十一日，张总说自己一个人太孤单，想交几个朋友。约十个人吃顿饭，他做东，各人带个主意来。</p><p>十二月那一桌有个名目，叫交嵘上桌。哪天少了人，哪一分还剩几位，咱们记了个不厌其详。可从头查到尾，没一处说，这便是当初约的那顿饭。</p><p>那十位客人，究竟来齐了没有？</p><p>菜名仍旧报不出来。倒有一位，若依当日的规矩，带来的主意很够入席。上回书末欠诸位的那张方格纸，便是他的。</p><p>十一月二十五日夜里十点四十八分，来人说，自己和朋友想做个小工具，把相片变成一张手工图样。照着一格一格的颜色挑珠子，一粒粒拼上去，就能把相片里的模样拼出来。现成的工具也能出图，出了图还得费好一番手脚。想做个省事的，免费给人用，碰到别人的作品，又该怎么办？</p><p>作品能不能用，这段答问里没个定论。张总倒听进去了那句费手脚。既然真有人嫌这里费事，能替人省下这一番工夫，就值得动手。他还愿意同来人再细谈谈。</p><p>这回是客人请东家等一等。头一版还想再改好些，等做出来了，再来谈，行不行？</p><p>夜里十一点零三分，张总应了。</p><p>我照旧往下找了一行。今晚几点以前须得回话？明日几时若还不来，就要撤去一席？</p><p>底下没了。</p><p>这一回，张总没给人定钟点。</p><p>往后那幅图改好了没有，两个人可曾再坐下来谈过，照说书的老规矩，讲到这里，正该把醒木一拍，请诸位且听下回分解。</p><p>可人家约的是等东西做好。凭什么又由我来催呢？</p><p>从第一回起，倒有一个人，没递过名帖，没领过差使，每逢桌边有一点动静，总要凑近些，坐得比哪一位都久。</p><p>列位看官，承陪了这许多日。</p><p>这一回，该说书的下桌了。</p></div>
- <div class="traces"><a class="trace" href="../index.html#news-relayed">12/18 12:01　有人转达早间消息，称已经核对过近况 ↗</a><a class="trace" href="../index.html#pattern-yes">11/25 23:03　张总答应等试用版改好再谈 ↗</a></div>
- <div class="foot"><a class="back" href="#ch21">← 上一回</a><a href="#contents">目次 ↑</a><a class="next" href="#account">钱数校记 →</a></div></article>
-<section id="account" class="sup"><div class="eyebrow">卷末附记</div><h2>钱数校记</h2><p>金额依材料所列，未注明币种的地方不作换算。计划、估值与销售预测分开核对。</p><div class="money"><time>11.17</time><div><a href="../index.html#recruit"><strong>30 亿 / 300 亿 ↗</strong></a><p>招聘材料中的首轮目标和估值。</p></div></div><div class="money"><time>11.18</time><div><a href="../index.html#api"><strong>4 亿 / 40 亿美元 ↗</strong></a><p>项目介绍中的天使轮目标与估值。</p></div></div><div class="money"><time>11.19</time><div><a href="../index.html#terms"><strong>6 亿 / 60 亿美元 ↗</strong></a><p>另一版计划。两个数同比例变化。</p></div></div><div class="money"><time>12.15</time><div><a href="../index.html#strategy"><strong>200 亿 / 10% ↗</strong></a><p>配套说明并列给出 2,000 亿估值。</p></div></div><div class="money"><time>12.16</time><div><a href="../index.html#plan"><strong>50 亿元 ↗</strong></a><p>按售价和销量相乘得到的年销售额预测。</p></div></div><div class="money"><time>12.16</time><div><a href="../index.html#coverage"><strong>千亿 ↗</strong></a><p>报道转述的资金诉求，未见付款凭证。</p></div></div><div class="money"><time>12.17</time><div><a href="../index.html#company-record"><strong>100 万元 ↗</strong></a><p>交嵘登记的注册资本。</p></div></div><div class="money"><time>12.18</time><div><a href="../index.html#early-sales"><strong>近 100 万元 ↗</strong></a><p>据旧访谈转写，指 2025 年 6 月起数月的累计销售，未分列各项业务。</p></div></div></section><section id="records" class="sup"><div class="eyebrow">卷末</div><h2>存卷说明</h2><p>本书写至 2026 年 12 月 18 日。收笔取十二点零一分转达的近况为界。发信、转达和补述各有时分，详见时间线。</p><div class="links"><a href="#contents">回到目次 ↑</a><a href="../index.html">另读《交嵘 · 事件时间线》 ↗</a></div></section><footer>本质哥创业纪实　·　三卷二十二回　·　全书完</footer></main><dialog id="search" aria-label="检索正文"><div class="tools"><b>检索正文</b><form><input id="find" type="search" placeholder="试搜 中卷、石榴、纸杯" aria-label="查找词"></form><button class="dismiss">关闭</button></div><div id="results"></div></dialog>
-<script>const E=id=>document.getElementById(id),search=E('search'),input=E('find');
-let fs=19;
-function size(delta){fs=Math.min(28,Math.max(15,fs+delta));document.documentElement.style.setProperty('--size',fs+'px')}
-E('bigger').onclick=()=>size(1);E('smaller').onclick=()=>size(-1);
-function progress(){E('bar').style.width=100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+'%'}
-addEventListener('scroll',progress,{passive:true});progress();
-const entries=Array.from(document.querySelectorAll('article')).map(a=>[a.id,a.querySelector('header .eyebrow').textContent+'　'+Array.from(a.querySelectorAll('header h2 span'),s=>s.textContent).join('　'),a.querySelector('.story').textContent]);
-function find(){
- const q=input.value.toLowerCase().trim(),output=E('results');output.replaceChildren();
- for(let [id,name,body] of entries){
-  let idx=body.toLowerCase().indexOf(q);
-  if(idx<0&&!name.toLowerCase().includes(q))continue;
-  let a=document.createElement('a'),span=document.createElement('span');
-  a.href='#'+id;a.textContent=name;
-  span.textContent=(idx>22?'…':'')+body.slice(Math.max(0,idx-22),Math.max(0,idx)+60)+'…';
-  a.append(span);a.onclick=()=>search.close();output.append(a)
- }
- if(!output.children.length)output.textContent='没有匹配的回目或段落。';
- output.scrollTop=0
+<header class="cover"><div class="binding" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="kicker">人物纪事　／　二〇二六年冬</div><h1>另开一桌</h1><p class="subtitle">交嵘创始人张林的一个月</p>
+<div class="open"><a href="#preface">从头读起</a><a href="#contents">十四回目次</a><a href="#chapter-14">读终章</a></div></header>
+<section class="story" id="preface" aria-label="开篇">
+<p>二〇二六年十一月二十一日，张林打算请十个人吃饭。条件很简单，各人带一个主意来。饭钱他出。</p>
+<p>十二月十六日，张林请人「上桌」，条件换了。来的人得有本事再请一个人来，最好当天就能请到。</p>
+<p>譬如梁文锋。</p>
+<p>前一桌究竟开了没有，至今没见哪位客人出来说一句菜咸了、汤淡了。后一桌倒好查，是个微信群，名叫「交嵘上桌」。有一阵，连隔几分钟少了一个人，都有人替它记着。</p>
+<p>两张桌子各有各的来历。若图讲个首尾齐全的故事，大可以说，十一月请来的客人，到十二月全被东家逐了出去。可头一桌的人，谁也没见过名册。</p>
+<p>两次相邀，中间隔了二十五天。做东的都是上海交嵘智能科技有限公司的创始人张林。这年冬天，许多人先知道他叫「本质哥」，后来才知道他的姓名。还有些人听见这个外号，须得旁人把公司名、学校、哪一年遇见的，一件件报给他听，才敢认。</p>
+<p>他们认识的那个人，吃饭极快。</p>
+</section>
+<section id="contents"><h2>目次</h2><div class="toc"><a href="#chapter-1"><em>01</em><span>隔壁教室的学长</span></a>
+<a href="#chapter-2"><em>02</em><span>等着落款的合同</span></a>
+<a href="#chapter-3"><em>03</em><span>有人愿投五十</span></a>
+<a href="#chapter-4"><em>04</em><span>七点半交卷</span></a>
+<a href="#chapter-5"><em>05</em><span>东家出饭钱</span></a>
+<a href="#chapter-6"><em>06</em><span>出钱的人坐在哪边</span></a>
+<a href="#chapter-7"><em>07</em><span>先替机器人找一户人家</span></a>
+<a href="#chapter-8"><em>08</em><span>来人须再带一人</span></a>
+<a href="#chapter-9"><em>09</em><span>先生今天有事</span></a>
+<a href="#chapter-10"><em>10</em><span>借我一分钟</span></a>
+<a href="#chapter-11"><em>11</em><span>怎样才能上头条</span></a>
+<a href="#chapter-12"><em>12</em><span>邻桌也在说张林</span></a>
+<a href="#chapter-13"><em>13</em><span>给牵线的人评几颗星</span></a>
+<a href="#chapter-14"><em>14</em><span>等我做出来</span></a></div></section>
+<article id="chapter-1" class="chapter"><span class="alias" id="ch11"></span><span class="alias" id="vA"></span>
+<header><div class="eyebrow">第一回</div><h2>隔壁教室的学长</h2></header>
+<div class="story">
+<p>十二月十六日傍晚，有人要讲一桩旧事。讲的是当年一群学生去参观。他想起一段便发一段，说走过了这里，又说走过了那里。等着听的人已经读了一下午投资人的名字，难得来一个亲眼见过张林的人，恨不得替这群学生赶赶路。</p>
+<p>终于走进一间教室。台上安排了两位学长，其中一位是张林。</p>
+<p>听故事的人里，有一个越听越觉得，剩下一位恐怕就是自己。</p>
+<p>据当年坐在台下的这名学生回忆，张林那天传授的是怎样从一天里多找出点时间。比如洗衣服，别人得专门腾出工夫，他洗澡的时候顺手就洗了。再比如吃饭。开饭就往食堂跑，抢在头里，两分钟吃完，再跑回来。旁人陆续从食堂回来，他已经做完了两篇英语题。</p>
+<p>这么些年过去，讲故事的人还记得题型。给一排词，往文章的空里填。</p>
+<p>有人关心这套办法收效如何。张林当时讲过，换到一个新地方读书，起初排在什么位置，一个学期又赶到了什么位置。究竟第几？这就问住了他。台上那天讲的，最容易拿去向老师和父母交代的那两个数，他恰好都忘了。</p>
+<p>倒是有人提醒他，怎么没讲转专业的事？</p>
+<p>他这才想起来，讲过。再一问，那个来提醒的人，当天也上台做过分享。两人一核对，发现教室都不在一间。</p>
+<p>原来别的学长在一间教室讲完，差事就算完了。张林还会去隔壁，再讲一遍。</p>
+<p>临走，他把台下的学生召集起来，挨个儿加了好友。</p>
+<p>到这里，讲故事的人不得不告了个假。有人叫他去吃饭。</p>
+<p>这些年，张林加过的许多人，后来都能从手机里翻出一段同他初识的经过。尤其遇上他正张罗一件事，开场白常常很具体。比如想请你教竞赛，他会先来打听你的功课，程序写得怎么样，数据结构熟不熟。成绩好，闲下来又想挣些零用钱，正好，他那边有学生要找老师。</p>
+<p>这样的旧消息，十二月里有人拿出来过两份，隔了好几个月，问的功课差不多。另有真接过工作的，记得当年上一小时课，能拿到一百多元。后来他听学生说起家里付的价钱，发现中间还隔着好大一截。有人追问，既然如此，怎么还肯去教？他给了一个在校生很容易明白的理由。放在当时，教一小时能挣到这么多，已经相当好了。</p>
+<p>至于家长付的钱经过几道手，讲课、招生、找老师，各占多少，这位教过课的人也没有一份全账。他讲得清的，是自己那一小时值多少钱。</p>
+<p>张林很早便知道，大学里有这样两班人。有人做题很拿手，还没想过可以靠教人做题养活自己。有人肯花钱，偏偏隔着一道校门，不知道到哪儿能找到这个学生。他两头都去认识，便有了生意。</p>
+<p>也有学弟记得，最初的那一回，是自己有事求他。</p>
+<p>刚到一个陌生的地方读书，想换个专业，许多事无从打听。规章写得再细，读完也还想知道，走过一遍的人究竟是怎么办的。那位学弟认识的学长里，张林是头一个。他自己转过专业，索性打了个电话来，把当初一步一步怎么走的，细细讲给学弟听。</p>
+<p>那通电话打了半个多钟头。两人后来还一起吃过饭，再往后，就有好长时间没怎么联系了。</p>
+<p>说起这段交情，已是十二月十七日凌晨。网上传了一天张林到处托人引荐的消息，这位学弟记起的，却是那通至今还记得长短的来电。</p>
+<p>半个多钟头。要从那个连吃饭都只肯花两分钟的学生手里，匀出这样大一块工夫，大概够他做不少题了。</p>
+<p>至于张林自己，当年站在讲台上，很少有机会被后来的人问到另一个问题。把饭吃得那么快，赶在众人前头回了教室，等有一天书念完了，省下来的这些时间，拿去做什么？</p>
+<p>二〇二五年十一月，有人专门为他的前程做过一份访谈。到次年十二月，学生们陆陆续续翻出旧日往来，这份访谈的六页转写也传了出来。</p>
+<p>那时候，他已经在给别人省时间了。最早想替人省下的一笔，是老师批作业的工夫。</p>
+</div>
+<details><summary>对读时间线</summary><a href="../#early-classroom"><time datetime="2026-12-18T07:48:00+08:00">12/18  07:48</time><span>旧访谈追述早期教育软件尝试 ↗</span></a>
+</details>
+<div class="foot"><a href="#preface">← 开篇</a><a href="#contents">目次 ↑</a><a href="#chapter-2">下一回 →</a></div></article>
+<article id="chapter-2" class="chapter"><span class="alias" id="ch21"></span>
+<header><div class="eyebrow">第二回</div><h2>等着落款的合同</h2></header>
+<div class="story">
+<p>教过一阵书，手边处处都有生意可想。学校的教务系统用着不大顺手，能不能替它改一改？人工智能热起来了，孩子们也想学，能不能把它开成一门课？一班学生，一人交一本作业，一位老师要全批完，有没有办法让机器代劳？</p>
+<p>按张林在那份访谈里的说法，几件事他们都试过。批作业这一项，做进去才发现，原来盯上老师这摞本子的人已经很多了。做了一阵，渐渐就放了。</p>
+<p>到二〇二五年四月前后，来了一位做保险的客户。他也有一摞东西要处理，麻烦还要多几道。</p>
+<p>一份投保资料送来，得把纸上的字认出来，弄清哪一项该往哪一栏填，表填完了，生成保单，还要送去审核。原先每办完一道，下一道就要有人接着办。张林他们要做的，是让前一步办出来的结果，能直接交到下一步去用。</p>
+<p>这桩买卖谈得颇仔细。要用多久，开多少钱，税费怎么算，彼此得把条件议妥。比起到学校里找个会写程序的学生来上两节课，手续繁了许多。等条款谈得差不多了，对面还有一个寻常得不能再寻常的要求。</p>
+<p>合同要两家公司签。</p>
+<p>张林得回去办一家公司。</p>
+<p>后来红星新闻的记者查到，上海交嵘智能科技有限公司成立于二〇二五年六月，注册资本一百万元，张林持股六成。按他自己的回忆，公司办下来，这份合同也就签了。那张保单后来能从系统里出得来，工具确实用上了。</p>
+<p>交嵘两个字，他自己很喜欢。讲起名字的来历，讲到天地相交，万物得以生长。又把「嵘」字拆开来，一半留给自己的来处，一半寄了个愿望，眼下小小一棵，往后能长成一棵大树。</p>
+<p>生意刚做起来的时候，有一个颇诱人的算法。替头一家写软件，搭上许多工夫，价钱开低了还怕亏。到第二家，第一家花钱做出来的东西多少总能派点用场。若能多卖几家，最初那一大笔工夫就摊薄了。</p>
+<p>第二家到哪里去找呢？</p>
+<p>软件已经能接连出单，客户却没法照着上一张保单顺次往下找。换一家去谈，先得找到肯听他讲这件事的人。保险行里许多规矩，他们还不熟悉。按张林在访谈里的说法，这笔业务后来没能照原先想的那样铺开。</p>
+<p>他报过一组成绩。从六月算到受访的十一月，累计销售接近一百万元，单是刚过去的一个月就过了四十万。访谈里几样生意合在一处讲，没有逐项拆开来。那位保险客户究竟花了多少钱，单凭这六页纸，结不出那一笔账来。</p>
+<p>跟这几个月的销售说在一起的，还有往后五年、十年的打算。他想靠科创课养着公司。先有老师能讲的课，有学生肯来上，往后把配套的器材也做起来，孩子们能自己动手。至于技术，他愿意用上五年，乃至十年，才把它慢慢做出来。</p>
+<p>这份旧谈话有个好处。讲到一个年轻人怎么从学校里走出来，靠什么过日子，问答双方都很有耐心。于是那家后来在新闻里常跟注册资本、参保人数一同出现的公司，有了几个比数字好记得多的面孔。一位想少批几本作业的老师，一个要让孩子学点新东西的家长，一家在合同上等他盖章的保险企业。前面两位是他设想中的顾客，末一位，据他说，付过钱。</p>
+<p>有过这样一个肯等自己去办公司的顾客，倒可以体会那件软件最先卖出去的好处。想知道下一步该做什么，有个很便当的办法，回去再问他。价钱怎么开，人家会还价。哪一栏填错了，人家会找来。事情做得不合用，连对方肯不肯再付下一笔钱，也是一句分明的答复。</p>
+<p>话题谈远了，问到公司若有一天上了市，他还想干什么。</p>
+<p>张林说，他想做投资人。刚起步的小公司，能帮一帮的，他想帮一帮。</p>
+<p>过了一年，轮到他带着一家刚起步的公司去找投资人。十二月十七日晚上，红星新闻报道他四处请人引荐的经过。记者还去招聘网站看了一眼。交嵘正招总经理助理，月薪两万到三万元。要办的事里有一项，替总经理安排会议。</p>
+<p>在这两份相隔一年的材料中间，另有一张招聘启事。它为张林招来的听众，远远多于他当年连着跑几间教室所能遇到的学生。</p>
+<p>那上头要招做基础模型的人，负责预训练、后训练的人，替机器人收拾海量数据的人。后来最用心读完这张纸的，却有许多压根儿没想去交嵘上班。</p>
+<p>十一月十七日深夜，转来招聘启事的人把姓名遮去，问大家，这消息当真么？</p>
+</div>
+<details><summary>对读时间线</summary><a href="../#insurance-workflow"><time datetime="2026-12-18T07:48:00+08:00">12/18  07:48</time><span>张总介绍保险资料录入与出单工具 ↗</span></a>
+<a href="../#early-sales"><time datetime="2026-12-18T07:48:00+08:00">12/18  07:48</time><span>旧访谈提到累计销售近百万元、单月超过四十万元 ↗</span></a>
+<a href="../#early-outlook"><time datetime="2026-12-18T07:48:00+08:00">12/18  07:48</time><span>从科创课程谈到公司上市后的打算 ↗</span></a>
+</details>
+<div class="foot"><a href="#chapter-1">← 上一回</a><a href="#contents">目次 ↑</a><a href="#chapter-3">下一回 →</a></div></article>
+<article id="chapter-3" class="chapter"><span class="alias" id="ch1"></span><span class="alias" id="ch2"></span><span class="alias" id="ch3"></span>
+<header><div class="eyebrow">第三回</div><h2>有人愿投五十</h2></header>
+<div class="story">
+<p>头两个肯投钱的人，来得很快。</p>
+<p>十一月十七日夜里十一点二十五分，那张招聘长图传来。过了午夜，已经有一位出五十，另一位跟到三百。两人出的是游戏里攒的原石。</p>
+<p>两笔投资，玩笑归玩笑，连出资单位都讲得明白。招人的那一方就疏忽了些。首轮拟融资三十亿，目标估值三百亿，往后还有几轮要融。通篇读下来，竟没说是什么钱。</p>
+<p>有几个人从头读到履历那一栏，起先还以为见到了创始团队。有人办过公司，有人做过大规模训练，另有人管数据和评测。细看才知道，那是一个人按年写下来的几段经历。</p>
+<p>照履历上的说法，这一个人过去做生意，营收过了两百万元。</p>
+<p>有人拿三百亿除以两百万，算出十五万倍。若把两个数当作同一种钱，再算一次，是一万五千倍。过了几天，张林自己来认这笔账，才知道除法还得先搁一搁。两百万是几家公司合起来的营收，三百亿的估值，单单开给眼前这一个项目。</p>
+<p>收过钱、上过课的旧生意，究竟怎样帮他替新公司定了这个价？当晚没人说得清。有人索性替他省一道手续，照这个价钱，现成的大模型公司里有没有一家合用的，买过来算了。</p>
+<p>第二天中午，张林来了。</p>
+<p>他要做的东西，起初只占一台机器人身上的一小部分。譬如你造了一条机械臂，能动，能抓，张林想把听懂人话、看懂房间、拿主意这几件事接过来做。两边先约好一道接口，你把机器看到的东西送过来，他把该办的事交回去。日后各家的机器卖到各家各户，买机器的人兴许从来没听过交嵘，机器每天用着它的云服务，交嵘就有了长久的顾客。</p>
+<p>当天下午，他还把第一步仔细拆过。先借现成的大模型，接上指挥机器的工具。再拿机器在模拟环境里走过的一条条路，去训练头一版模型，打算做到一千亿参数，把练出来的权重也交给人家，容各厂带回去，接着教自己的机器。到第二版，才想从头练起。架构怎么选，多少用真机器攒的资料，多少由仿真来补，眼下还没定。</p>
+<p>这只是他十年打算的头一段。</p>
+<p>要让机器多练，真摔一回，摔坏的是人家的零件。先在电脑里造一个世界，把硬件的脾气也一同搬进去。哪种手臂短了一截，哪个关节转得不灵，造出来以前先在里面试。训练的规模上去，算力吃紧，就轮到自己做芯片。芯片日夜开着要用电，讲到最后一程，已经讲到了核聚变。</p>
+<p>这篇介绍里，钱有了单位。天使轮四亿美元，估值四十亿美元。</p>
+<p>到下午三点零六分，一个自称外行的人，顺着十年的工期，一路问了回去。</p>
+<p>就算肯等十年，万一到那时通用智能还没做成，投进去的钱，靠哪一项生意回收？芯片即便做成了，头几批产量少，多少同行排着队要货，凭什么先给交嵘？再往前，等芯片做出来的这几年，谁付钱养公司？这么些门生意，眼下各有谁能领着做？</p>
+<p>问到离今天最近的一件事，连日子都想问定。要用上万张计算卡，什么型号，从哪里拿，哪一天能交到你手上？</p>
+<p>问话的人对创业这件事倒十分客气。肯当真去做，哪怕念头奇得很，也值得敬重。他那五个问题，张林当天没一一答。第二天一早，人们再摊开两份介绍找新添的内容，有人已经贴心地拿红线把改动标好了。</p>
+<p>四亿美元改成了六亿美元，四十亿改成六十亿。</p>
+<p>连小标题也改了。原先写在计划里的钱，这一版，算在了「筹码」里。</p>
+<p>十一月十九日下午，张林又来同大家说话。他觉得做过基础模型训练的人，自然知道这要花多少钱。又说起家用机器人，估计两年就能进寻常人家。有人看摊子铺得太宽，打趣替他物色一位能通盘照应的总经理，提起一家芯片公司的掌门。张林说，这个人他也考虑过，眼下倒想先见见一位造汽车的企业家。</p>
+<p>张林请大家猜一件事。猜猜看，他为什么偏要做这个。</p>
+<p>有人从技术上找缘故，有人从生意上找。议论了好一阵，仍旧有人把账算到投资人头上。到傍晚六点零七分，张林自己说了。他眼下无意请在座的人掏钱，也用不着大家个个信服。他得先让人知道，自己预备做一件很难的事。</p>
+<p>往下，他说到了一种自己吃过的苦头。</p>
+<p>按照现有的办法衡量一个人，把好机会分给他，一个人可能埋头做了很久，做得也好，始终轮不到别人看他一眼。他想先让人看见自己，证明自己也够格。倘若自己能走得通，身后还有一批跟他一样，肯做事、不大有人知道的人。</p>
+<p>既然在原来那张桌子上等不到位置，就另开一桌。</p>
+<p>这回有人听懂了，赞成他另开。跟着问，桌子搁在哪儿？一万张卡，卡跟卡得连起来，连起来得有电。你尽可以不必说服我。</p>
+<p>要付钱的那个人，你去哪里找？</p>
+</div>
+<details><summary>对读时间线</summary><a href="../#recruit"><time datetime="2026-11-17T23:25:00+08:00">11/17  23:25</time><span>首轮拟融 30 亿，估值目标 300 亿 ↗</span></a>
+<a href="../#questions"><time datetime="2026-11-18T15:06:00+08:00">11/18  15:06</time><span>五项追问从计算卡问到第一笔收入 ↗</span></a>
+<a href="../#intent"><time datetime="2026-11-19T18:07:00+08:00">11/19  18:07</time><span>面对资源追问，先解释这轮介绍的用意 ↗</span></a>
+</details>
+<div class="foot"><a href="#chapter-2">← 上一回</a><a href="#contents">目次 ↑</a><a href="#chapter-4">下一回 →</a></div></article>
+<article id="chapter-4" class="chapter"><span class="alias" id="ch4"></span><span class="alias" id="ch5"></span>
+<header><div class="eyebrow">第四回</div><h2>七点半交卷</h2></header>
+<div class="story">
+<p>头一回有人在这场讨论里规定，几点以前必须答复，坐在那头赶时间的，是张林。</p>
+<p>十一月十九日晚六点五十七分，有人给他出了两道题。为什么一定要做物理基础模型，能否画一张图，把前因后果讲明白？还有，既然你把它比作操作系统，平日用的操作系统做哪些事，你要做的东西同它又像在哪里？</p>
+<p>张林喜欢这个问法，很快就把功课接了下来，容他一会儿交。对方想听的，恰恰是他眼下就能说出来的那些话。给的期限是当晚七点半。</p>
+<p>等他交卷的工夫，天使轮的数目又往上走了。有人报十亿美元，有人报五十亿，仿佛有个看不见的买家，隔一阵就举一次牌。当晚能摆在一处核对的，仍是四亿和六亿那两份。</p>
+<p>七点三十三分，张林交卷。迟了三分钟，没交图。</p>
+<p>他讲了讲一只手怎样拿东西。</p>
+<p>手指刚挨上去，摸出软硬，用多大的力，东西有没有从手里往下滑，这几样事发生得很近。拿东西的人有时都不知道自己中间添过一把劲。换成一只夹爪，机器先得觉出手里的变化。取哪些信号，怎样把触觉和受力传回去，传给谁，才赶得及补救？这段来回的路，他说还得好好研究。</p>
+<p>他先前提过一个目标，第二版模型争取一秒钟拿一次主意。倘若等大脑拿了主意，手里的东西早掉下去了呢？照他的分工，大脑认东西、排步骤，手上另有一套管动作的本领。至于手要不要等，什么时候可以自己先动，后来他把这个问题留给了来讨论的人。</p>
+<p>第二题答得痛快。操作系统这个比方，经大家一议论，他觉得不大贴切，换成云服务更接近他的打算。这样一想，估值或许还可以高些。</p>
+<p>出题的人大为遗憾。原本专门替他备了一道追问，想听他谈谈宏内核和微内核如何取舍。现在用不上了。</p>
+<p>有几天，这里的问答颇有点这样的快活。先被人考，考着考着，自己也忍不住想出一道更难的。晚上十一点，张林挑了两段讲芯片的视频，建议追问的人先补补课。对面随即考回来，光刻机样机连续运行了多久，每月晶圆产量有多少？四分钟后他回说不知道。过了一会儿又承认，芯片这一行自己还生疏。芯片和聚变，眼下先留给懂行的人去做。</p>
+<p>又过了几个钟头，来了个相识已久的人。没带技术题。</p>
+<p>他翻到从前同张林最后的一段来往。那时候张林家里寄来石榴，想分给他吃。他记得张林要分石榴给他，偏偏想不起来，最后自己到底吃到了没有。</p>
+<p>旧友讲起当年读书的情形。张林一坐久了，念书念得累，拔腿去操场跑几圈，回来还能接着读。后来，自己要过日子，还得管家里伸手，张林已经有钱能往家里寄。论佩服，他很早就佩服过张林。眼下这几天的长文一篇篇读下来，有些地方，实在对不上从前那个熟人了。他盼着有人能陪张林好好聊聊。</p>
+<p>这份关心是当着众人的面说的。两个多钟头以后，张林也当着众人的面，问自己究竟损害了谁的利益，为什么这么多人来指摘他。又问这位旧友，把两个人从前的事讲给这么多人听，对他有什么帮助？</p>
+<p>旧友记得最清楚的，是当年他有多佩服张林。张林问的却是，为什么要当着这么多人的面讲。</p>
+<p>石榴的事，到这里便没有下文了。</p>
+<p>先前，张林请大家猜的是，他为什么要办这样一家公司。几天工夫，连他什么时候最值得朋友佩服，也成了众人议论的题目。</p>
+<p>有人出来替旧友解释。张林说，自己下桌，玩到这里就算了。</p>
+<p>这句话留在凌晨的记录里。往下翻，隔了十分钟多一点，又是他写的一大段话。</p>
+<p>天亮以后，他替打算造的机器人出了几道考题。从桌上拿起一件东西，照吩咐放好，地方不变，情形从简，回回都能办成。到了要正经打分，又加上听全指令、反应及时、能处理少见的情形。做到这里，给六十分。换个环境，学会的事还能做，七十。遇到新事，能在一次次试的过程里长本领，八十。</p>
+<p>当天中午十二点零七分，他宣布第二次创业。</p>
+</div>
+<details><summary>对读时间线</summary><a href="../#grasp"><time datetime="2026-11-20T09:54:00+08:00">11/20  09:54</time><span>第一次把及格线落到一道抓放题上 ↗</span></a>
+<a href="../#benchmark"><time datetime="2026-11-20T10:38:00+08:00">11/20  10:38</time><span>补齐 60、70、80 分三档目标 ↗</span></a>
+</details>
+<div class="foot"><a href="#chapter-3">← 上一回</a><a href="#contents">目次 ↑</a><a href="#chapter-5">下一回 →</a></div></article>
+<article id="chapter-5" class="chapter"><span class="alias" id="ch6"></span><span class="alias" id="ch7"></span>
+<header><div class="eyebrow">第五回</div><h2>东家出饭钱</h2></header>
+<div class="story">
+<p>新公司缺个名字。</p>
+<p>十一月二十日傍晚，张林一度想替交嵘找个职业经理人，好让自己腾出手来。过了四十来分钟，他又说，交嵘也可以注销。旧名字他很舍不得，真要另起一个，又嫌自己文学、哲学读得太少，便来求一块经得住年月的招牌。</p>
+<p>一说起名字，旁人远比讨论芯片的时候热心。有人取「交本」，附了长长一篇解说。有人把「本质」的「质」换了，送他「本智」。还有人见他把谈论模型规模的一个英文术语拼错了，照着错处做了个网站。张林想再听听洋名，最好叫起来有几分大实验室的气派。</p>
+<p>晚八点多，有人送来一个英文词，后面缀上 AI。张林不明白，问是什么意思。两分钟后，收到了中文意思。</p>
+<p>本质。</p>
+<p>一个问题问得好，张林夸人家问到了本质。同行里有他看得上的人，肯下苦功，做事扎实，他也说这人本质。起初要听张林下评语，得先问个像样的问题。到这时候，随便拣一件张林自己做的事，旁人也能照样给他评上一评。</p>
+<p>晚上八点十七分，张林认领了「本质哥」这个名字。他准备上小红书讲怎样从基本原理想问题，问大伙儿如此自称可好。到十点差几分，他又来请大家关照，关注一下，顺手点个收藏，帮他一周之内攒到一万名粉丝。</p>
+<p>那家新公司叫什么，一晚上过去，仍旧没定。</p>
+<p>对于要同他一道做事的人，张林倒已有了主张。公司先替机器人提供云服务，挣来的钱拿去做耗时长的研究。做得好的项目可以分出去，另行融资。股权可以分，最后拿主意的权力，他想留在自己手里。招研究人员看代表作，应聘要寄一份简历，再带上一个自己认为好的问题。</p>
+<p>他也肯出钱买问题。先把前几天那些介绍读完，若真问到了要紧处，他愿意付五十元。</p>
+<p>五十元在这几天有好几种用场。头一回有人说给五十块，自己愿意站出来替他说话，那天恰逢星期四。人家等到夜里九点一刻，宣布变节。张林自己算过，平常一日三餐也就花上五十元。多请几个人吃几顿饭，倒还请得起。</p>
+<p>到第二天中午，刚刚读过一篇二次创业宣言的人，忽然又听他问，自己什么时候说过要创业？</p>
+<p>他说，一个人太孤单，想交几个朋友。大家怎么老觉得他一门心思想挣钱。</p>
+<p>立即有人去翻昨天那篇长文，截出开头宣布再度创业的那一句。两句话相距不过一天，究竟哪一句要当作玩笑，谁也很难替他圆。倒是关于这几天过得怎样，他说得很实在。好几年都很少这么快活了，每天盼着有人来问他问题。</p>
+<p>十一月二十一日下午一点二十八分，张林发出十人饭局的邀请。钱他来出，主意请客人带。过了大半个钟头，他又托人张罗一场随便提问的活动。</p>
+<p>两天后，有个人在网上替他请来了一位很难应付的顾客。</p>
+<p>他自己来扮这位顾客。把他的几个问题连起来，大致是这样一笔账。</p>
+<p>假定我手下已经养着一班写算法的人，机器也卖出去了。每天在外面，遇到什么东西拿不住，进了谁家的门走不动，哪一桩小事把用户惹火了，厂里靠这些消息，才知道下一版往哪里使劲。这大概是我手上最值钱的东西。</p>
+<p>现在我向交嵘买一份服务。原来给那班人发的工资，能省下多少？要让你的模型越用越灵，我还得把顾客家里那台机器攒下的经验送回来。交嵘拿这些经验练好了本事，另一家厂来买，买到的是谁教会的本事？</p>
+<p>倘若我不肯给这些资料，你又拿什么练？</p>
+<p>张林在此前的答问里，挑过一种愿意先做生意的客户。硬件自己造，管动作的那一套也还留着，肯把上面拿主意的部分交给别人。碰到眼前这么一位，肯把机器接过来试一试，偏想把试出来的经验留给自己，光是商量好两台机器怎么通话，还差得远。</p>
+<p>两天后，他带着另一个花钱的主意来找大家。原先打算请吃饭，现在想试一个月，替做研究的人付些使用模型和工具的费用。申请的人讲明白手里做的题目，要多少额度，打算怎么用。好几个人都要，先替那些找不到地方报销的人付。</p>
+<p>有人想再往前讨一点，能不能干脆给算力？这一项他没答应下来。</p>
+<p>就在这天，十一月二十五日，下午有人在讨论里贴出一张租金的算法。他替人付工具钱，先试一个月。照这位读者找到的条件，交嵘自己要用的机器，一年起租。</p>
+</div>
+<details><summary>对读时间线</summary><a href="../#meet"><time datetime="2026-11-21T13:28:00+08:00">11/21  13:28</time><span>提议组织十人线下交流 ↗</span></a>
+<a href="../#research"><time datetime="2026-11-25T10:55:00+08:00">11/25  10:55</time><span>提出为研究课题提供模型订阅和使用额度 ↗</span></a>
+</details>
+<div class="foot"><a href="#chapter-4">← 上一回</a><a href="#contents">目次 ↑</a><a href="#chapter-6">下一回 →</a></div></article>
+<article id="chapter-6" class="chapter"><span class="alias" id="ch8"></span>
+<header><div class="eyebrow">第六回</div><h2>出钱的人坐在哪边</h2></header>
+<div class="story">
+<p>租一千张卡，八张装一台服务器，一共一百二十五台。一台每月两万五千元，照这位读者找到的价钱，一年下来，三千七百五十万元。</p>
+<p>算账的人发愁，光这一项就得花这么多钱，况且租到手也未必够用。六分钟后，张林看到了，颇为满意。这下大伙儿该知道，天使轮为什么要三十亿了。</p>
+<p>两个人用的同一张价目表。一笔租约还没签，倒先替张林写好了一页融资说明。</p>
+<p>至于手上已经有多少钱，这天中午有人问过。张林报的是年营收两百万元，利润率三成。五分钟后，他又提到了教培。往前几天，他说过，两百万是几家公司的收入。到了十二月十七日，他在群里催着整理财报，说起交嵘这一家，忙了一年，几乎没落下利润。</p>
+<p>往前数，招人教竞赛，筹备科创课，替保险客户写程序，都是这几年讲过的生意。两百万里各家的生意占多少，所谓三成又扣过哪些费用，没见张林拿出能分清这几笔钱的账册。倒是十一月二十六日，有人把下一道题砍得很短。想投你的到底是哪一家，有没有办法核实？</p>
+<p>此后有近半个月，讨论冷清了下去。中间偶尔有人回来认一认人，已经把转发招聘启事的人，同要办这家公司的人弄混了。</p>
+<p>等张林重新谈起融资，已是十二月十日深夜。他仍打算挑一挑投资人。那一晚，读他的发言，有时得往上多翻几行，看清楚眼下轮到谁给谁钱。</p>
+<p>临近午夜，他要融四亿美元。过了午夜，他准备出五万到十万元一项，长久资助一些研究。工业基础模型这边，最好能来做全职。也可以带课题来，按项目谈。有人说想再多了解一点，能否给一个项目主页？凌晨零点四十八分，他答说暂时还没有，想等融资谈妥了再建。</p>
+<p>到一点钟，讲到自己愿意拿钱出来支持的究竟是哪一类人，他又提起那些做研究很肯下工夫，却不善于讲故事的人。五万、十万，倘若不够，还可以再谈。</p>
+<p>一个不大擅长讲自己的人，要怎样把一件事送到投资人跟前去？那几天，恰好有一个人正替张林办这件事。</p>
+<p>合赢资本的曹先生后来向红星新闻讲述了他们的相识。十月底，一场朋友间的聚餐，两人初次见面。十二月初，曹先生在北京组了个要先报名的饭局，张林又去了。这两顿饭倒都吃成了。</p>
+<p>按曹先生的回忆，初见时，张林说自己是个具身基础模型公司的联合创始人，管融资，还说那家公司已获国内一家头部大模型企业投资。曹先生觉得可以帮他牵牵线，往后陆续联系了四家机构。等再谈下去，张林想做的事有了变化。他想找在 OpenAI 做具身智能研究的华人科学家，邀他们回国，共同创办一家新公司。</p>
+<p>投资人愿意见见。四家里，张林去见了三家。</p>
+<p>照这位引荐人的说法，面谈的时候，张林没给书面材料，几乎全凭口头介绍。他讲国内同行的路子在他看来有什么不足，为什么要从海外请人回来，怎样借助大语言模型去训练机器人的大脑。据曹先生转述，几位投资人听下来，觉得「不靠谱」。</p>
+<p>在网上等了半个月的人，十二月十一日早上等来了另一段关于投资人的答问。</p>
+<p>九点十八分，有人问，眼下租算力的钱从哪儿来，凭你租的这些机器能干到哪一步？</p>
+<p>九点十九分，张林报了个数。天使轮，四亿美元。</p>
+<p>九点二十分，那人又问，谁出？</p>
+<p>九点二十二分，张林列出三家机构，谈到领投，说细节快能商量好了。</p>
+<p>九点二十六分，另一个人加入进来，问这一轮钱拿到了没有。</p>
+<p>九点二十八分，张林答，尚未交割。财务投资和产业投资各占多少，正在谈。自己坐下来谈过，才知道有这么多细处。</p>
+<p>这一段里也有三家。曹先生没有向记者列出那几次面谈的名单，不能替两边配上名字。截至十二月十七日，红星新闻的记者没有查到交嵘公开的融资记录。</p>
+<p>有人把张林这些天的长文翻了一遍，另挑出两个字来问。你常说「我们」，除了你，还有谁？</p>
+<p>他起初不愿意公开列人名。再往下谈，说技术上领头的人已经定了，余下的几位合伙人，还想找别家公司商量商量，看能不能让人才跟投资一道进来。</p>
+<p>傍晚，张林同大家告辞，打算暂时安静下来。临走留下一句，顶峰再见。</p>
+<p>有人先前托大家留个心。这阵子自己没空守在这里，几件事里，融资也好，主页也好，技术报告也好，招到人也好，成了哪一件，烦请招呼一声。</p>
+<p>四天以后，传来一份新计划。上面已有一种新算法，先量一量你家的房子，再算每月该交多少钱。</p>
+</div>
+<details><summary>对读时间线</summary><a href="../#rent"><time datetime="2026-11-25T16:47:00+08:00">11/25  16:47</time><span>按八卡服务器的租金试算，千张卡年租 3,750 万元 ↗</span></a>
+<a href="../#quiet-research"><time datetime="2026-12-11T01:00:00+08:00">12/11  01:00</time><span>张总解释想长期支持怎样的研究者 ↗</span></a>
+<a href="../#close"><time datetime="2026-12-11T09:28:00+08:00">12/11  09:28</time><span>第三答明确尚未交割，仍在谈投资比例 ↗</span></a>
+</details>
+<div class="foot"><a href="#chapter-5">← 上一回</a><a href="#contents">目次 ↑</a><a href="#chapter-7">下一回 →</a></div></article>
+<article id="chapter-7" class="chapter"><span class="alias" id="ch18"></span>
+<header><div class="eyebrow">第七回</div><h2>先替机器人找一户人家</h2></header>
+<div class="story">
+<p>有一笔五十亿元的生意，张林先替别人做过一遍。</p>
+<p>十二月十一日早上，在那场追问租金的答复之前，他谈起一家做消费电子的厂商。人家有模型，有硬件，有现成的供应链，倘若做一款高端家庭机器人，第一批尽可以卖贵一点。五十万元一台，一年出一万台，一年就有五十亿元的销售。</p>
+<p>过了五天，这道乘法，一个数字没改，出现在《交嵘战略 2.0》里。</p>
+<p>现在轮到交嵘去找那一万户人家。</p>
+<p>头一批肯花钱的顾客，张林替他们想了两种办法。一种是找造机器的厂商合作，五十万元买一台回去。另一种还要多请一方进来，同物业合作，连住宅一块儿改造，每一百平方米月租五万。两种都提到了每年换新。先从出得起高价的家庭挣到研究的钱，等技术进步，再慢慢把价钱降下来。</p>
+<p>住一百平方米的房子，十个月的租金刚好够买一台。真有顾客打电话来问，买和租哪个划算，接电话的人还得多问一句。您住的房子有多大？</p>
+<p>十一月，他给机器人评七十分，条件是换一个地方，学过的事还能照做。到了十二月，想出了一个让它早些干上活的办法，先按机器的需要收拾出一间屋子来。至于最后有多少人家肯为一个新来的帮手动一动自己的房子，两页纸的方略里还看不见订单。</p>
+<p>照鞭牛士十二月十七日刊出的方案配图，这台机器下头是轮子，上头两条机械臂，手用夹爪。看明白四周、听懂吩咐，交给一个多模态模型。张林给模型定的目标是万亿参数，配套算力拿十万张 H200 计算卡作参照。</p>
+<p>纸上写的是二〇二七年六月底，推出第一款通用人形机器人。比这早些，来年春天，张林希望在住宅里做一场演示。</p>
+<p>十一月里，有人写了出小戏，替张林的机器人预备了一件道具。一只普通的纸杯。</p>
+<p>杯口朝上，搁在桌子中央。请机器把它拿起来，放到指定的地方。再把杯子挪到桌沿，还是这句话。单凭这两下，十一月里一群人谈了好几晚的那些难题，够它挨个儿碰上一遍了。</p>
+<p>从一边看过去，夹爪到了杯子旁边。换个角度看，中间还空着一截。机器该信哪一双眼睛？再往前挪一点，爪子碰到了杯壁。合得早了会把杯子推走，合得重了纸杯会瘪。事情若发生在桌心，还有地方可以让。到了桌沿，先前留给大脑拿主意的那一秒钟，得重新掂量掂量。</p>
+<p>写戏的人还想了一种记法。桌心取十次，桌沿取十次，掉了几次，哪一回有人帮忙，都在纸上记下来。按张林自己那条最初的及格线，简单的环境里，得回回拿得起来。</p>
+<p>好些天里，许多人替交嵘做过各式各样的表格。起先是前后两版融资计划，后来是行业人物名单，谁进了群，谁又出了群。倒是这张只有两行的表，到十二月十八日，公开材料里还找不到一次实机试验的结果可以填进去。</p>
+<p>那两页战略文件另有一番际遇。十二月十五日，同文件一起传出来的介绍，写到两百亿、一成股份、两千亿估值，三年内争取去香港上市。第二天见到的正文，上市的地方换成了 A 股。拿到文件的人读得细，问上游供货的厂商在哪儿，下游谁肯买，从眼下到明年六月，预备分几步走。</p>
+<p>这一次倒有一笔买卖，双方连价都叫起来了。有人愿替张林把这两页纸重新整理一遍，开价五万元。只管排版，一万也有人肯做。再说下去，五十块都有人来应。</p>
+<p>文件上的融资提议还没谈妥，张林已经想过把交嵘卖给谁。据鞭牛士转述，他希望由 DeepSeek 收购交嵘，继而谋求上市。与此同时，另一路流传的业务往来里，他又在打听怎样拿两百亿现金去买下一家机器人企业。</p>
+<p>把两份打算放在一起，张林既要找一家有现成技术的公司来帮自己，又要找一家大公司，肯把他想做的事整个儿接过去。中间有一步总躲不过，得先和人家坐下来谈一谈。</p>
+<p>一年前，在保险公司的那张合同上，客户已经在了，张林只缺一家公司。</p>
+<p>如今他有了公司。他想把梁文锋请来。</p>
+</div>
+<details><summary>对读时间线</summary><a href="../#price"><time datetime="2026-12-11T08:52:00+08:00">12/11  08:52</time><span>每台 50 万、年销一万台，最初用于讨论另一家厂商 ↗</span></a>
+<a href="../#strategy"><time datetime="2026-12-15T14:34:00+08:00">12/15  14:34</time><span>《交嵘战略 2.0》出现，配套说明提到 200 亿和 10% ↗</span></a>
+<a href="../#model"><time datetime="2026-12-16T13:51:00+08:00">12/16  13:51</time><span>家庭机器人方案提出由多模态模型调用控制接口 ↗</span></a>
+</details>
+<div class="foot"><a href="#chapter-6">← 上一回</a><a href="#contents">目次 ↑</a><a href="#chapter-8">下一回 →</a></div></article>
+<article id="chapter-8" class="chapter"><span class="alias" id="ch9"></span><span class="alias" id="vB"></span>
+<header><div class="eyebrow">第八回</div><h2>来人须再带一人</h2></header>
+<div class="story">
+<p>后来人问起，这么多做投资的人，怎么真肯进这个群？</p>
+<p>曹先生那两场饭局，大概可以帮着解开一点疑惑。至于群里具体哪一位是怎么来的，得问各人自己。在饭桌边认识一个年轻人，听他讲一讲正在忙的事，恰好手边有一位朋友也在看这个方向，便说改天替你们介绍一下。只要两边都愿意，拿出手机，几句话，事情就办成了。饭没吃完，彼此还可以各谈各的事。</p>
+<p>为一个人牵过线的人，很少会想到，下一回见面，自己要限时交卷。</p>
+<p>十二月十六日早上六点五十三分，「交嵘上桌」的一段连续记录，从张林交代这个群为什么要开说起。想继续留在群里的人，请帮忙联系投资机构和企业负责人。先约各家创始合伙人，这个星期，至迟下个星期，大家坐到一起谈。</p>
+<p>他还问见面以前有什么需要准备的。</p>
+<p>三分钟后，他提到要找个人来管一千亿资金。心里已经有人选，周受资。要是没空亲自来管，能否至少来做个顾问，日常的事另找人办？七点刚过，他愿意出到一个亿的现金签约费，替交嵘请来一位研究人员。据鞭牛士对群聊截图的报道，他相中的是姚顺宇。</p>
+<p>他想见梁文锋、吴泳铭。往下数，张一鸣、雷军、沈南鹏、徐新、张颖，也在陆续提到的名字里。那天一早，群里的人各自领到的差事，正是设法把名单上的人请来。</p>
+<p>把这些名字全数删去，光看余下那些安排，倒还像个刚开张的小公司。得有人把前些天散在各处的讨论理出来，得有人照管开源社区。想请人做访谈，张林连题也选了，往后五年，具身智能究竟能在哪些地方落到实处？有些工作他愿意自己来，钱由他去备，演示归他做。</p>
+<p>偏偏要办成这些事，有一道规矩。七点十六分，张林说到，当天约不到人的，可能就要被请出去。</p>
+<p>「没资格上桌。」</p>
+<p>这几个字从聊天记录里单独传出去，许多人头一回懂得了这个群为什么要取这样一个名字。</p>
+<p>再往下九分钟，他说起遥远得多的一天。交嵘要在 A 股上市，估值十万亿，股份他想百分之百留在自己手里。怎样把这句话同前一天打算拿一成股份换两百亿的介绍放到一起，正好可以问一问群里做投资的人。可那些人眼下各有一位自己得去约的客人。</p>
+<p>八点十三分，张林宣布，原先想请来一道策划访谈的那一位，已经给请出去了。</p>
+<p>上午十点三十七分，画面里，「交嵘上桌」后面的括号里是个七字。</p>
+<p>有人得两个人一道去请。有人要腾出工夫来整理张林说过的话。十一点五十分，页面上剩六人。张林把想筹的那一千亿分配好了。算力两百亿，数据两百亿，人才两百亿，剩下四百亿作日常运营。这笔钱加起来分毫不差。</p>
+<p>当中还有一句商量，语气颇缓。要是来年春天把那场住宅里的演示准备好了，到那时，能不能帮忙约一次见面？</p>
+<p>这一句，倒把引荐人最需要的东西送到了手边。替人开口，好歹能跟对方讲，几月，在哪儿，有一台什么东西，值得你亲自去看一眼。若是做出来确实有意思，坐下多聊一会儿也无妨。</p>
+<p>十二点十九分，张林又逐个分了分联络的任务，认下备钱、备演示的两件。</p>
+<p>十二点二十四分，还是那几句商量春天见面的话，群名旁边已经改成了五人。</p>
+<p>十二点五十一分，群里又有一条移出成员的提示。到十二点五十六分，三个人了。</p>
+<p>从七到三，少了四个。谁自己走，谁被请走，中间缺了几段，没法逐个说清。张林问，留下来的两位是不是也要走。对面还有人回他，勉励他好好干。</p>
+<p>群里这时的光景，倒同二十七天前的那番话有点相像了。那天他讲，人肯用功，未必就轮得上他。有人在现成的桌上占了位子，有人到得迟一点，站在后头，埋头做上好几年，也未必有人来问上一句，做得怎样了？</p>
+<p>于是自己另开一桌。</p>
+<p>十一月那天，听到这里，有人追问钱从哪里来。谁也没问，倘若有一天真开成了，这张桌子，凭什么让一个人坐下？</p>
+<p>十一月的请帖，问来客有什么好主意。</p>
+<p>十二月，张林问坐在桌边的人，还能请来谁。</p>
+</div>
+<details><summary>对读时间线</summary><a href="../#intro-rule"><time datetime="2026-12-16T06:53:00+08:00">12/16  06:53</time><span>发起人请成员帮忙引荐，未参与者可以离开 ↗</span></a>
+<a href="../#talk"><time datetime="2026-12-16T07:16:00+08:00">12/16  07:16</time><span>再次强调当天期限，提出留下的人另开闭门讨论 ↗</span></a>
+<a href="../#three"><time datetime="2026-12-16T12:56:00+08:00">12/16  12:56</time><span>页面显示 3 人 ↗</span></a>
+</details>
+<div class="foot"><a href="#chapter-7">← 上一回</a><a href="#contents">目次 ↑</a><a href="#chapter-9">下一回 →</a></div></article>
+<article id="chapter-9" class="chapter"><span class="alias" id="ch10"></span><span class="alias" id="ch12"></span><span class="alias" id="ch14"></span>
+<header><div class="eyebrow">第九回</div><h2>先生今天有事</h2></header>
+<div class="story">
+<p>十二月十六日下午，许多久未同张林来往的人，各自打开手机，发现朋友们正在谈论一个自己也认识的人。</p>
+<p>一位研究者，早先劝过张林往具身智能上用功。张林给他写信，说起这件事，颇为遗憾。那时自己本领还浅，没能同他做出一件扎实的工作。信写到末尾，祝对方的公司早日上市。</p>
+<p>有人翻出来的，开头也是这样一声客气的请教。一路翻过几个月，到末了，已经换成张林给对方的学问下评语。</p>
+<p>下午五点零五分，又传来一桩邀约。谈的是机器人的数据该怎么采，往下该怎样做研究。张林说，等他把算力和钱备好，想请一位研究者来做交嵘的首席科学家。这一回，约的是将来。先把哪两样东西备齐，张林自己说得很清楚。</p>
+<p>这天晚上，最叫人惦记的，是一位只说了今天没空的老师。</p>
+<p>今天忙，明天总有空了吧？</p>
+<p>晚八点零三分，传来一封邀约。信上看得见钟点，看不出是哪一天。</p>
+<p>清早六点二十八分，张林说，想每年拿出十亿，捐给一所培养人才、做研究的学院。想请老师来主持，能不能谈谈？</p>
+<p>七点四十五分，他又捎来一句，盼当天得到答复。</p>
+<p>九点四十分，老师回信，今天的日程已经排得很满了。</p>
+<p>张林回了「好的」。</p>
+<p>那一早，张林盼的是当天得到一句回话。不到十点，回话有了。至于两个人见不见，哪一天见，读信的人往下再找，已经到了纸边。</p>
+<p>过了午夜，先等来另一桩约会。</p>
+<p>这一回，张林想做一次技术访谈。两人找个地方坐下，对方尽管出题，问什么技术上的难处都行，由他来答。</p>
+<p>对面提议，下周找一天，挑个两人都方便的地方。</p>
+<p>张林答应了。日子、地点，听对方定。</p>
+<p>一分钟以后，两人商量访谈的几句话，已经出现在张林的动态里。他还答应，等访谈做完，回来告诉大家。十一月里，读到他那张招聘启事的人，隔着屏幕出了好几夜的题。这回总算有人可以坐在对面问他了。手边摊一张纸，要画图，便画在纸上。</p>
+<p>这场访谈后来有没有做成，没等到下文。倒是凌晨一点二十二分，那封请老师主持学院的信，传来了先前没读到的几句话。</p>
+<p>原来早在老师说过今天没空之后，信里还有两件事。请张林向大家说明，两人并没有外面所说的那一层师承关系。还有，往后别再把自己拉进群里去。</p>
+<p>张林一一应了。</p>
+<p>头一批读者只看见一个今天没空的人。倘若真有人第二天一早好心替他去约一约，倒恰好把老师最想省去的那道麻烦，又送回了门上。</p>
+<p>那一头，做访谈的人还可以慢慢挑，挑下周哪一天好。天亮以后，替张林约人的几位，连半天工夫也没有了。</p>
+</div>
+<details><summary>对读时间线</summary><a href="../#invitation"><time datetime="2026-12-16T20:03:00+08:00">12/16  20:03</time><span>一份任职邀约同时提出每年捐赠 10 亿 ↗</span></a>
+<a href="../#interview"><time datetime="2026-12-17T00:03:00+08:00">12/17  00:03</time><span>技术访谈邀约得到初步答复 ↗</span></a>
+<a href="../#later-version"><time datetime="2026-12-17T01:22:00+08:00">12/17  01:22</time><span>较长版本补上前一晚任职邀约的后续 ↗</span></a>
+</details>
+<div class="foot"><a href="#chapter-8">← 上一回</a><a href="#contents">目次 ↑</a><a href="#chapter-10">下一回 →</a></div></article>
+<article id="chapter-10" class="chapter"><span class="alias" id="ch15"></span>
+<header><div class="eyebrow">第十回</div><h2>借我一分钟</h2></header>
+<div class="story">
+<p>十二月十七日早上九点零八分，群里比昨天多了一个人。</p>
+<p>昨天中午只剩三位，今天早晨又有四位。中间谁来过，怎样来的，没有留下这一截记录。新一天最先能见到的几句话里，张林要赶紧整理财务报表。他说起交嵘开张以来这一年的光景，几乎没赚到钱。</p>
+<p>过了不到半小时，他又开出一张要紧事的清单。</p>
+<p>买数据，两百亿。买算力，两百亿。请人做研发，两百亿。这三笔，昨天中午已在千亿里各分到一份。今天再列出来，前头还排着一件比买卡更靠前的事。小红书要做到一千万粉丝。</p>
+<p>二十多天前还在数十五个、二十一个粉丝的那些读者，近来去得颇勤。就在八分钟前传来的画面里，那一栏写着八百五十。</p>
+<p>四个人的群里，他请人千方百计帮个忙，务必当天，让他同一位企业负责人通上电话。先认识一下就行，耽误对方一分钟。</p>
+<p>只借一分钟，兴许得打两通电话。后一通里，张林说声久仰，约个机会再谈。前一通要有个两边都认识的人打过去。单是开头那一句，这个朋友是我在哪里认识的，为什么觉得你应该见他，恐怕就不止一分钟了。</p>
+<p>曹先生向记者讲起自己替张林办的事，须得从十月底开始讲。两场饭局，四家机构，其中三家见上了面。张林后来还托他留意谁能帮忙注册公司，谁能做网站。单从张林一边说，请人引荐不过是向这个熟人问一问。到了这个熟人手里，每一问，都是要再去找一个熟人。</p>
+<p>一个引荐人还得挑个时候。电话打过去，听见对面在开会，说一声你先忙，常常就得等到下午。对方说等我看完材料再谈，挂了电话，还得替他把材料讨来。到哪一步，才好把两个人拉进一个群，让他们自己谈去，做惯了这件事的人也不能一个人说了算。</p>
+<p>九点四十五分，张林给中间人留了十五分钟。十点以前，得让他跟想见的人建立直接联系。过了这个钟点，两人之间的联系也就不必再留。</p>
+<p>九点五十四分，又提醒一次，约摸还剩五分钟。</p>
+<p>九点五十九分，他宣布有人「下桌」，又说已经请了人出去。</p>
+<p>十点整，三人。</p>
+<p>这回的画面同先前的有个很小的差别。读者习惯了在右手边找张林刚刚说的话。到了这一张，发话的人跑到左手边去了。截图换了一头。那几个钟点，在另外一个人的手机里，也是这样一分一分过去的。</p>
+<p>还剩下两个人能听他讲话。十点三十四分，张林告诉两位，在自己的联系人里已经作了处理。三个人仍在同一个群里，消息还能够照发。</p>
+<p>六分钟后，余下两个人也有了期限，十一点。</p>
+<p>这二十分钟里，有没有人当真拿起电话去问那一分钟，没留下记录。下一幅画面上，钟已经走到十一点零三分。两条浅色的系统提示挨在一起，先移出一人，又移出一人。</p>
+<p>群的名字还在。</p>
+<p class="alone">交嵘上桌（1）</p>
+<p>从前一早那句请大家帮忙联系，到这一刻，过了二十八个钟头多一点。那个小小的括号，只数这个群里的人。后来红星新闻查到，交嵘登记的参保人数是两人。两处数字都答不了六天前有人问张林的那句话。眼下真正跟你一块儿做事的，有几个？</p>
+<p>张林想找的那些人里，谁在这段时间接过他的电话，至今没有一张同样明白的记录。倒是那位凌晨出来说起旧事的学弟，替我们留下了另外一头的情形。</p>
+<p>一个想转专业的新生，有了学长的联系方式。学长大可以叫他先去读一读自己从前的经验，读完，拣出值得再问的地方。这也正是十一月张林给好几个提问者的建议。那一回他却打来电话，讲掉半个多钟头。</p>
+<p>学弟说，两人一起吃过饭，各自去忙，日子一久，少了往来。隔了这么久，在张林自己为一分钟的电话四处求人时，他还记得，刚入学那年，找张林帮忙很容易。</p>
+<p>临近中午，看完这两日群里进进出出的人，忽然有人记起一桩事来。交嵘到底是做什么产品的？</p>
+<p>这个问题，倘若放回十一月十七日，只消把那张长图拉到最上面，看头一条便知道。如今消息传得最广的几幅图里，满篇都是人名。</p>
+</div>
+<details><summary>对读时间线</summary><a href="../#minute-call"><time datetime="2026-12-17T09:37:00+08:00">12/17  09:37</time><span>仍为 4 人，发起人请求安排一分钟通话 ↗</span></a>
+<a href="../#cutoff"><time datetime="2026-12-17T09:45:00+08:00">12/17  09:45</time><span>把完成引荐的期限缩到上午十点前 ↗</span></a>
+<a href="../#members"><time datetime="2026-12-17T11:03:00+08:00">12/17  11:03</time><span>连续出现两条移出提示，页面只剩 1 人 ↗</span></a>
+</details>
+<div class="foot"><a href="#chapter-9">← 上一回</a><a href="#contents">目次 ↑</a><a href="#chapter-11">下一回 →</a></div></article>
+<article id="chapter-11" class="chapter"><span class="alias" id="ch16"></span><span class="alias" id="ch17"></span><span class="alias" id="vC"></span>
+<header><div class="eyebrow">第十一回</div><h2>怎样才能上头条</h2></header>
+<div class="story">
+<p>有个人在十二月十七日下午出来诉了一桩损失。早先嫌张林发消息发得太勤，特意把他屏蔽了。今天偶然间听说，自己漏读了这么多天，单把漏掉的补一补，便赔进去整整一个下午。</p>
+<p>也有人愿意替大伙儿看着，只要张林还肯多留他一分钟好友，他就再报一分钟的信。</p>
+<p>这个许诺很快就遇上了难处。下午一点二十分，有人送来一张几乎没有内容的截图。上午还看得到的几条动态不见了，画面中间剩下一道短横线。送来的人问，自己这样算不算「毕业」了？</p>
+<p>这两个字的用处立刻传开了。原先能看，如今看不到了，便叫毕业。同来的几位都已毕业，独有自己还在看的，叫延毕。有人手里存着一份去年的创业访谈，答应等自己一毕业，就找来给大家看。</p>
+<p>还有人按姓名打头的字母，试着排出一个毕业的次序。先报中间一段办完，又有排在末尾的来报到。前头忽然有个漏掉的人，带着还能看见的凭据提了异议，排次序的人只得临时添一条，兴许还分班，每个班里另排一遍。</p>
+<p>那道短横线究竟是撤了内容，改了可见的范围，还是解除了好友关系，光看页面分不出来。倒是张林自己，上午有一条消息没送到对方手里，缘由明明白白写在消息底下。</p>
+<p>前一晚，有人读完一则考前的例行嘱咐，紧接着就看到一篇谈千亿融资的文章。外面的人顺着张林的名字来找他过去的履历，认识他的学生这才从外面知道，他们讲了一个月的这件事，已经上了新闻。</p>
+<p>一篇传得很广的文章里，作者说，最初看到朋友转来的那几张图，第一反应是怀疑出自人工智能。她去问相熟的人，发现有些人确实跟张林打过交道，还有自己认识的投资机构从业者进了群。于是写出来给同行看，笔下颇不客气。这篇由「佩妮Penny的世界」发表、虎嗅转载的文章，题目里用了一个后来跟张林一道走红的称呼，「创投圈嘉豪」。</p>
+<p>张林也曾把一篇议论自己的文章转给别人看，依旧用了他那句评语，说总结得很本质。他还说，希望往后能好好做事，让一些本质的人有机会被看见。</p>
+<p>十二月十一日，他同大家告辞，说顶峰再见。到了这一次，据鞭牛士报道，他把相见以前要办的事也说了出来。「等我见到马斯克，大家顶峰见。」</p>
+<p>十七日上午传出的一段对话里，张林想找一篇文章的发布方通个电话。对面说人在外头，不方便接，彼此改用文字。对方决定结束谈话。张林又发出一长段，要求删文、道歉、索赔一千万。消息旁边，一个红色的叹号。对方拒收了。</p>
+<p>中午十二点半，又传出一则招人的消息。张林一面要求当天撤下文章，一面准备自己办公众号，开视频号，文章要找个人管，视频也要找个人管。十分钟后，有人已经在转一篇题作《中国马斯克》的公众号文章了。</p>
+<p>下午，他又去了微博。几位许久不用微博的读者为看他，特意把旧账号找了回来。一位去得太早，看见的捧场者里，竟有专替新用户指路的。另一位搜「本质哥」，机器先替他讲了一通具身智能圈的热闹，又猜他或许还有几个问题想问。这位师傅做瓷贴面手艺怎么样，做完牙怕凉又该怎么办？</p>
+<p>新来的朋友有的说能帮他上热门，有的只求他在底下给个回复。他给后者回了两个字，「回复」。</p>
+<p>下午三点四十二分，张林的微博主页上有两条内容，四个粉丝。一条请大家来问他问题。另一条里，他自己倒真有个问题要向大家请教。流量怎么还没起来，怎样才能上头条？</p>
+<p>半小时以后，跟了他整整一个月的那五十块钱，又有人到微博底下去讨了。他答应，让对方另外找他领。</p>
+<p>再过一阵，视频号里添了作品。有个从前没同张林来往过的人，偶然刷到了，也加入替大家报信的行列。另一个新来的，知道一件事，想给大家看，苦于不会贴图。旁人七嘴八舌地教，有的说怎样用手机，有的说在电脑上直接粘贴。几分钟后，他试着送来一幅画面，先问大家能不能看见。</p>
+<p>看得见。有人提议同张林见一面。带着作者标记的那个账号答应了，请对方定时间地点。</p>
+<p>这一天，想跟张林搭上话的人里，倒有个有意思的分别。原先就相识的，在争论有没有被删掉。刚来的，连一句客套话也用不着，打两个字，请他回复，他就真能回你一句。</p>
+<p>几小时前，大家还想知道谁被张林留在了群里。到傍晚，已经得靠一群素不相识的人，才跟得上他一个人。</p>
+</div>
+<details><summary>对读时间线</summary><a href="../#publisher"><time datetime="2026-12-17T11:10:00+08:00">12/17  11:10</time><span>与文章发布方的沟通中断，末条消息显示拒收 ↗</span></a>
+<a href="../#weibo"><time datetime="2026-12-17T15:42:00+08:00">12/17  15:42</time><span>微博主页当时列出两条内容 ↗</span></a>
+</details>
+<div class="foot"><a href="#chapter-10">← 上一回</a><a href="#contents">目次 ↑</a><a href="#chapter-12">下一回 →</a></div></article>
+<article id="chapter-12" class="chapter"><span class="alias" id="ch19"></span><span class="alias" id="ch20"></span>
+<header><div class="eyebrow">第十二回</div><h2>邻桌也在说张林</h2></header>
+<div class="story">
+<p>五点三十五分，有人出来吃晚饭，听见旁边一桌念到一个亿。过了一会儿，那桌有人惊叹，怎么一下子到了一万亿？</p>
+<p>他把听到的报给大家，立刻有了回音。五点四十二分，又有人说，自己也在吃饭，邻桌也在讲张林。三分钟后，来了一位正在吃饭的，说我们这桌就在讲。</p>
+<p>原先大家只管打听张林的事，这会儿忽然想认一认彼此。一个人正在跟同桌的人说话，一面低头看手机，保不齐手机里刚来的一条，讲的便是自己。有人已经走出门去，还记得把方才穿的衣裳颜色报给大家，问刚才留意到了没有。真有人接了话，可惜没留意。</p>
+<p>谁也没顾得上补问一句，那一万亿后面，跟的是个什么字。</p>
+<p>当天傍晚传来的消息里，正有一条说到万亿，指的是张林设想中那个模型的参数量。若往前翻一天，又能从《交嵘战略 2.0》的配套说明里，找到三年内希望达到的一万亿估值。隔桌只听见半句话，哪样都说得通。</p>
+<p>到这个地步，人们已经很能接张林的话。前一夜，还有人专门出了一套题，测一测自己够不够本质。前面考口头禅，考如何发出邀请，轮到最后一道，做完测验，你有什么话想反过来问问出题的人？</p>
+<p>可以问怎样才能加分。也可以打听一下，这个网站卖不卖。</p>
+<p>一位交了卷的人，十题全中，得了一百分。给他的评语里，连做题时的迟疑都有了解释。旁人以为他在想题，其实他已经在给这套出题的系统估价了。</p>
+<p>创投圈的人也拿自己出题。据《融资中国》转述，有人把张林提过的名字从上到下看了一遍，先庆幸没看见自家机构，转念一想，又觉得不大对。这么些人都点到了，独独漏过我们，莫非我们真还不够入流？</p>
+<p>那篇文章认真查了一回名单。红杉中国、经纬、五源、IDG、顺为、启明，这些名字，顺着往回找，在过去两年做机器人智能的公司融资时都能遇上。张林想做的那门替各家的机器提供一颗大脑的生意，也确实有别的团队在做，有投资人愿意出钱。</p>
+<p>若将这里面一个人的姓名抹去，只说一位年轻创业者，请朋友介绍几家投过相近项目的机构，问能不能坐下来聊聊，事情便十分寻常。曹先生当初肯答应，听他自己回忆起来，也不过是朋友吃饭，恰好谈到手边有这么几个人。</p>
+<p>张林后来很想把请人的方向倒过来。</p>
+<p>据界面新闻报道，他想联系张小珺做一次访谈，让梁文锋、张一鸣、王兴、马化腾、马云、周受资主动来找他。这份名单上的人，只消有一个肯先找他，十六日早晨他在群里分给大家的差事，就可以少一件。</p>
+<p>十二月十七日晚上七点刚过，已经有人在热点里读到他请人引荐的消息。张林在微博上问怎样上头条的时候，那里只有四个人关注他。转述他想见哪几个人的那张热点卡片上，数字已经过了千万。</p>
+<p>还有件小事，要到九点零五分红星新闻刊出采访，外人才知道。</p>
+<p>据曹先生说，前几天张林还在打听他的门路。打算在北京和香港分别办公司，要找能代办注册的人，找能做网站的人。也问过他，能不能帮忙约到周受资。等到那些限时请人上桌的消息传开，又有人来问曹先生，眼下还约得上一面吗？</p>
+<p>这一次，开口的是投资人。想约的是张林。</p>
+<p>从十月底算起，曹先生替他牵线，已经算得上熟门熟路。连张林希望在什么地方新开公司，刚开张时少哪几样人手，他都知道。早先向一家家机构介绍一个陌生的创业者，少说也得备上几句。如今托他传话的人连前情都知道了，照理说，给张林捎一声就行。</p>
+<p>偏偏这回，他连这一句话也捎不过去了。</p>
+<p>曹先生告诉记者，张林已经把他从好友里删了。</p>
+<p>访谈录了没有，投资人后来还找没找过别的门路，报道没说。那天，红星新闻的记者也几次拨打了交嵘对外公布的电话。到发稿时，没等到回音。</p>
+</div>
+<details><summary>对读时间线</summary><a href="../#interview-aim"><time datetime="2026-12-17T19:42:00+08:00">12/17  19:42</time><span>张总希望通过访谈吸引企业负责人主动联系 ↗</span></a>
+<a href="../#reverse-introduction"><time datetime="2026-12-17T21:05:00+08:00">12/17  21:05</time><span>有人转向引荐人打听能否约见张总 ↗</span></a>
+</details>
+<div class="foot"><a href="#chapter-11">← 上一回</a><a href="#contents">目次 ↑</a><a href="#chapter-13">下一回 →</a></div></article>
+<article id="chapter-13" class="chapter">
+<header><div class="eyebrow">第十三回</div><h2>给牵线的人评几颗星</h2></header>
+<div class="story">
+<p>十二月十八日凌晨一点零二分，一份七页的吃饭指南在读者手里传开。</p>
+<p>到了这份指南里，前一天忙着帮张林约人的各位，也得领一张成绩单。谁值得几颗星，哪家机构的位子该往前挪一挪，替人牵线的那位，从认识他起，替他领来过几个客人？讲究得很，分门别类，各有座次。</p>
+<p>本来张林想把一家家的投资机构请到一张桌子上。到这时候，肯替他排座位的人已经很多了。连一个刚听完故事的人，也会顺手给自己熟悉的那一家添一双筷子，或是叫它下桌。</p>
+<p>天快亮了，旧事还在往外出。那份二〇二五年的创业访谈，就是这天早晨七点四十八分传来的。有些读者直到此时才头一回知道，他当初想给人做一套批改作业的工具，签过一笔保险的生意。论起筹钱、请人、把自己看好的人从头到尾排上一次名，他在一年以前，也给自己想过一个将来的好位置。等公司上了市，口袋里有了钱，去帮下一家刚开张的小公司。</p>
+<p>倒有另一个人，已经想到了下一家小公司。</p>
+<p>十七日下午，议论张林的人中，有人说起自己的顾虑。往后若有个刚出学校的年轻人，产品还拿不出手，想请旧识引见一个愿意听他说话的人，开头该怎么讲？原先报一报从哪里来的，念过什么书，跟谁是同学，彼此就有个可以聊下去的由头。日后这头才报了学校，那头要是先想起有这么一位校友，要说到第二句话，得多绕多少路？</p>
+<p>读到这里，才明白为什么有时替人作个介绍，要费好些思量。说我们一起念过书，他做功课极用心，这话兴许半点都不掺假。说我看过他的机器，确实有些本领，那得等他把机器做出来。两句话里头差着多少工夫，张林自己报过一个日子。等来年春天，住宅里那场演示办好了，再约人去看。</p>
+<p>帮过他的人倒等不到来年，就有人来请他们谈一谈，他究竟是个什么样的人。</p>
+<p>一位自称同张林相熟的人写了一篇很长的文字。张林创业之初，他也跟张林谈过各自的理想，给过他鼓励。如今他有好些话要替那些出过力、后来受了委屈的人讲。有几句下笔很重。隔着同一篇文字，读得到这个人当初有多么愿意张林成功，也读得到如今他有多生气。</p>
+<p>说张林从前怎样，肯花工夫帮助学弟，肯把家里寄来的东西分给同学，对这位写长文的人，并没有多大用处。这几件事他或许知道得比看客还早。他眼下要说的，是那之后又发生过什么。</p>
+<p>十八日上午十点四十分，有人送来一张知乎热榜的截图。榜首那个问题，问一位上海交大的年轻人这样创业，大家怎么看。上头标着一千一百七十二万热度。</p>
+<p>六分钟后，另有一条消息，请关心张林的人放心，他身边已经有人陪着了。隔了两分钟，又有一条，请大家别轻信、传递没有证实的说法。</p>
+<p>中午十二点零一分，有人把这两条消息一起转给了还等在那里的读者，说自己已经核对过。八分钟后，他又回来添了一件事。别再特意去找张林，给他发消息，在他的个人动态下面留言取乐。</p>
+<p>有人提议，那就散了吧。</p>
+<p>有人赞成。也有人问，那些帮过张林却受了委屈的人，为什么眼下又得由他们先来表示谅解？还有人觉得，若想少些围观，可以从自己做起。旁人同张林有过怎样的交情，受过什么样的打扰，各人有各人的话要说。</p>
+<p>中午十二点五十四分，又有一张热榜传来。同一道题，还排在第一。</p>
+<p>很难替这场热闹找一个众人都肯散去的钟点。连那句请别再去打扰他的嘱咐，若想让每个刚听见这件事的人都看见，也还得有人再转一遍。</p>
+<p>张林在群里给别人定过好几个钟点。九点四十五分说十点，十点四十分说十一点。那张群聊画面里，只剩下他一个人。这外头的一大桌人，谁有权利请他们走？</p>
+<p>要是肯走的那几位先把自己的椅子收一收，还有一件小事，倒可以在临走以前，替十一月那张请帖查个明白。</p>
+<p>那时候，来的人只消带个主意。真有人带来过么？</p>
+</div>
+<details><summary>对读时间线</summary><a href="../#news-request"><time datetime="2026-12-18T12:09:00+08:00">12/18  12:09</time><span>转述者另请读者停止打扰 ↗</span></a>
+<a href="../#voices-harm"><time datetime="2026-12-18T12:20:00+08:00">12/18  12:20</time><span>有人担心受影响者的意见被略过 ↗</span></a>
+</details>
+<div class="foot"><a href="#chapter-12">← 上一回</a><a href="#contents">目次 ↑</a><a href="#chapter-14">下一回 →</a></div></article>
+<article id="chapter-14" class="chapter"><span class="alias" id="ch22"></span>
+<header><div class="eyebrow">第十四回　·　终章</div><h2>等我做出来</h2></header>
+<div class="story">
+<p>十一月那张请帖，有一处颇为体贴。</p>
+<p>寻常请客，初次见面的坐在一处，头一轮总得挨个儿介绍，从哪儿来，在哪里高就，做出过什么。十个人依次说下来，越往后，越难免在心里盘算，前面那位讲了这么一番事业，轮到自己，有哪一件事拿得出手？</p>
+<p>若照张林发出的那张请帖，各人只带个主意就行。坐下来，大可以先说，近来我有这么一个麻烦，不知道你们有没有碰到过。</p>
+<p>翻遍了这一个月的记录，没找到席间的合影，也没人回来说赴过这场约。十一月二十一日下午的两桩提议，后来有确切下文的，是那场让大家随便提问的活动。隔了三天，张林如约来答。到了二十五日，零零星星还有人找他。</p>
+<p>那一天的事特别多。上午他要替人报销研究的费用。中午有人追问两百万是怎么挣的。下午算完千张卡的年租，临近傍晚，他又想先拿人工智能去帮忙做芯片。有读者问起团队拿手的技术，张林说技术自有团队去做，他来找资源，以后会有技术报告。</p>
+<p>夜里十点四十八分，有个人带来一件做起来很费手的事。</p>
+<p>他和朋友在做一款小工具，想把照片变成拼豆图纸。</p>
+<p>玩过拼豆的人知道，平常看一张照片，看到眼睛、鼻子，一缕垂到脸颊边的头发。要照着它拼一幅小像，图上得有格子。格子里标明用哪一种颜色，从手边一大盒彩色的小珠子里挑出那一种，一粒一粒，在底板上对着地方排好。</p>
+<p>看照片，只觉得这一边脸颊稍微亮一点。真到动手，亮一点究竟要不要换一种珠子，为了头发边上那一格影子，要不要另找一个色号？图纸上一个随手就能点出来的颜色，到了拼图的人手里，是一粒得拿镊子去找的珠子。</p>
+<p>已经有现成的工具，能把照片变成这样的方格图。来提问的人说，拿到图，后头往往还得自己费许多工夫。他和朋友想另做一个，省事些，免费给大家用。若有人拿别人的作品来做图，怎样才妥当？</p>
+<p>他们带来问张林的，原是这最后一件事。那一小段问答里，作品使用的事没谈出定论。张林的答复，倒落在前面那句费工夫上。</p>
+<p>十点五十八分，他给了意见。既然真有人用起来嫌麻烦，能替人家少费这一番事，就值得做。先把这件事办好，往后再看看还有什么用处。</p>
+<p>这时候再看一年前的访谈，便觉得这桩生意他很熟。机器早就能把单据上的字认出来。认出来以后，还有个人要照着往表格里填，填完了还得再找下一个人。张林替那位客户做的，恰好是中间这几步。</p>
+<p>十一月里，读到他第一份招聘启事的人，问过他若要做一件极难的事，从哪里下手。给他出过五道题的那位，甚至肯把十年都让给他，只想知道，最初几个月，凭哪一件顾客用得着的东西，把这几个月过下去。</p>
+<p>轮到别人带着一张小小的图纸来讨主意，他倒一下子就替人家找到了开头。</p>
+<p>十点五十九分，张林邀请对方，有机会再细谈谈。</p>
+<p>照当初十人小聚的约法，这个人很够资格做一位客人。请帖要他带一个想法，他已经找着一位愿意跟他一起动手的朋友，手头还有个正在做的东西。若是张林真想知道他们省下了多少工夫，只消各出一张图，请一个平常爱拼豆的人坐下来试一试。</p>
+<p>这回，做东西的人请张林等一等。</p>
+<p>十一点零二分，他说，头一版还想再改好些。等到有个能拿给人试用的东西，再来找他谈，好不好？</p>
+<p>十一点零三分，张林答应了。</p>
+<p>十二月十七日，那张只剩一个人的群聊画面上，恰好也是十一点零三分。一个在夜里，一个在上午。隔了二十多天，两根针又走回了同一个地方。</p>
+<p>再往下，没见那幅拼豆图纸。两人后来有没有见过面，十个人的饭究竟吃没吃成，都还不知道。</p>
+<p>这一回，张林没给人定钟点。</p>
+<p>下次什么时候见，听那个做东西的人。</p>
+</div><div class="end">全文完</div>
+<details><summary>对读时间线</summary><a href="../#pattern-request"><time datetime="2026-11-25T22:48:00+08:00">11/25  22:48</time><span>有人带着一道相片转手工图样的问题来请教 ↗</span></a>
+<a href="../#pattern-yes"><time datetime="2026-11-25T23:03:00+08:00">11/25  23:03</time><span>张总答应等试用版改好再谈 ↗</span></a>
+<a href="../#members"><time datetime="2026-12-17T11:03:00+08:00">12/17  11:03</time><span>连续出现两条移出提示，页面只剩 1 人 ↗</span></a>
+</details>
+<div class="foot"><a href="#chapter-13">← 上一回</a><a href="#contents">目次 ↑</a><a href="#sources">取材说明 →</a></div></article>
+<section id="sources"><span class="alias" id="account"></span><span class="alias" id="records"></span>
+<h2>取材说明</h2><p>本文据 Lamentsnow 整理的访谈、往来记录和《交嵘·事件时间线》写成，并参照下列公开报道。纪事从二〇二六年十一月十七日写至十二月十八日，时刻均为北京时间。</p><p>旧事据当事人自述及相识者回忆，问答多取大意。厂商算账一节依所提问题推演，纸杯试验出自戏拟。涉及融资、邀约及产品计划，均依当时说法叙述。普通参与者隐去姓名。</p>
+<ul><li><span>时间线</span><a href="../" rel="noreferrer">《交嵘·事件时间<span class="link-end">线》 ↗</span></a></li>
+<li id="ch13"><span>第九回同期材料</span><a href="../#audio" rel="noreferrer">说话人身份未获确认的录音，另见时<span class="link-end">间线 ↗</span></a></li>
+<li><span>第二、六、十、十二回</span><a href="https://news.ifeng.com/c/8yw8EPiMkYa" rel="noreferrer">红星新闻对引荐人曹先生的采访及企业资料<span class="link-end">查询 ↗</span></a></li>
+<li><span>第七、八、十一回</span><a href="https://m.sohu.com/a/1116051646_115060" rel="noreferrer">鞭牛士对交嵘机器人方案及群聊内容的<span class="link-end">报道 ↗</span></a></li>
+<li><span>第十一回</span><a href="https://www.huxiu.com/article/4914141.html" rel="noreferrer">佩妮小阿姨记投资群见闻，虎嗅<span class="link-end">转载 ↗</span></a></li>
+<li><span>第十二回</span><a href="https://t.cj.sina.com.cn/articles/view/2401737737/8f279c09001035pnn" rel="noreferrer">《融资中国》对投资机构名单与业内反响的<span class="link-end">梳理 ↗</span></a></li>
+<li><span>第十二回</span><a href="https://finance.eastmoney.com/a/202612173958080643.html" rel="noreferrer">界面新闻关于邀约和访谈设想的报道，东方财富网<span class="link-end">转载 ↗</span></a></li>
+<li><span>第十四回</span><a href="../#pattern-request" rel="noreferrer">十一月二十五日夜间的拼豆工具<span class="link-end">问答 ↗</span></a></li>
+</ul></section>
+<footer><a href="#top">回到封面 ↑</a><a href="#contents">目次 ↑</a><a href="../">事件时间线 ↗</a></footer>
+</main>
+<dialog id="search" aria-label="检索正文"><form><input type="search" id="find" aria-label="检索回目和正文" placeholder="试搜 石榴、纸杯、拼豆"><button id="dismiss" type="button">关闭</button></form><div id="results"></div></dialog>
+<script>const elem=id=>document.getElementById(id);
+const reader=document.documentElement;
+const search=elem('search'),input=elem('find'),results=elem('results');
+function progress(){
+ const range=reader.scrollHeight-innerHeight;
+ elem('bar').style.width=Math.max(0,Math.min(100,100*scrollY/Math.max(1,range)))+'%';
 }
-E('finder').onclick=()=>{search.showModal();find();input.focus();input.select()};
-input.oninput=find;input.form.onsubmit=e=>{e.preventDefault();find()};
-document.querySelector('.dismiss').onclick=()=>search.close();
+function resize(delta){
+ const before=[...document.querySelectorAll('.story p')].find(p=>p.getBoundingClientRect().bottom>70);
+ const y=before?.getBoundingClientRect().top;
+ const size=Math.max(15,Math.min(28,parseInt(getComputedStyle(reader).getPropertyValue('--size'))+delta));
+ reader.style.setProperty('--size',size+'px');
+ elem('smaller').disabled=size===15;
+ elem('bigger').disabled=size===28;
+ if(before&&y<innerHeight)scrollBy(0,before.getBoundingClientRect().top-y);
+ progress();
+}
+elem('smaller').onclick=()=>resize(-1);
+elem('bigger').onclick=()=>resize(1);
+addEventListener('scroll',progress,{passive:true});
+addEventListener('resize',progress);
+addEventListener('load',progress);
+const entries=[elem('preface'),...document.querySelectorAll('article')].map(a=>({
+ id:a.id, name:a.id==='preface'?'开篇':a.querySelector('.eyebrow').textContent+'　'+a.querySelector('h2').textContent,
+ body:[...a.querySelectorAll('p')].map(p=>p.textContent).join(' ')
+}));
+function find(){
+ const q=input.value.trim().toLowerCase();
+ results.replaceChildren();
+ for(const {id,name,body} of entries){
+   const idx=q?body.toLowerCase().indexOf(q):-1;
+   if(idx<0&&!name.toLowerCase().includes(q))continue;
+   const link=document.createElement('a'),span=document.createElement('span');
+   link.href='#'+id;
+   link.textContent=name;
+   if(idx<0)span.textContent=body.slice(0,63)+'…';
+   else{
+     const mark=document.createElement('mark'),end=idx+q.length;
+     mark.textContent=body.slice(idx,end);
+     span.append((idx>22?'…':'')+body.slice(Math.max(0,idx-22),idx),mark,body.slice(end,end+46)+(end+46<body.length?'…':''));
+   }
+   link.append(span);
+   link.onclick=()=>{search.close();if(location.hash===link.hash)elem(id).scrollIntoView()};
+   results.append(link);
+ }
+ if(!results.children.length)results.textContent='没有找到相符的回目或段落。';
+ results.scrollTop=0;
+}
+elem('finder').onclick=()=>{search.showModal();find();input.focus();input.select()};
+elem('dismiss').onclick=()=>search.close();
+input.oninput=find;
+input.form.onsubmit=e=>{e.preventDefault();find()};
 </script></body></html>
